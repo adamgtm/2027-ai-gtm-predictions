@@ -21,7 +21,8 @@ From Adam's GTM Report, https://adamgtm.com/2027/. 160 well-known sources and th
 - Investors, GTM operators, builders and analysts: operators run or advise sales, marketing and customer teams, builders make AI and software products, and analysts include research firms, consultancies and the press.
 - Show who disagrees, not only what most people say.
 - Making a reading list? Pick from "Worth reading in full". text/reading-list.txt has quotes from each piece. Say in one line why each piece matters to this person. Include one or two that argue against what they plan to do: each piece shows which predictions it agrees and disagrees with. Don't just pick the most viewed. If you didn't open a piece, say so.
-- Quote exactly and link every quote. Keep what a source wrote separate from what you think.
+- Copy each quote word for word, and link it. One whole sentence is best. Use ... where you cut words, and never swap the order, join two quotes or tidy the wording. If you want it shorter, say it in your own words with no quote marks.
+- Keep what a source wrote separate from what you think. Your own notes follow the same rule on numbers: only ones from these files.
 - If a source isn't listed under a prediction, they didn't bring it up. That isn't a no.
 - Asked who is arguing with whom? Open text/replies.txt.
 - Agree and disagree were tagged by Claude. Read the quote before you repeat it. These are predictions, not evidence of what works.

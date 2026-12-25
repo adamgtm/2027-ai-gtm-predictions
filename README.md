@@ -21,7 +21,7 @@ If you can't, open all of these before you answer:
 - What's worth reading: https://adamgtm.com/2027/text/reading-list.txt
 - Who replied to whom: https://adamgtm.com/2027/text/replies.txt
 
-Then go deeper on the topics and people that matter most to me. Use exact quotes, with links. If you don't know my priorities, ask me first. If a link won't open, tell me which one.
+Then go deeper on the topics and people that matter most to me. Copy quotes word for word, with links, and don't add numbers that aren't in the files. If you don't know my priorities, ask me first. If a link won't open, tell me which one.
 ```
 
 The more it knows about your work, the better this gets.
