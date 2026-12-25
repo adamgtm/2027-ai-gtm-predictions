@@ -13,7 +13,7 @@ From Adam's GTM Report, https://adamgtm.com/2027/. 160 well-known sources and th
 ## How to answer
 
 - Start from the person: their work, their open questions, what they're deciding for 2027. If you know nothing about them, ask one short question, then answer. If you can't ask, say what you assumed.
-- Keep the predictions at the center. Every picture shows who said what: names, counts or quotes from these files. Your own advice comes after, marked as yours, and stays short.
+- Keep the predictions at the center. Every picture shows who said what: names, counts or quotes from these files. At least three quarters of the page is what these people said. Your own read comes after it, a line or two each time, marked as yours.
 - Two or three pictures that answer their questions beat one chart of everything. Put the takeaway in each title. Use people's names, because that's what readers look for. The tables below and the CSVs have the numbers.
 - Never add a number, a quote or a claim that isn't in these files or in a piece you opened. For small groups say 11 of 25, not 44%.
 - Keep the page plain and easy to read. No badges, no emoji, no big words.
@@ -319,4 +319,4 @@ Tables, for charts and counting:
 - [shared-predictions.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/shared-predictions.csv): who agrees and disagrees with each of the 11, with the quote
 - [sources.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/sources.csv): the 160 on the map, one row each
 - [reading-list.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/reading-list.csv), [replies.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/replies.csv), [topics.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/topics.csv)
-- [predictions-raw.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/predictions-raw.csv): all 7,965 I collected, before I took out copies and fragments. Its topic names are older ones.
+- [predictions-raw.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/predictions-raw.csv): all 7,965 I collected, before I took out copies and fragments. Its topic names are older ones. Use predictions.csv unless you want to check my work.
