@@ -1,0 +1,164 @@
+# A page for each of the 160 sources on the map
+
+Everything one source said, and who answered them. Biggest reach first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+- Elad Gil (Investor) (22 predictions, 20 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/elad-gil.txt
+- Ashton Kutcher (Actor and investor) (2 predictions, 8 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ashton-kutcher.txt
+- Werner Vogels (Amazon) (12 predictions, 4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/werner-vogels.txt
+- a16z (Big Ideas 2027, by its partners) (67 predictions, 10 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/a16z.txt
+- Boris Cherny (Claude Code) (4 predictions, 10 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/boris-cherny.txt
+- Dylan Field (Figma cofounder and CEO) (7 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dylan-field.txt
+- Nader Dabit (Cognition) (2 predictions, 5 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/nader-dabit.txt
+- Jacob Eiting (RevenueCat) (10 predictions, 7 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jacob-eiting.txt
+- Leopold Aschenbrenner (Situational Awareness founder) (16 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/leopold-aschenbrenner.txt
+- Vlad Svitanko (Startup growth adviser) (5 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/vlad-svitanko.txt
+- Jason Calacanis (This Week in Startups host) (3 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jason-calacanis.txt
+- Mustafa Suleyman (Microsoft AI CEO) (3 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/mustafa-suleyman.txt
+- Greg Isenberg (Late Checkout) (4 predictions, 6 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/greg-isenberg.txt
+- Tom Blomfield (Monzo co-founder) (3 predictions, 6 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/tom-blomfield.txt
+- Dharmesh Shah (HubSpot cofounder and CTO) (4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dharmesh-shah.txt
+- Aaron Levie (Box CEO) (2 predictions, 4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/aaron-levie.txt
+- Nicolas Bustamante (AI at Microsoft, founded Fintool) (2 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/nicolas-bustamante.txt
+- Alex Lindahl (Clay) (14 predictions, 7 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/alex-lindahl.txt
+- Tomasz Tunguz (Theory Ventures) (34 predictions, 5 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/tomasz-tunguz.txt
+- Charles Tenot (lemlist) (13 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/charles-tenot.txt
+- Scott Galloway (Prof G) (10 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/scott-galloway.txt
+- Dave Gerhardt (Exit Five) (3 predictions, 7 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dave-gerhardt.txt
+- Peter Diamandis (Moonshots) (9 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/peter-diamandis.txt
+- Jason Lemkin (SaaStr) (26 predictions, 15 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jason-lemkin.txt
+- Reid Hoffman (Greylock) (4 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/reid-hoffman.txt
+- Chris Walker (ENCODED CEO) (4 predictions, 4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/chris-walker.txt
+- Kipp Bodnar (HubSpot) (4 predictions, 10 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kipp-bodnar.txt
+- Battery Ventures (State of AI) (16 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/battery-ventures.txt
+- Kyle Poyar (Growth Unhinged) (9 predictions, 8 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kyle-poyar.txt
+- Sapphire Ventures (Jai Das and Kevin Burke) (12 predictions, 5 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sapphire-ventures.txt
+- Peep Laja (Wynter) (3 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/peep-laja.txt
+- Mike Yerke (Ex-Confluent) (7 predictions, 6 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/mike-yerke.txt
+- Kevin Indig (Growth Memo) (28 predictions, 5 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kevin-indig.txt
+- Maja Voje (GTM Strategist) (9 predictions, 4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/maja-voje.txt
+- Sam Jacobs (Pavilion) (6 predictions, 8 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sam-jacobs.txt
+- Felicis (Its founders and investors) (37 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/felicis.txt
+- Bessemer (Survey of 270+ founders) (14 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/bessemer.txt
+- Gartner (52 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/gartner.txt
+- Elena Verna (Lovable) (17 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/elena-verna.txt
+- State of AI Report (Air Street Capital) (9 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/state-of-ai-report.txt
+- Neil Patel (NP Digital) (4 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/neil-patel.txt
+- Clay’s 33 voices (33 GTM operators, one prediction each) (42 predictions, 9 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/clays-33-voices.txt
+- Menlo Ventures (State of Consumer AI) (12 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/menlo-ventures.txt
+- Kieran Flanagan (Ex-HubSpot) (8 predictions, 7 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kieran-flanagan.txt
+- Redpoint (Applied AI predictions) (11 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/redpoint.txt
+- PwC (14 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/pwc.txt
+- Insight Partners (13 investors and operators) (23 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/insight-partners.txt
+- Sangram Vajre (GTM Partners) (5 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sangram-vajre.txt
+- Forrester (121 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/forrester.txt
+- BCG (Survey of 398 revenue leaders) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/bcg.txt
+- Scott Wu (Cognition CEO): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/scott-wu.txt
+- Thorsten Ball (Amp developer): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/thorsten-ball.txt
+- Gavin Baker (Atreides managing partner) (3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/gavin-baker.txt
+- Gary Marcus (Marcus on AI author) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/gary-marcus.txt
+- Steve Erl (Direct response copywriter) (2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/steve-erl.txt
+- Oliver Jenkyn (Visa group president) (7 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/oliver-jenkyn.txt
+- Xiaoyin Qu (AgentSky founder) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/xiaoyin-qu.txt
+- Sarah Guo (Conviction founder) (3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sarah-guo.txt
+- Michael Truell (Cursor cofounder): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/michael-truell.txt
+- Pierre Herubel (Content Path cofounder) (5 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/pierre-herubel.txt
+- Fivos Aresti (Workflows.io cofounder) (2 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/fivos-aresti.txt
+- Robin Choy (Founder and angel investor) (5 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/robin-choy.txt
+- Jon Yongfook (Bannerbear founder) (2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jon-yongfook.txt
+- Guillermo Rauch (Vercel CEO): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/guillermo-rauch.txt
+- Jason Noble (Customer success adviser) (3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jason-noble.txt
+- Sam Lessin (Slow Ventures partner): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sam-lessin.txt
+- Julia Craig (AI Syndicate sales VP) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/julia-craig.txt
+- Holden Spaht (Thoma Bravo investor) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/holden-spaht.txt
+- Mark Ajzenstadt (Limestone founder) (27 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/mark-ajzenstadt.txt
+- Shimmy Savitsky (Camber sales leader) (8 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/shimmy-savitsky.txt
+- Jake Ward (Byword founder) (31 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jake-ward.txt
+- Guillaume Lebedel (StackOne cofounder and CTO): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/guillaume-lebedel.txt
+- Melissa Rosenthal (Outlever cofounder): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/melissa-rosenthal.txt
+- Alex Mashrabov (Higgsfield CEO): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/alex-mashrabov.txt
+- Marty Kausas (Pylon CEO) (12 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/marty-kausas.txt
+- Elaine Zelby (Tofu CRO) (7 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/elaine-zelby.txt
+- Alex Campos (Cloudera field CTO) (5 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/alex-campos.txt
+- Carl Windsor (Fortinet security chief) (9 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/carl-windsor.txt
+- Emad Mostaque (AI founder, Moonshots) (7 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/emad-mostaque.txt
+- Allie K. Miller (AI adviser and investor) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/allie-k-miller.txt
+- Ryan Law (Ahrefs content marketing director) (5 predictions, 4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ryan-law.txt
+- Jenn Chase (SAS marketing chief) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jenn-chase.txt
+- Alex Vacca (Frontal AI cofounder) (7 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/alex-vacca.txt
+- OnlyCFO (Newsletter for software CFOs) (6 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/onlycfo.txt
+- Bradley Smith (BeyondTrust deputy security chief) (5 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/bradley-smith.txt
+- Amit Bendov (Gong cofounder and CEO) (4 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/amit-bendov.txt
+- Christoph Janz (Point Nine managing partner) (3 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/christoph-janz.txt
+- Kavish Lodha (Databar GTM lead) (11 predictions, 4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kavish-lodha.txt
+- Lily Ray (Amsive AI search VP) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/lily-ray.txt
+- Matt Yanchyshyn (AWS marketplace VP): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/matt-yanchyshyn.txt
+- Arthur Leopold (Agentio cofounder and CEO): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/arthur-leopold.txt
+- Tom Wentworth (incident.io marketing chief): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/tom-wentworth.txt
+- Matt Epstein (Shown Media founder) (10 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/matt-epstein.txt
+- Eric Nowoslawski (Clay growth leader) (11 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/eric-nowoslawski.txt
+- Jacco van der Kooij (Winning by Design founder) (5 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jacco-van-der-kooij.txt
+- Peter Caputa (Databox CEO) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/peter-caputa.txt
+- Abhay Unni (Causaly GTM engineer) (6 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/abhay-unni.txt
+- Peter Walker (OpenRouter head of insights): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/peter-walker.txt
+- Matt Curl (Apollo.io CEO) (4 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/matt-curl.txt
+- Wade Foster (Zapier cofounder and CEO) (4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/wade-foster.txt
+- IDC (Technology research firm) (56 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/idc.txt
+- Martin Heubel (Amazon vendor advisor) (12 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/martin-heubel.txt
+- WPP (Advertising agency group): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/wpp.txt
+- Andrea Bosoni (Marketing writer) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/andrea-bosoni.txt
+- Kaylee Edmondson (DemandLoops founder) (5 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kaylee-edmondson.txt
+- Jay Yang (Author and copywriter) (7 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jay-yang.txt
+- Larry Kim (CustomersAI founder) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/larry-kim.txt
+- Jonathan Martinez (GrowthPair founder) (6 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jonathan-martinez.txt
+- Deepinder Singh Dhingra (RevSure AI founder): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/deepinder-singh-dhingra.txt
+- Terence Chesire (ServiceNow CRM product VP) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/terence-chesire.txt
+- David Tasev (Instantly performance manager) (8 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/david-tasev.txt
+- Ben Jones (GoCardless demand generation director) (5 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ben-jones.txt
+- Shep Hyken (Customer service author) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/shep-hyken.txt
+- Deloitte (Professional services firm) (44 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/deloitte.txt
+- Sara McNamara (Vector revenue operations) (6 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sara-mcnamara.txt
+- Ariel Cohen (Swan AI GTM engineer) (6 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ariel-cohen.txt
+- Nick Mehta (Led Gainsight): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/nick-mehta.txt
+- Kaleigh Moore (Creator strategist and author) (2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kaleigh-moore.txt
+- Jim Walter (SentinelLABS threat researcher) (4 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jim-walter.txt
+- Xun Wang (Bloomreach CTO) (4 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/xun-wang.txt
+- Morgan J Ingram (Sales trainer) (15 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/morgan-j-ingram.txt
+- Carson V. Heady (Microsoft sales executive) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/carson-v-heady.txt
+- Scott Brinker (Chiefmartec analyst): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/scott-brinker.txt
+- Mitchell Keller (Instantly GTM education lead) (6 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/mitchell-keller.txt
+- Klaviyo survey (250 US brand leaders) (10 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/klaviyo-survey.txt
+- Jonathan Kvarfordt (Salesforce product marketing director) (13 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jonathan-kvarfordt.txt
+- Om Dubey (Lucidity founder’s office) (8 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/om-dubey.txt
+- Steven Wolfe Pereira (Alpha founder and CEO) (6 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/steven-wolfe-pereira.txt
+- Nick Velkovski (HeyReach cofounder and CEO) (11 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/nick-velkovski.txt
+- Emily Kramer (MKT1 cofounder) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/emily-kramer.txt
+- Seema Amble (a16z investor) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/seema-amble.txt
+- Dan Cahana (Notable Capital investor) (8 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dan-cahana.txt
+- Kristen Habacht (Elly CEO) (6 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kristen-habacht.txt
+- Natalie Marcotullio (Navattic growth lead) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/natalie-marcotullio.txt
+- Christina Garnett (Customer trust author) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/christina-garnett.txt
+- Nathan Gotch (Rankability cofounder and CEO) (5 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/nathan-gotch.txt
+- Tomer Tagrin (Yotpo cofounder and CEO) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/tomer-tagrin.txt
+- Exit Five survey (B2B marketing survey) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/exit-five-survey.txt
+- Brendan Short (The Signal founder) (2 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/brendan-short.txt
+- Danny Organ (Circle payments protocol coauthor): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/danny-organ.txt
+- Jesús Pedroza Malo (Marblism marketing chief) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jesus-pedroza-malo.txt
+- Archana Dhankar (EMEA marketing VP) (7 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/archana-dhankar.txt
+- Constellation Research (Technology research firm): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/constellation-research.txt
+- James May (Risk Ledger AI operations lead) (4 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/james-may.txt
+- Prosus Ventures (Venture capital firm) (11 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/prosus-ventures.txt
+- Kirsty Sharman (Referral Factory founder) (11 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kirsty-sharman.txt
+- Adrian Swinscoe (Customer service columnist) (2 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/adrian-swinscoe.txt
+- Anshuman Singh (HGS regional CEO) (5 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/anshuman-singh.txt
+- Latané Conant (Parloa marketing chief): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/latane-conant.txt
+- Soups Ranjan (Sardine cofounder and CEO) (4 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/soups-ranjan.txt
+- Gerry Hill (TitanX regional manager) (8 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/gerry-hill.txt
+- Ray Rike (Benchmarkit founder) (6 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ray-rike.txt
+- EY (Professional services firm) (22 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ey.txt
+- Capgemini (Technology consulting firm) (6 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/capgemini.txt
+- IBM Institute for Business Value (IBM business research group) (7 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ibm-institute-for-business-value.txt
+- Eric Siu (Single Brain founder): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/eric-siu.txt
+- Tejas Manohar (Hightouch cofounder and co-CEO) (4 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/tejas-manohar.txt
+- Evan Dunn (TitanX marketing head) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/evan-dunn.txt
+- Patrick Salyer (Mayfield partner) (21 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/patrick-salyer.txt
+- Jay McBain (Omdia chief channel analyst) (4 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jay-mcbain.txt

@@ -10,12 +10,8 @@ Elad Gil (Investor), essay, 2026-12-17, 49.8M X views. https://blog.eladgil.com/
 Topics: Roles and teams; AI money; Security; Policy. Agrees: Agents become buyers; More cyberattacks; Teams of agents; More competition; Vendor shakeout; Smaller teams. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/elad-gil.txt
 
 - "The next two years the world will split in two groups. Most people - the 99% of AI, who will use chatGPT or Claude and Muse or Instinct. They will talk about how AI has helped them and maybe be discombobulated by media reports of cyber."
-- "What is right org design for AI agentic era? Smaller teams, more shards, but need ways to keep information flowing."
 - "Lines will blur, companies will merge, many will go under."
-- "Large capital raisers will for many industries accelerate and aggregate market segments."
-- "As agentic swarms come to the mainstream (and by this I mean tech companies - it will propagate slower to others) we will move from having a smart chatbot intern to having virtual agentic departments you can spin up and down."
-- "One of the biggest shifts coming this year that the labs are already experiencing is the shift from individual agents or the need to build agentic coordination to default agentic swarms. The last 4 years of AI has been moving from chatting with an eager but slightly hallucinatory intern to working with a co-worker and swarms will be teams of agentic AI working together to get tasks done for you."
-- And 16 more.
+- And 20 more.
 
 ## Why SaaS doesn't die
 
@@ -23,7 +19,7 @@ Ashton Kutcher (Actor and investor), X post, 2026-12-23, 5M X views. https://x.c
 Topics: Software, services and pricing. Agrees: Buying over building. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ashton-kutcher.txt
 
 - "A random argument as to Why saas doesn’t die: Yes you can build an app, yes you can build a self serve version of (x) No you will not continue to iterate on this product with care focus and collective resources."
-- "You will get annoyed because ITs going to break and you will revert to the best in class saas. Not saying that’s gonna happen But maybe…"
+- And 1 more.
 
 ## Tech predictions for 2027 and beyond
 
@@ -33,10 +29,7 @@ Topics: Security; AI models; Science and robots; Data and context. Agrees: More 
 - "Automated defense will become part of operating a system in the same way monitoring and on-call already are."
 - "The organizations that get this right will decide, workload by workload, how much sovereignty each one needs."
 - "In 2027 and beyond, builders will design for sovereignty the way they design for security and cost."
-- "Increasingly, computer scientists are looking to the brain as a source of ideas, and neuroscience will increasingly influence how we design systems in the years to come."
-- "In 2027, adversarial testing will move into every phase of software development."
-- "In 2027, agents will put adversarial testing in the hands of every organization, from small regional hospitals to the school down the street from your house."
-- And 2 more.
+- And 5 more.
 
 ## A few of the things we're excited about at the frontier (2027)
 
@@ -44,12 +37,10 @@ a16z (Big Ideas 2027, by its partners), essay, 2026-12-16, 2.5M X views. https:/
 Topics: Security; Science and robots; Consumer AI; AI models. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/a16z.txt
 
 - "Agents and devices unlock ‘proactive commerce’: buy before you ask" Noah Levine.
-- "Merchants will adapt how they sell products based on this new worldview. And as more purchases begin with an agent’s recommendation, brands may finally have that long-awaited incentive to build bespoke, made-to-order products matched to these personalized vs. general signals." Noah Levine.
 - "Just as people specialize inside organizations, agents will increasingly specialize by domain and by role, including the job of communicating with other agents." Guy Wuollet and Noah Levine.
-- "In 2027, the products that fit existing enterprise systems and close that gap — especially before we see the first instances of enterprise agents acting on authority that should have been revoked — will make verifiable delegation a foundational layer of enterprise AI." Christian Crowley.
 - "We’ll need to make agentic hacking more costly" a16z Frontier.
 - "We’ll see early commercial applications of bio-computing" a16z Frontier.
-- And 12 more.
+- And 14 more.
 
 ## Big Ideas 2027: Part 1
 
@@ -58,11 +49,8 @@ Topics: Science and robots; Agents; Data and context; Consumer AI. Agrees: Compa
 
 - "In 2027, enterprises will take back ownership of their intelligence" Angela Strange; James da Costa. (reported by someone else)
 - "In 2027, I expect a new kind of AI Application to emerge: the self-improving harness." Fabrizio Serafini. (reported by someone else)
-- "companies will increasingly start reorganizing work so agents can take a messy goal, like cutting onboarding time, lowering churn or winning better supplier terms, and carry it much further on their own." Seema Amble. (reported by someone else)
-- "The better version we’ll see in 2027 runs agent to agent: mine talks to yours first, privately, compares what each of us wants, and only brings us the intro when both sides would say yes." Erik Torenberg. (reported by someone else)
 - "In 2027, we take those same lessons and point them at interceptors, transformers, motors, satellites, reactors, sensors, chips, and much more." Jessica Leão. (reported by someone else)
-- "Whoever builds the tightest design, build, test, iterate loop, with atoms in the loops, wins — and brings about material abundance, just as the current frontier models brought about digital abundance in 2026." Christian Keil. (reported by someone else)
-- And 14 more.
+- And 17 more.
 
 ## Big Ideas 2027: Part 2
 
@@ -72,10 +60,7 @@ Topics: Security; Consumer AI; AI money; Roles and teams. More from them: https:
 - "2027 will mark the apex of the current new media cycle." Elena Burger. (reported by someone else)
 - "In 2027, the cyber stack will start to look completely different." Stephenie Zhang. (reported by someone else)
 - "Over the next year, a new generation of startups will start to solve AI safety with tools that product and engineering teams can use throughout development and deployment." Owen Colby. (reported by someone else)
-- "enterprise value will accrue to vendors that customers can trust to protect their assets and data." Joel de la Garza. (reported by someone else)
-- "In 2027, I expect platforms to not only start redesigning the ways agents interact with them but also to set up agents to better interact with each other too." Pranav Garimidi. (reported by someone else)
-- "In 2027, AI will use these existing channels to bring the rest of the economy online." Kenan Saleh. (reported by someone else)
-- And 13 more.
+- And 16 more.
 
 ## We are entering the software singularity
 
@@ -85,7 +70,7 @@ Topics: Software development; Roles and teams. Agrees: Teams of agents; Smaller 
 - "We are entering the software singularity: the point at which software becomes faster to build than to plan."
 - "it is often the case that one or two engineers own products and features that previously would have required dozens or hundreds of engineers."
 - "The distance from idea to production continues to shrink."
-- "In some cases, it still requires significant human effort to steer the model to produce the correct code and coherent systems and usable products – this is something that I struggle with, and expect will soon be improved by more advanced models."
+- And 1 more.
 
 ## On the risk of a few days without the internet, power or banks
 
@@ -108,11 +93,8 @@ Topics: Marketing and brand; Software, services and pricing; Customer service; C
 
 - "So, stop selling software. Sell your content, or your aggregated network, or your unique expertise on a subject. Sell your brand."
 - "Brand This one is hard to put a finger on, but I think it will be directly hedged against the slopification of the app world and our whole culture."
-- "Every app should be thinking about how they can build in mechanics that increase the value of usage with continued usage. An app that does not, will struggle even more in 2027."
-- "If you are simply copying and pasting growth tactics people are threading about on X, you and your competitors will be driving the LTV/CAC spread down for everyone."
-- "A working engine of scaling, and, better than that, a meta-engine that is good at discovering the next technique consistently as markets evolve, for now maintains a bit more defensibility than software itself. Though, I expect AI to get more involved here as the tooling becomes more expansive (much of our direction at RevenueCat is about giving hands to agents to do growth work)."
-- "Software itself used to provide pricing power, and that is no longer the case. It has become a commodity input in the value chain. That doesn’t mean all app business is over, it just means exactly what it means: that pure software is going to be near zero, and most of that residual margin will be eaten by whomever you are paying for inference."
-- And 4 more.
+- "Software is going to zero."
+- And 7 more.
 
 ## Crash course on AI powered agencies
 
@@ -128,7 +110,7 @@ Topics: Customer service; Consumer AI. Agrees: Agents become buyers. More from t
 
 - "2027 will be the year of the personal agent. It has finally found PMF with Instinct, Muse & Grokbot. This will cause a tsunami of customer enquiries — it’s now essentially free for a customer to send hundreds of emails, texts and phonecalls to make a single purchase."
 - "2027 will be the year of the personal agent."
-- "Businesses will need AI customer service tools to save themselves from drowning."
+- And 1 more.
 
 ## Answer to Ashton Kutcher on buying or building software
 
@@ -143,7 +125,7 @@ Nicolas Bustamante (AI at Microsoft, founded Fintool), X post, 2026-12-23, 104K 
 Topics: Software, services and pricing. Agrees: Teams of agents. Disagrees: Buying over building. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/nicolas-bustamante.txt
 
 - "But I think the golden era of building one piece of software, selling it to thousands of companies and enjoying 75% gross margins is coming to an end."
-- "Your vibe-coded SaaS won’t be a static piece of software that nobody maintains. It’ll be maintained 24/7 by a fleet of agents looking at telemetry, fixing bugs, optimizing performance and continuously building new features."
+- And 1 more.
 
 ## The gap between AI-native teams and everyone else
 
@@ -168,9 +150,7 @@ Topics: GTM tools; Roles and teams; Data and context; Buying. Agrees: Agents bec
 - "GTM-wide context layer (the big battle ground)"
 - "Next best play for everything (sales, CX, growth, media, etc.)"
 - "GTM self-learning systems (but you need 1 first)"
-- "Personal AIs (like Grok Bot) = new rep UI"
-- "Agentic selling (sell to humans + agents)"
-- And 5 more.
+- And 7 more.
 
 ## 2027 Predictions
 
@@ -181,9 +161,7 @@ Topics: Compute and energy; AI models; Data and context; Security. Agrees: Agent
 - "AI advertising captures 10% of search ad revenue."
 - "Corporate AI sovereignty becomes the hottest enterprise trend of 2027."
 - "GPU prices double from their 2026 average."
-- "The distrust now extends to zero-data-retention promises from closed-model vendors, so local & encrypted inference become the default for the most sensitive work."
-- "Security becomes the largest line item in the AI budget, as every major company is hacked."
-- And 9 more.
+- And 11 more.
 
 ## Watts in Store for 2027: The AI Ceiling
 
@@ -193,10 +171,7 @@ Topics: Compute and energy; Software development; Agents; AI models. More from t
 - "There will consistently be an active ceiling on energized compute, which will keep structural upward pressure on GPU prices per hour."
 - "Fifth, the economics of vibe-coding face a reality check."
 - "The ceiling for AI in 2027 is about 80gw : doubling all the compute built in the history of the country in twelve months."
-- "Second, latency becomes the release valve for too much demand."
-- "Fourth, the harness becomes critical to deliver state-of-the-art performance on limited GPU availability."
-- "In 2027, AI’s constraint will be access to powered GPUs."
-- And 3 more.
+- And 6 more.
 
 ## 10 bets on what AI changes in 2027, from a 200-person software company
 
@@ -205,11 +180,9 @@ Topics: Software, services and pricing; Roles and teams; Jobs and economy; Marke
 
 - "Companies will compete on everything but the product: brand, content, events, people. Expect more creators in residence and more in-person events."
 - "No company will hand its distribution to AI alone. The best experience will be a human powered by AI."
-- "Revenue follows usage and gets less predictable. SaaS valuations were built on predictable subscriptions, so the way companies are valued will change."
-- "Every tool goes headless One version for humans, one for agents. Tools that only work through their own interface will be worked around."
 - "Sales becomes the safest office job"
-- "Juniors who let AI do everything won't build those skills. The smart ones will use less AI early on."
-- And 7 more.
+- "Switching costs go to zero"
+- And 9 more.
 
 ## 2027 Predictions
 
@@ -220,9 +193,7 @@ Topics: AI shopping; Science and robots; AI money; Ads and media. Disagrees: Age
 - "Agents will (eventually) take hold where purchases are generic and price-sensitive."
 - "If he spins off, sells, or shuts down hardware, I believe the stock could quadruple or quintuple."
 - "GLP-1s: Baby Boomlet & Fast Food Bankruptcies"
-- "Tech’s Most Valuable Asset: Existing Data Centers"
-- "Uber Becomes the App Store of AVs"
-- And 3 more.
+- And 5 more.
 
 ## It's Time for the Annual Contract to Die. It's the Age of Agents
 
@@ -245,8 +216,8 @@ Reid Hoffman (Greylock), interview, 2026-12-07. https://fortune.com/2026/12/07/r
 Topics: Security. Agrees: More cyberattacks. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/reid-hoffman.txt
 
 - "“Next year is going to be a cyber hurricane, right? It’s already started,” the LinkedIn cofounder and Greylock partner told Fortune editor-in-chief Alyson Shontell onstage at Fortune Brainstorm AI in San Francisco on Dec. 7. “You already see elements of it.”" (reported by someone else)
-- "“Well, the crazy thing is it’s above 0% that we need to rewrite the internet,”" (reported by someone else)
 - "Asked about 2029, he said, “Well, it’ll be chaotic.”" (reported by someone else)
+- And 1 more.
 
 ## 5 predictions for how AI will reshape the future of work
 
@@ -254,9 +225,7 @@ Chris Walker (ENCODED CEO), LinkedIn post, 2026-12-19, 362 LinkedIn likes. https
 Topics: Roles and teams; Jobs and economy. Agrees: Smaller teams. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/chris-walker.txt
 
 - "Hierarchies are Collapsing. Large corporate hierarchies used to be a competitive advantage. More people meant more knowledge, more IP, and more output. But in the AI Era, it's become a distinct *disadvantage*. Large hierarchies have lots of bureaucracy, rigidity, and slow decision-making."
-- "The Rise of Flexible Talent Models. As companies maintain smaller core teams, they will increasingly access specialized expertise through fractional talent, independent contractors, and external partners."
-- ""Generalists" Will be in High Demand. People who can connect disciplines across the company (e.g. Finance, Marketing, Sales, Product), think holistically, and solve complex problems across the business will get paid large premiums as the value of specialized knowledge declines driven by AI."
-- "The Shift in Human Value. Knowledge and work ethic are declining in economic value because of AI. Companies will increasingly pay premiums for more rare competencies such as mental clarity, judgement, adaptability, creativity, and original thinking."
+- And 3 more.
 
 ## Marketing becomes the most important function
 
@@ -273,11 +242,7 @@ Topics: Software, services and pricing; Agents; Data and context; AI money. More
 
 - "2026 was the year of the AI infrastructure buildout. 2027 will be the year of AI applications."
 - "With more mature AI models and infrastructure already in place, we expect the shift from assistance to automation will happen even faster across these functions."
-- "Over time, these companies could displace entrenched systems of record while competing for a much larger pool of enterprise spend that includes both software and labor budgets."
-- "As copilots evolve into agents that complete work end-to-end, the AI opportunity is expanding beyond the $1.5 trillion software market into the much vaster $40 trillion knowledge-work economy."
-- "AI applications that sell work, not software, tapping into labor and outsourced-services budgets."
-- "Owning intelligence will be a defining competitive advantage for application companies."
-- And 5 more.
+- And 9 more.
 
 ## The next frontier in AI monetization
 
@@ -287,9 +252,7 @@ Topics: Software, services and pricing. More from them: https://raw.githubuserco
 - "The next frontier in AI monetization will be how to charge for agent access (MCP), and Salesforce just showed us how this could look."
 - "The seat isn't going away, it is changing it's meaning: now it's a license to a defined amount of consumption."
 - "Unlimited agent access to SaaS threatens the seat-based revenue model."
-- "Companies (presumably) will need fewer seat licenses and more agent licenses."
-- "Unlimited agent access to SaaS threatens the seat-based revenue model. Companies (presumably) will need fewer seat licenses and more agent licenses."
-- "The seat isn't going away, it is changing it's meaning: now it's a license to a defined amount of consumption."
+- And 3 more.
 
 ## Our 2027 Outlook: 10 AI Predictions for the Enterprise
 
@@ -300,9 +263,7 @@ Topics: AI money; Compute and energy; Buying; Consumer AI. Agrees: Agents become
 - "Anthropic buys a major software incumbent" Jai Das and Kevin Burke.
 - "The compute market stays extremely tight through 2027" Jai Das and Kevin Burke.
 - "We also expect agents to begin influencing a double-digit percentage of transactions in core ecommerce categories." Jai Das and Kevin Burke.
-- "40 AI-native companies reach $1B in ARR" Jai Das and Kevin Burke.
-- "We predict Muse ends 2027 with 100M+ users, more than 10x growth, and we see it as the likeliest candidate to become the first personal agent used daily by a billion-plus people." Jai Das and Kevin Burke.
-- And 6 more.
+- And 8 more.
 
 ## Lots of companies are getting disrupted by AI. One is mine
 
@@ -321,10 +282,8 @@ Topics: Roles and teams; Security; GTM tools; Software, services and pricing. Ag
 - "The companies that win with AI will fund an internal GTM Systems & AI team and actually let them build."
 - "InfoSec and BT become the biggest blocker. The ones willing to partner with GTM and take some calculated risk are going to pull way ahead"
 - "Platforms are going to consolidate again."
-- "Consumption pricing is a shitshow. Finance is confused, I'm confused and I think the vendors are too. Credits, actions, API calls, tokens... nobody can forecast it"
-- "Biggest differentiator in 2027 will be how companies organize to build with AI rather than which AI tools they buy"
-- "Most companies will just buy copilot licenses nobody opens"
-- And 1 more.
+- "Fine, but they shouldn't own our intelligence"
+- And 3 more.
 
 ## 2027 predictions
 
@@ -333,11 +292,8 @@ Topics: Software, services and pricing; Buying; AI shopping; Search and AEO. Agr
 
 - "I think agentic shopping, the way it’s described today, will disappoint next year because people want to stay involved in the buying process."
 - "In 2027, I expect the number of people who use AI, like ChatGPT or Gemini, to find and evaluate products to continue exploding."
-- "When including Google’s AI clicks based on the percentage in my analysis, AI referral clicks in 2026 would make up 3.5-4.3% of total traffic and could reach 4.6-5.8% next year."
-- "I believe 2027 is the year we realize that replacing software subscriptions with vibe-coded solutions comes at a hefty security risk."
-- "The “SaaS is dead, just vibe code it” narrative hits a hard security wall."
 - "CyberSec tempers “SaaS is dead”"
-- And 3 more.
+- And 6 more.
 
 ## Bets on what we'll see more of in 2027
 
@@ -348,9 +304,7 @@ Topics: Roles and teams; Software, services and pricing; Buying; Search and AEO.
 - "❌ Getting found by AI ✅ Getting bought by AI"
 - "❌ Pumping AEO content onto your own site ✅ Winning the offsite citations AI actually uses"
 - "❌ Running brand ads ✅ Running your own creator army"
-- "❌ SDR → AE → CS handoffs ✅ One rep owning the whole funnel"
-- "❌ Selling seats ✅ Selling AI outcomes"
-- And 1 more.
+- And 3 more.
 
 ## Predictions for 2027
 
@@ -368,11 +322,8 @@ Topics: Science and robots; Security; Software, services and pricing; Enterprise
 
 - "As of June 2026, the majority of internet usage comes from agents. In 2027, everything gets rebuilt for this reality: search, databases, the tools developers use." Tobi Coker. (reported by someone else)
 - "We’ll find out how much of the AI market is real demand and how much is subsidized consumption." Jan Oberhauser. (reported by someone else)
-- "In 2027, intelligence becomes a commodity. We’re going to see some creative reinvention of business models." Peter Deng. (reported by someone else)
-- "Network effects will become more valuable as compounding efficiencies differentiate companies with access to the same intelligence." Peter Deng. (reported by someone else)
-- "Companies with compounding data loops, where each interaction improves the next, will start to pull away, and we’ll see a lot more companies focusing on the business models surrounding the intelligence." Peter Deng. (reported by someone else)
 - "The labs can copy a feature. They can’t copy a customer relationship." Viviana Faga.
-- And 26 more.
+- And 29 more.
 
 ## Gartner Unveils Top Strategic Predictions for 2027 and Beyond
 
@@ -381,11 +332,7 @@ Topics: Enterprise adoption; Agents; Security; Policy. Agrees: Vendor shakeout. 
 
 - "By 2030, 80 percent of organizations with public-facing AI will have experienced a cost exhaustion attack creating excessive AI cost."
 - "By 2030, insurers – not regulators – will drive AI governance, as strict underwriting standards for AI liability insurance will be required to reduce insurance costs."
-- "By 2029, 25% of Global 500 companies will continuously innovate componentized AI-powered offerings, creating a competitive moat that obsoletes fast follower strategies"
-- "By 2029, 60% of organizations deploying AI will establish a dedicated function responsible for mapping AI total cost to value or profit."
-- "By 2028, 60% of Global 500 companies will embed AI FinOps control at inference, shifting cost governance from reactive reporting to real-time optimization."
-- "By 2030, 80% of Global 500 companies will contractually make their CIO (or CAIO) the “Evidence Custodian” for AI accountability."
-- And 4 more.
+- And 8 more.
 
 ## My predictions for B2B in 2027
 
@@ -395,10 +342,8 @@ Topics: Software, services and pricing; Buying; GTM tools; Data and context. Agr
 - "Services will become the unexpected winner of the AI era"
 - "Product usage will go up while human engagement goes down. Customers might be getting more value out of your product while never actually logging into it."
 - "Your API documentation might become more important than your homepage."
-- "As the cost of building software collapses and AI becomes increasingly horizontal, product categories will start losing their meaning. Your integration partners, your infrastructure providers, and even your own customers may become your competitors."
-- "Companies will increasingly compete for ownership of the customer rather than ownership of a category."
-- "Companies will wake up to discover that a good chunk of their user base is no longer human"
-- And 10 more.
+- "Everyone will compete with everyone"
+- And 12 more.
 
 ## What does the State of AI Report predict for 2027?
 
@@ -408,10 +353,7 @@ Topics: Security; AI models; AI shopping; Agents. Agrees: Agents become buyers; 
 - "AI progress is moving so quickly that we expect AGI in 2027, the tenth anniversary of the State of AI Report."
 - "Visa or Mastercard introduces a dispute rule that assigns liability for purchases made by AI agents."
 - "A US state passes a law requiring businesses to accept cancellations and claims from consumers' AI agents."
-- "An agent halves its failure rate on new tasks after a month of customer work, without a model upgrade."
-- "A US regulator or exchange attributes an abnormal stock move to correlated orders from retail AI agents."
-- "An AI-led cyberattack steals the complete weights of a closed frontier model from a leading AI lab."
-- And 3 more.
+- And 6 more.
 
 ## What's Next for GTM? 2027 Predictions (33 GTM leaders)
 
@@ -419,12 +361,8 @@ Clay, report, 2026-12-15, 4K X views. https://www.clay.com/gtm-engineering/gtm-p
 Topics: Roles and teams; Sales; Marketing and brand; GTM tools. Agrees: Agents become buyers; Brand matters more; Vendor shakeout; Teams of agents; Smaller teams. Disagrees: Buying over building.
 
 - "2027 will be the year of GTM loops — self-learning GTM systems that improve autonomously over time. GTM loops will get integrated into everything from ad campaigns and outbound prospecting to forecasting the next best plays for sales, marketing, and CX." (reported by someone else)
-- "The work will all be unified under one role (maybe it's the GTM engineer or something close), and all other technical GTM roles will disappear." Patrick Spychalski. (reported by someone else)
-- "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process now costs less than renewing the generic one. So GTM vendors will need to prove they're infrastructure, not just a UI on top of your data." Isabelle Bensimon. (reported by someone else)
-- "You'll still build the infrastructure, but proactive agents will work with you to decide the best next step for each prospect, based on what worked for similar accounts before." Ben Broadley. (reported by someone else)
-- "I can see the ceiling rising for deeply technical GTM engineers whose work affects larger teams or influences bigger deals. Outbound-only work will probably lose some of its premium as more people get comfortable with the tools and the playbooks get easier to replicate." Sabrina Carver. (reported by someone else)
-- "GTM engineering becomes a shared skill across every revenue-touching team, and more of the work goes into creating demand and converting it into inbound than ever before. GTM engineering agencies will act as an extension of those teams on the larger builds." Leila Ergul Demir. (reported by someone else)
-- And 34 more.
+- "2027 will be the year of the proactive feedback loop." Ben Broadley. (reported by someone else)
+- And 38 more.
 
 ## From Intelligence to Impact: Our 2027 Applied AI Predictions
 
@@ -434,10 +372,8 @@ Topics: Enterprise adoption; Buying; Science and robots; Customer service. Agree
 - "AI agents become the new shopper of software and products." Alex Bard.
 - "As personal agents run around the clock at almost no cost, every business will get flooded with requests from software instead of people." Urvashi Barooah.
 - "The CIO becomes AI’s most important buyer." Patrick Chase.
-- "In 2027, the first AI-native HRIS will launch at scale, with CFOs, COOs, and CIOs joining the CHRO as buyers for a workforce where humans and agents share identity, permissions, and an org chart." Meera Clark.
-- "CIOs will control an increasing share of AI budgets, consolidating point solutions into AI-native platforms that automate work across the enterprise." Patrick Chase.
 - "1 billion people will use personal AI agents monthly in 2027." Alex Bard.
-- And 5 more.
+- And 7 more.
 
 ## Eight trends we're seeing for 2027: Insight's Investor predictions
 
@@ -446,11 +382,9 @@ Topics: Software, services and pricing; Roles and teams; Security; Agents. Agree
 
 - "AI’s next market is services, not software" (reported by someone else)
 - "Instead of having six or more roles as part of a sales process, I think it’ll whittle down to maybe two." Pablo Dominguez. (reported by someone else)
-- "The cost of switching SaaS vendors is a moat Jaffe expects to give way next. Leaving a vendor has historically meant moving data, retraining people, and rebuilding connections to other systems, and coding agents will soon be able to do much of that work." Lonne Jaffe. (reported by someone else)
 - "I don’t think we’re going to get autonomous agents working in 2027. I think we’re still going to be human in the loop." Praveen Akkiraju. (reported by someone else)
 - "Traditional SaaS protections start to fail in 2027" (reported by someone else)
-- "The only harnesses that survive are the ones that stay ahead of where the models are generalizing." George Mathew. (reported by someone else)
-- And 16 more.
+- And 18 more.
 
 ## 2027 AI business predictions: Five trends to watch
 
@@ -459,11 +393,8 @@ Topics: Jobs and economy; GTM tools; Customer service; Data and context. Agrees:
 
 - "AI’s next workforce surprise: Companies increase headcount"
 - "Enterprise apps are growing in value, as sources of AI data and governance. But they’re turning “invisible.” Employees access them, often without even knowing it, through agents."
-- "Agents are making it friction-free for them to send out a tidal wave of price and product comparisons and service questions. Human associates can’t address this kind of volume. You’ll need agents of your own to provide customized answers, prices, and service."
-- "The rise of small models, along with the need to securely and cost-effectively use frontier ones, should spur companies to evolve their architecture for AI. That means (among other upgrades) an “intelligence layer,” so agents draw on your data and expertise to meet your needs, and an “enterprise harness” to help keep your AI under your control."
-- "Agents are making it friction-free for them to send out a tidal wave of price and product comparisons and service questions."
 - "Agents on all sides: Customers, vendors, and allies speed up your AI adoption"
-- And 3 more.
+- And 6 more.
 
 ## Predictions 2027: AI Takes Over Business Buying, But Humans Retain Control
 
@@ -471,8 +402,8 @@ Forrester, essay, 2026-10-28, 8 LinkedIn likes. https://www.forrester.com/blogs/
 Topics: Buying. Agrees: Agents become buyers; Brand matters more; More cyberattacks. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/forrester.txt
 
 - "Agentic buying will play a role in 75% of B2B purchases."
-- "In 2027, buyers will start taking greater control of AI, not only in what they buy but also in how they buy. They will delegate more work to AI agents while becoming less tolerant of AI functionality that lacks clear value. They will use AI to expand and accelerate their analysis, then turn to people for validation, accountability, and confidence. The result will be a buying process in which machines do more of the work but human judgment matters more than ever."
 - "Risk reviews will delay or block one-third of enterprise AI software purchases."
+- And 1 more.
 
 ## Every AI company is heading for a massive churn in 2027
 
@@ -497,9 +428,7 @@ Topics: Software, services and pricing; Roles and teams; Marketing and brand. Ag
 
 - "CAC payback should be a key metric for every company in 2027. Churn is going to increase, contract durations are decreasing, gross margins are going to get squeezed"
 - "The Account Executive (AE) role is not dead, but mediocre AEs are cooked (as the kids say) in 2027."
-- "I think 2027 will be the year of marketing. Product needs to be great and you still need great sales reps (point #6), but better marketing will be critical in getting buyers’ attention."
-- "There was already a shift toward shorter-term contracts in 2026. This will accelerate in 2027."
-- "Mediocrity is the actual thing that AI is killing. AI is removing so much of the friction and creating a ton of alternatives. Mediocre products won’t survive."
+- And 3 more.
 
 ## Be Curious: Top Payments Predictions for 2027
 
@@ -510,7 +439,7 @@ Topics: AI shopping; Security. Agrees: Agents become buyers; Brand matters more.
 - "While it may take more time, in 2027, we will take great strides towards full agentic commerce."
 - "In 2027, we predict that trust will increasingly separate the winners from everyone else."
 - "The rising importance of PQC is not a prediction for 2027, it is a certainty."
-- "In 2027, the focus will rightfully shift from coins to core infrastructure."
+- And 1 more.
 
 ## The Squeeze Is On: Early Data From Exit Five's 2027 State of B2B Marketing
 
@@ -519,7 +448,7 @@ Topics: Marketing and brand. Agrees: Brand matters more. More from them: https:/
 
 - "Your budget is going to stay the same, but you have to grow more, and every new hire needs to be measured against AI productivity that nobody really knows how to measure yet."
 - "75% of marketers say leadership expects more from marketing in 2027. Only 34% say their budget is going up, and 59% of you say it’s flat or down."
-- "In-person events are the top pick for new budget at 56%."
+- And 1 more.
 
 ## Martech for 2027 (125 pages)
 
@@ -527,12 +456,8 @@ Scott Brinker and Frans Riemersma, report, 2026-12-01, 882 X views. https://cont
 Topics: Marketing and brand; GTM tools; Roles and teams; Data and context. Agrees: Brand matters more.
 
 - "I think we’re just about to see that in marketing, given where model capabilities are, with all these harness companies, Hightouch being one of them, and I’d like to think the leading one."
-- "If we had a stat on how many times a brand guidelines document is read and how important it is, it should go straight up and to the right in 2026 and 2027."
-- "The CDP turns from a tool that was once bought for user experience reasons (“Which tool can my marketing team adopt?”) into a question of which tool has the best infrastructure: which one will truly understand my data, provide that infrastructure to agents over MCP, and give me agents to help me use this customer data, rather than just providing UIs."
-- "I honestly believe this will change, and all of this will converge. I hypothesize that a large part of the product and tech skill set will move into growth roles on martech stacks."
-- "The people closest to where that segment of 1 and personalization of 1 gets delivered will, in my view, be the most sought-after resources in the next decade."
-- "In my view, folks who could marry business understanding with their data streams will also be one of the most sought-after skills as AI will make everything else hygiene."
-- And 15 more.
+- "I think some of the most important decisions will continue to be human-driven for the time being, made by marketers themselves."
+- And 19 more.
 
 ## 5 ABM predictions for 2027: why ABM ain't dead
 
@@ -543,7 +468,7 @@ Topics: Sales; Marketing and brand; GTM tools. More from them: https://raw.githu
 - "Target account selection finally gets its day in court"
 - "Third-party signals become table stakes"
 - "The SDR becomes a marketing channel"
-- "Reporting proves coverage and progression, not credit"
+- And 1 more.
 
 ## 2027 CX Predictions: Your Next Caller May Be an AI Agent
 
@@ -553,10 +478,7 @@ Topics: Customer service; Roles and teams; Buying; Software, services and pricin
 - "I think we are likely to see a rise in the role of the human in marketing and service in the coming year or so" (reported by someone else)
 - "In 2027, however, that honeymoon looks set to end abruptly, and CX AI investments will face a financial reckoning." (reported by someone else)
 - "Frontline jobs will become fewer and harder at the same time, and most firms aren’t ready." (reported by someone else)
-- "In 2027, the contact center becomes a fraud perimeter." (reported by someone else)
-- "In 2027, how quickly a brand gets you to a capable human will say more about it than its AI does." (reported by someone else)
-- "As AI becomes the experience layer, customers will increasingly interact with one agent rather than navigate separate acquisition, sales and service channels." (reported by someone else)
-- And 41 more.
+- And 44 more.
 
 ## 2027 CISO Predictions and the Threat Horizon
 
@@ -566,10 +488,7 @@ Topics: Security; Agents; Roles and teams. Agrees: More cyberattacks. More from 
 - "The agent becomes an insider risk"
 - "We expect many critical incidents to be caused by well-meaning but runaway agents, and attackers to use these same techniques to mask their own activity by unleashing the chaos monkeys to divert attention while they achieve their goals unscrutinized."
 - "Poisoning the agent supply chain"
-- "Expect the frequency of these major issues in critical open-source libraries to continue to increase into 2027 and beyond. Also, we appear to have been relatively unscathed so far but expect a major exploitation to occur through one of these critical open-source modules, and potentially one of the lesser-known foundational libraries that is part of every Linux operating system (maintained by a random person in Nebraska)."
-- "The patch window collapses below ability to remediate"
-- "AI-driven deepfake identity fraud goes industrial"
-- And 3 more.
+- And 6 more.
 
 ## My predictions for customer support in 2027
 
@@ -577,12 +496,8 @@ Marty Kausas (Pylon CEO), LinkedIn post, 2026-12-14, 373 LinkedIn likes. https:/
 Topics: Customer service; Roles and teams. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/marty-kausas.txt
 
 - "AI has enabled you to track "First Meaningful Response". It's an equally important metric. I see teams moving to it completely, and some teams who want to track both now."
-- "I believe CSAT is going away this year. We've already killed it internally at Pylon because it's so hard to measure well. What I think it's going to be replaced with is an industry wide AI Quality score. More on this from me soon..."
 - "Teams will become increasingly technical as the easy work moves to AI."
-- "Support vendors who don't publish public benchmarks that showcase quality, speed, and cost against foundation models are not going to be trusted."
-- "Humans are going to start asking their agents to submit support tickets. I haven't submitted a support ticket by hand, myself, for the past few months. I ask my AI to do it for me."
-- "Deflection / Resolution Rate was a great metric for the start of the industry's AI journey, but it doesn't actually measure great outcomes. You can "deflect" a ticket while providing a terrible customer experience."
-- And 3 more.
+- And 7 more.
 
 ## Marketing is about to get SUPER weird
 
@@ -592,10 +507,7 @@ Topics: Ads and media; Marketing and brand; Search and AEO; Buying. Agrees: Agen
 - "eyeballs move to social and OOH"
 - "more time on social means more dollars flow to organic and paid social marketing"
 - "the creatives matter more than ever before (quality, variety, and volume) and need to truly stand out and elicit an emotional response to stop the scroll"
-- "the only other surfaces available to attract or convert humans become OOH (things like billboards but also IRL events) and other ads (Google, ChatGPT, CTV, YouTube)"
-- "agents constantly scan your website, content (1st party and 3rd party mentions), and the internet for information on when and how to recommend your products"
-- "agents own the majority of discovery, education, comparison, and recommendation"
-- And 1 more.
+- And 4 more.
 
 ## 21 SEO predictions for 2027
 
@@ -606,9 +518,7 @@ Topics: Search and AEO; GTM tools; Marketing and brand. Agrees: Fewer seats and 
 - "2. Google still drives more traffic than all AIs combined"
 - "4. AI personalisation forces a rethink of prompt tracking"
 - "5. Optimising for AI agents becomes an SEO service"
-- "6. AI crawler analysis becomes standard in tech SEO"
-- "7. Off-site SEO rivals or overtakes on-site SEO"
-- And 10 more.
+- And 12 more.
 
 ## 2027 non-predictions for SEO, content marketing, and AI search
 
@@ -616,9 +526,7 @@ Ryan Law (Ahrefs content marketing director), LinkedIn post, 2026-12-21, 282 Lin
 Topics: Search and AEO; GTM tools. Agrees: Smaller teams; Vendor shakeout. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ryan-law.txt
 
 - "search content becomes largely automated. continued diminishing returns from search content will be met by leaner, smaller teams responsible for it. growing sophistication in agentic AI, MCP, and tool use means that a small team can be responsible for creating new content and keeping existing content updated."
-- "it will become totally normal to create content solely for machine consumption (a.k.a. "headless content"). we will shed the decades-old stigma, seeded by Google, attached to creating content for machines. more content will be created as a vessel for influencing AI-generated responses, not for people to actually read."
-- "we'll see more consolidation in standalone AEO/AI visibility tools. the latest wave of AI visibility tools will be forced into acquisitions and mergers, or else they will reposition as bigger, broader marketing platforms."
-- "Google won't punish websites for using AI, but they will punish them for scaling content outside of their area of topical authority. companies that refuse to accept the changing unit economics of content will continue to chase massive compounding month-over-month growth."
+- And 3 more.
 
 ## My sales predictions for 2027
 
@@ -627,11 +535,7 @@ Topics: Sales; Buying; Roles and teams; Software, services and pricing. Agrees: 
 
 - "Half of the AI SDR startups are gone or have pivoted by December. I've yet to meet an AI SDR that can truly book a meeting."
 - "Cold calling becomes the best channel again. Everyone's inbox is overrun with AI slop emails, so having true skills and a real voice will be a great help."
-- "Buyers will ask Claude about you before they take a call, and that will likely have even more of an impact on your close rate than any sexy sales motion."
-- ""We'll just build it ourselves" becomes the most common objection to any type of point solution. I saw a post about one buyer who threw this at Salesforce at renewal time and was able to cut their bill in half."
-- "Per seat pricing starts breaking down because, frankly, you can do the work of several seats with one agent, so the math does itself."
-- "Hiring a junior rep or an SDR will almost certainly come down to how they do on a live mock cold call or discovery call. Everyone is using AI at every stage of the hiring process, so true cold hard skills will be more important than ever."
-- And 2 more.
+- And 6 more.
 
 ## Bold predictions for AI in GTM and sales in 2027
 
@@ -641,10 +545,7 @@ Topics: Sales; Roles and teams; GTM tools; Buying. Agrees: Agents become buyers;
 - "the SDR role as we know it disappears. AI SDRs won't replace it (yet), GTM engineers will"
 - "outbound becomes an infrastructure problem, not a copy problem. average copywriter loses to the best data pipeline"
 - ""GTM engineer" stops being a niche title. every revenue team over 20 people will hire one"
-- "cold email volume drops for the first time in a decade. teams that send less get more replies (good offer + signal based outbound will win)"
-- "your CRM updates itself. reps never log a call again"
-- "buyers send their own agents to evaluate vendors. more bots than humans will read your website"
-- And 5 more.
+- And 8 more.
 
 ## 12 GTM Predictions for 2027
 
@@ -655,8 +556,7 @@ Topics: Sales; Buying; Software, services and pricing. More from them: https://r
 - "The companies selling AI agents will keep humans on outbound"
 - "Sending 10,000 people the same email will stop paying for itself"
 - "Companies will find out their lost deals weren't about price"
-- ""We'll move you over" will be the strongest offer in SaaS"
-- "You'll lose deals to your customer's own Claude Code"
+- And 2 more.
 
 ## 24 predictions for how enterprises will buy and run AI in 2027
 
@@ -667,20 +567,15 @@ Topics: Software, services and pricing; Enterprise adoption; Buying; Agents. Agr
 - "6. Three-year AI contracts will get much harder to sign."
 - "17. References will matter more than logo slides."
 - "3. AI firms that bill by the day will have to explain why."
-- "4. Paying to have your problem diagnosed will start to feel strange."
-- "7. Legal will ask where the code lives before procurement asks the price."
-- And 18 more.
+- And 20 more.
 
 ## Predictions from an SF founder and angel investor
 
 Robin Choy (Founder and angel investor), X post, 2026-12-17, 70K X views. https://x.com/ChoyRb/status/2133696270040461392
 Topics: AI money; Software, services and pricing; Jobs and economy; Security. Agrees: Smaller teams; More cyberattacks. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/robin-choy.txt
 
-- "1. Software gets solved for good. Anybody can recreate Salesforce-level complexity products in a single prompt and a few hours of agents work. Salesforce, Hubspot, Atlassian, Figma, all down another 50% or worse. Every influencer and their mother run one or multiple SaaS/agentic/mobile app. Users are the big winners. Cheap, high quality automation gives each individual hundreds of hours back…"
-- "2. … but Venture funding for software craters. New expectation for series A is $1m->$10m ARR in year one, and even then. 50+% of the YC F27 batch are hardware/industrials."
-- "3. AI layoffs hit again. Unemployment in the US goes beyond 6%."
-- "4. Models accelerate not decelerate. We get another Opus 4.5 moment, with a step function improvement that unlocks an entire new industry. Anthropic at >$3Tn market cap by the end of the year, OpenAI public and at >$2Tn. Astra 6.3 will look like a toy to us in a year."
-- "5. Security 9/11 happens. A massive cybersecurity incident, like a major bank gets hacked or a government website. Offense seems to be progressing much, much faster than defense right now and this doesn’t bode well for 2027."
+- "1. Software gets solved for good. Anybody can recreate Salesforce-level complexity products in a single prompt and a few hours of agents work. Salesforce, Hubspot, Atlassian, Figma, all down another 50% or worse. Every influencer and their mother run one or multiple SaaS/agentic/mobile app. Users are the big winners. Cheap…"
+- And 4 more.
 
 ## A few observations as we head into 2027
 
@@ -688,5 +583,4 @@ Christoph Janz (Point Nine managing partner), LinkedIn post, 2026-12-22, 180 Lin
 Topics: Enterprise adoption; Security; AI models. Agrees: More cyberattacks. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/christoph-janz.txt
 
 - "I'm skeptical that large incumbents can reinvent themselves fast enough. If it's hard for a 5-10 yo startup with a few hundred people to become truly AI-native, imagine a 50 yo corporation with tens of thousands of employees."
-- "It's hard to grasp what happens when a) billions of agents have access to our systems and data and b) attackers get access to Mythos-like models. A lot of shit will hit a lot of fans."
-- "I see no signs of this slowing down. If anything it's speeding up, as the frontier labs are all figuring out recursive self-improvement. So 2027 will be even crazier."
+- And 2 more.

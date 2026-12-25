@@ -1,0 +1,41 @@
+# Who replied to whom, part 3 of 3
+
+313 replies, quote posts and shares, grouped by the source they answer. These people really answered each other, or shared the other's post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+## To Emily Kramer (MKT1 cofounder)
+
+Emily Kramer said: "definitely expect to see B2B events that are a bit of a spectacle." https://www.linkedin.com/posts/emilykramer_2027-prediction-hot-dog-eating-contests-activity-7539058942920896512-9nmX
+
+- Keith Putnam-Delaney (Founder and growth guy): "If it’s mostly prompts and a spreadsheet, build it. Buy when the hard part is the data." https://www.linkedin.com/posts/keithputnamdelaney_emily-kramer-and-i-were-debating-what-marketers-activity-7528562044019662848-Xhak
+
+## To Natalie Marcotullio (Navattic growth lead)
+
+Natalie Marcotullio said: "in 2027 agents may do the annoying parts of booking a demo, like filling out the forms and scheduling, but not actually taking the demo (yet)." https://www.linkedin.com/posts/natalie-marcotullio_last-revenue-on-the-rocks-of-the-year-so-activity-7539353175204540416-xQgI
+
+- Erin Balsa (agrees): "Buyers won't decide on features but choose the product and MCP they like using better." https://www.linkedin.com/feed/update/urn:li:activity:7539353175204540416?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539353175204540416%2C7541147012432556032%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541147012432556032%2Curn%3Ali%3Aactivity%3A7539353175204540416%29
+
+## To Brendan Short (The Signal founder)
+
+Brendan Short said: "github repos will become the resume/“portfolio” for GTM Engineers in 2027" https://x.com/brendanjshort/status/2133661987423101131
+
+- Dave Gerhardt (Exit Five): "companies only having 5-10% of revenue for marketing if you're not one of the hot AI companies and most cases 2-5%" https://x.com/davegerhardt/status/2129951188846027254
+- Mike Yerke (Ex-Confluent, disagrees): "You’re an anon account no? Why not share the company. I’m kinda skeptical here tbh" https://x.com/mikeyerke/status/2128251615828423035
+
+## To Archana Dhankar (EMEA marketing VP)
+
+Archana Dhankar said: "AI assistants will be everywhere in 2027. Most of them still won't be allowed to press "buy"." https://www.linkedin.com/posts/archanadhankar_ai-b2bmarketing-agents-activity-7536708836800266240-YK8E
+
+- Marina Kogan (disagrees): "not sure a sponsored post counts for nothing though, plenty of analyst mentions are paid too, just dressed differently." https://www.linkedin.com/feed/update/urn:li:activity:7537071338423779344?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7537071338423779344%2C7539921084612022272%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539921084612022272%2Curn%3Ali%3Aactivity%3A7537071338423779344%29
+
+## To James May (Risk Ledger AI operations lead)
+
+James May said: "AI ops / Applied AI will become the fastest growing B2B SaaS function" https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
+
+- Raisa Belluyan: "A learning loop metric is produced by the team that owns the loop and scored against a set that same team curates." https://www.linkedin.com/feed/update/urn:li:activity:7539714649894744064?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539714649894744064%2C7540109148785561600%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540109148785561600%2Curn%3Ali%3Aactivity%3A7539714649894744064%29
+
+## To Evan Dunn (TitanX marketing head)
+
+Evan Dunn said: "Assume most of the sales tech you sign for in 2027 won't exist in its current form by the time the contract is up." https://x.com/evanpdunn/status/2130346898498163155
+
+- Gerry Hill (TitanX regional manager): "Before approving another sales hire, check what it costs your existing team to produce a qualified opportunity." https://www.linkedin.com/posts/beaccurate_before-approving-another-sales-hire-check-activity-7534377268933111811-83a5
+
