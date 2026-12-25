@@ -1,0 +1,51 @@
+# Maja Voje
+
+GTM Strategist. GTM operator. 310 X views, 179 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"❌ 30-person marketing team ✅ 1 operator running 50 agents" https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "❌ Getting found by AI ✅ Getting bought by AI" https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
+- Brand matters more: agrees. "❌ Running brand ads ✅ Running your own creator army" https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
+- Fewer seats and logins: agrees. "❌ Selling seats ✅ Selling AI outcomes" https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
+- Teams of agents: agrees. "❌ 30-person marketing team ✅ 1 operator running 50 agents" https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
+- Smaller teams: agrees. "❌ SDR → AE → CS handoffs ✅ One rep owning the whole funnel" https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
+
+## Every prediction I collected (9)
+
+From https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs (2026-12-14, 310 X views, 179 LinkedIn likes):
+
+- Roles and teams: "❌ 30-person marketing team ✅ 1 operator running 50 agents"
+- Buying: "❌ Getting found by AI ✅ Getting bought by AI"
+- Search and AEO: "❌ Pumping AEO content onto your own site ✅ Winning the offsite citations AI actually uses"
+- Marketing and brand: "❌ Running brand ads ✅ Running your own creator army"
+- Roles and teams: "❌ SDR → AE → CS handoffs ✅ One rep owning the whole funnel"
+- Software, services and pricing: "❌ Selling seats ✅ Selling AI outcomes"
+- Software, services and pricing: "❌ Chasing the mid-market ✅ Picking a lane: PLG or enterprise"
+
+From https://www.clay.com/gtm-engineering/gtm-predictions-2027 (2026-12-15, 4K X views):
+
+- Search and AEO: "Based on an independent survey of 300 go-to-market teams we conducted with Kyle Poyar, 2027 looks like the year teams will double down on AEO and signal-based outbound." (reported by someone else)
+
+From https://www.linkedin.com/feed/update/urn:li:activity:7526660198195761152 (2026-11-12):
+
+- GTM tools: "2.0, build next in 2027: a GTM-wide context layer, self-learning systems, personal AI as the new rep UI, agentic selling and reps running a fleet of agents."
+
+## Who replied to or shared Maja Voje (4)
+
+- Ariel Cohen (Swan AI GTM engineer), replied: "I'm watching GTM engineering 1.0 get replaced by 2.0" https://www.linkedin.com/posts/arielcohen-aigrowth_im-watching-gtm-engineering-10-get-replaced-activity-7532869780760866816-oK7b
+- Frank Sondors (Salesforge and Calendio CEO), disagrees: "I don't believe number 5 is a thing." https://www.linkedin.com/feed/update/urn:li:activity:7538110110741655552?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538110110741655552%2C7538119140620890112%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538119140620890112%2Curn%3Ali%3Aactivity%3A7538110110741655552%29
+- Bill Stathopoulos (SalesCaptain CEO), disagrees: "My money’s against one rep owning the whole funnel." https://www.linkedin.com/feed/update/urn:li:activity:7538110110741655552?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538110110741655552%2C7538209582624509953%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538209582624509953%2Curn%3Ali%3Aactivity%3A7538110110741655552%29
+- Ankit Modi (GTM strategist, RevPartners), agrees: "The '1 operator running 50 agents' one is already happening." https://www.linkedin.com/feed/update/urn:li:activity:7538110110741655552?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538110110741655552%2C7538117089983754240%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538117089983754240%2Curn%3Ali%3Aactivity%3A7538110110741655552%29
+
+## Who Maja Voje replied to or shared (4)
+
+- To Clay’s 33 voices, replied: "Let's add one more; more Clay" https://www.linkedin.com/feed/update/urn:li:ugcPost:7538627607932805120?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7538627607932805120%2C7538824051587428352%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538824051587428352%2Curn%3Ali%3AugcPost%3A7538627607932805120%29
+- To Alex Lindahl, shared it: "2027 will look different, so Alex Lindahl and I built the roadmap for 2.0." https://www.linkedin.com/feed/update/urn:li:activity:7526660198195761152
+- To Kyle Poyar, shared it: "Based on an independent survey of 300 go-to-market teams we conducted with Kyle Poyar" https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- To Ariel Cohen, agrees: "People will roast you on #3 - but I totally believe it is possible too" https://www.linkedin.com/feed/update/urn:li:activity:7539732804000063488?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539732804000063488%2C7540355894069391360%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540355894069391360%2Curn%3Ali%3Aactivity%3A7539732804000063488%29

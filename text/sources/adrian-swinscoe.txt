@@ -1,0 +1,21 @@
+# Adrian Swinscoe
+
+Customer service columnist. Analyst. 14 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"In 2027, however, that honeymoon looks set to end abruptly, and CX AI investments will face a financial reckoning." https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/
+
+## Where they stand on the shared predictions
+
+- Vendor shakeout: agrees. "In 2027, however, that honeymoon looks set to end abruptly, and CX AI investments will face a financial reckoning." https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/
+- Brand matters more: agrees. "I think we are likely to see a rise in the role of the human in marketing and service in the coming year or so" https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/
+
+## Every prediction I collected (2)
+
+From https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/ (2026-12-14, 14 LinkedIn likes):
+
+- Customer service: "I think we are likely to see a rise in the role of the human in marketing and service in the coming year or so" (reported by someone else)
+- Customer service: "In 2027, however, that honeymoon looks set to end abruptly, and CX AI investments will face a financial reckoning." (reported by someone else)

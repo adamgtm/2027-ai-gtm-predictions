@@ -1,0 +1,18 @@
+# Amit Bendov
+
+Gong cofounder and CEO. GTM operator. 181 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Agent attribution becomes a thing." https://www.linkedin.com/posts/amitbendov_if-ontology-was-the-ai-word-of-2026-my-bet-activity-7538920615190106113-3tqg
+
+## Every prediction I collected (4)
+
+From https://www.linkedin.com/posts/amitbendov_if-ontology-was-the-ai-word-of-2026-my-bet-activity-7538920615190106113-3tqg (2026-12-16, 181 LinkedIn likes):
+
+- GTM tools: "Agent attribution becomes a thing."
+- AI money: "Negative margins stop being a flex."
+- Agents: "Proactive, always-on agents go enterprise."
+- Agents: "Strength of evidence and verification are fundamental to agentic autonomy."

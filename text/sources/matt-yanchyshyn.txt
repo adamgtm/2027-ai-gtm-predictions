@@ -1,0 +1,19 @@
+# Matt Yanchyshyn
+
+AWS marketplace VP. Builder. 163 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Next year, I expect agents to start paying for the tools and data they use, within spending limits companies set in advance." https://www.linkedin.com/posts/mattgy_companies-spent-more-on-software-in-2026-activity-7539107315694780416-QYCs
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "Next year, I expect agents to start paying for the tools and data they use, within spending limits companies set in advance." https://www.linkedin.com/posts/mattgy_companies-spent-more-on-software-in-2026-activity-7539107315694780416-QYCs
+
+## Every prediction I collected (1)
+
+From https://www.linkedin.com/posts/mattgy_companies-spent-more-on-software-in-2026-activity-7539107315694780416-QYCs (2026-12-16, 163 LinkedIn likes):
+
+- AI shopping: "Next year, I expect agents to start paying for the tools and data they use, within spending limits companies set in advance. Take a look at the full report, including what it means for buyers and sellers in 2027."

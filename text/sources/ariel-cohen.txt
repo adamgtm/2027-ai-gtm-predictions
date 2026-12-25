@@ -1,0 +1,36 @@
+# Ariel Cohen
+
+Swan AI GTM engineer. GTM operator. 53 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"SDR > AE > CS handoffs -> one person owns the account" https://www.linkedin.com/posts/arielcohen-aigrowth_my-gtm-2027-predictions-1-agents-that-activity-7539732804000063488-HFpj
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "SDR > AE > CS handoffs -> one person owns the account" https://www.linkedin.com/posts/arielcohen-aigrowth_my-gtm-2027-predictions-1-agents-that-activity-7539732804000063488-HFpj
+- Agents become buyers: agrees. "Selling to people -> selling to their AI agents" https://www.linkedin.com/posts/arielcohen-aigrowth_my-gtm-2027-predictions-1-agents-that-activity-7539732804000063488-HFpj
+- Fewer seats and logins: agrees. "Logging in to tools -> asking for it in chat" https://www.linkedin.com/posts/arielcohen-aigrowth_my-gtm-2027-predictions-1-agents-that-activity-7539732804000063488-HFpj
+
+## Every prediction I collected (6)
+
+From https://www.linkedin.com/posts/arielcohen-aigrowth_my-gtm-2027-predictions-1-agents-that-activity-7539732804000063488-HFpj (2026-12-18, 53 LinkedIn likes):
+
+- Sales: "Agents that do tasks -> agents that own a KPI"
+- GTM tools: "Every rep with their own AI setup -> one shared GTM brain"
+- Roles and teams: "SDR > AE > CS handoffs -> one person owns the account"
+- Marketing and brand: "LinkedIn only -> X becomes a real B2B channel"
+- AI shopping: "Selling to people -> selling to their AI agents"
+- GTM tools: "Logging in to tools -> asking for it in chat"
+
+## Who replied to or shared Ariel Cohen (2)
+
+- Maja Voje (GTM Strategist), agrees: "People will roast you on #3 - but I totally believe it is possible too" https://www.linkedin.com/feed/update/urn:li:activity:7539732804000063488?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539732804000063488%2C7540355894069391360%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540355894069391360%2Curn%3Ali%3Aactivity%3A7539732804000063488%29
+- Jeremiah Teo (Charisma Business Coach), disagrees: "#8 is the only one I'd bet against, most buyers still won't let an agent sign a six-figure contract without a human in the loop." https://www.linkedin.com/feed/update/urn:li:activity:7539732804000063488?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539732804000063488%2C7540048080415469569%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540048080415469569%2Curn%3Ali%3Aactivity%3A7539732804000063488%29
+
+## Who Ariel Cohen replied to or shared (2)
+
+- To Alex Lindahl, replied: "I'm watching GTM engineering 1.0 get replaced by 2.0" https://www.linkedin.com/posts/arielcohen-aigrowth_im-watching-gtm-engineering-10-get-replaced-activity-7532869780760866816-oK7b
+- To Maja Voje, replied: "I'm watching GTM engineering 1.0 get replaced by 2.0" https://www.linkedin.com/posts/arielcohen-aigrowth_im-watching-gtm-engineering-10-get-replaced-activity-7532869780760866816-oK7b

@@ -1,0 +1,31 @@
+# Christoph Janz
+
+Point Nine managing partner. Investor. 180 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"I'm skeptical that large incumbents can reinvent themselves fast enough." https://www.linkedin.com/posts/christophjanz_a-few-observations-as-we-head-into-2027-activity-7541147040433754112--vqi
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "It's hard to grasp what happens when a) billions of agents have access to our systems and data and b) attackers get access to Mythos-like models. A lot of shit will hit a lot of fans." https://www.linkedin.com/posts/christophjanz_a-few-observations-as-we-head-into-2027-activity-7541147040433754112--vqi
+
+## Every prediction I collected (3)
+
+From https://www.linkedin.com/posts/christophjanz_a-few-observations-as-we-head-into-2027-activity-7541147040433754112--vqi (2026-12-22, 180 LinkedIn likes):
+
+- Enterprise adoption: "I'm skeptical that large incumbents can reinvent themselves fast enough. If it's hard for a 5-10 yo startup with a few hundred people to become truly AI-native, imagine a 50 yo corporation with tens of thousands of employees."
+- Security: "It's hard to grasp what happens when a) billions of agents have access to our systems and data and b) attackers get access to Mythos-like models. A lot of shit will hit a lot of fans."
+- AI models: "I see no signs of this slowing down. If anything it's speeding up, as the frontier labs are all figuring out recursive self-improvement. So 2027 will be even crazier."
+
+## Who replied to or shared Christoph Janz (3)
+
+- Alexander N. Jablovski, replied: "Incumbents rarely lose on capability; they lose on decision rights." https://www.linkedin.com/feed/update/urn:li:activity:7541147040433754112?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7541147040433754112%2C7541152719043215360%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541152719043215360%2Curn%3Ali%3Aactivity%3A7541147040433754112%29
+- Nick Nagatkin (2x Exited Founder), disagrees: "the gap isn't mostly about incumbents being slow. It's about liability structures, plain and simple" https://www.linkedin.com/feed/update/urn:li:activity:7541147040433754112?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7541147040433754112%2C7541189655396917249%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541189655396917249%2Curn%3Ali%3Aactivity%3A7541147040433754112%29
+- Payam Ghaderi (Senior Technical Product Manager), replied: "Watching teams ship wrong specs twice as fast because nobody locked down acceptance criteria, permissions, or rollback paths first" https://www.linkedin.com/feed/update/urn:li:activity:7541147040433754112?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7541147040433754112%2C7541555751870177280%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541555751870177280%2Curn%3Ali%3Aactivity%3A7541147040433754112%29
+
+## Who Christoph Janz replied to or shared (1)
+
+- To Nicolas Bustamante, agrees: "Exactly" https://x.com/chrija/status/2135878131332579462

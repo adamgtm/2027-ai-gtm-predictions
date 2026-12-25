@@ -1,0 +1,24 @@
+# IBM Institute for Business Value
+
+IBM business research group. Analyst. 1K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"executives anticipate a 49% increase in AI token expenditure in 2027" https://www.ibm.com/thought-leadership/institute-business-value/en-us/report/business-trends-2027
+
+## Every prediction I collected (7)
+
+From https://www.ibm.com/thought-leadership/institute-business-value/en-us/report/business-trends-2027 (2026-12-04):
+
+- Enterprise adoption: "AI productivity gains will come at a higher cost"
+- Agents: "AI authority will outpace security"
+- Enterprise adoption: "Yet executives anticipate a 49% increase in AI token expenditure in 2027 as AI becomes embedded across more employees, agents, applications, and workflows."
+- Enterprise adoption: "Culture will set the speed limit"
+- Enterprise adoption: "Every AI strategy will need an exit plan"
+- Agents: "By 2027, 63% of organizations plan to expand the number and types of decisions AI can make."
+
+From https://www.lesaffaires.com/communique-de-presse/rapport-dibm-cinq-tendances-pour-2027-mettent-en-lumiere-les-couts-de-lia-la-cybersecurite-les-risques-daffaires-et-linformatique-quantique/ (2026-12-07):
+
+- Agents: "Le pouvoir décisionnel de l’IA progressera plus vite que la sécurité"

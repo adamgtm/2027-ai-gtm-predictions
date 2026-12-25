@@ -1,0 +1,19 @@
+# Gary Marcus
+
+Marcus on AI author. Analyst. 166K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"My number one prediction is we will not get artificial general intelligence in 2027" https://aa.com.tr/en/americas/nyu-professor-warns-ai-valuations-unsustainable-predicts-no-agi-in-2027/4151160
+
+## Every prediction I collected (2)
+
+From https://aa.com.tr/en/americas/nyu-professor-warns-ai-valuations-unsustainable-predicts-no-agi-in-2027/4151160 (2026-12-07):
+
+- AI models: "My number one prediction is we will not get artificial general intelligence in 2027," (reported by someone else)
+
+From https://www.youtube.com/watch?v=buOTDWCIoQg (2026-11-29):
+
+- AI models: "we won't get to AGI in 2026 or seven." (reported by someone else)

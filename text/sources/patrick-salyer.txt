@@ -1,0 +1,51 @@
+# Patrick Salyer
+
+Mayfield partner. Investor. 618 X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Customers will pay for work completed, not seats." https://x.com/patricksalyer/status/2133025937952514453
+
+## Where they stand on the shared predictions
+
+- Fewer seats and logins: agrees. "Customers will pay for work completed, not seats." https://x.com/patricksalyer/status/2133025937952514453
+- Agents become buyers: agrees. "Successful startups will market to, sell to and onboard agents. If an agent can’t find, evaluate and start using your product, you won’t make the shortlist." https://x.com/patricksalyer/status/2133025937952514453
+- More cyberattacks: agrees. "As code commoditizes and AI driven breaches ramp up, security, governance and compliance become core value propositions for buy vs build." https://www.linkedin.com/posts/patricksalyer_2027-predictions-ai-app-technology-trends-activity-7539411799675351043-glxN
+- Buying over building: agrees. "As code commoditizes and AI driven breaches ramp up, security, governance and compliance become core value propositions for buy vs build." https://www.linkedin.com/posts/patricksalyer_2027-predictions-ai-app-technology-trends-activity-7539411799675351043-glxN
+
+## Every prediction I collected (21)
+
+From https://www.linkedin.com/posts/patricksalyer_2027-predictions-ai-native-company-building-activity-7538690988244967424-snsQ (2026-12-15, 90 LinkedIn likes):
+
+- Software development: "2. Adopt a Software Factor or Die"
+
+From https://www.linkedin.com/posts/patricksalyer_2027-predictions-ai-app-technology-trends-activity-7539411799675351043-glxN (2026-12-17, 70 LinkedIn likes):
+
+- Consumer AI: "1. The Chatbox Stops Being the Default AI UX Paradigm"
+- Software, services and pricing: "3. Every Software Company Becomes a Security, Governance and Compliance Company"
+- Enterprise adoption: "4. Model Capability Outpaces Enterprise Adoption"
+- Agents: "5. Long-Running Agents Favor Startups"
+- Software, services and pricing: "2. The Best Products Pair LLMs with Deterministic Code"
+- AI models: "6. Open Source Gets Good Enough"
+- AI models: "7. Frontier Models Improve in the Physical World"
+- AI models: "8. Frontier Models Improve at Determinism"
+
+From https://x.com/patricksalyer/status/2133025937952514453 (2026-12-16, 618 X views):
+
+- Sales: "5. Top-Down Selling Is Cool Again"
+- Buying: "7. Agents Become a Customer"
+- Software, services and pricing: "8. Breakout Companies Price on Outcomes"
+- Software, services and pricing: "1. Code Becomes a Commodity, Product & Diffusion are Differentiators"
+- Sales: "4. Shipping Is No Longer the Bottleneck"
+- Software development: "2. Adopt a Software Factory or Die"
+- Software, services and pricing: "3. Products Must Get Better with Every Use"
+- AI money: "9. Committed, Contracted Revenue Matters Again"
+
+From https://app.sandhill.io/posts/my-2027-predictions-part-1-ai-native-company-building-trends (2026-12-15):
+
+- Sales: "enterprise deals demand executive buyers" (reported by someone else)
+- Software, services and pricing: "shipping speed becomes table stakes" (reported by someone else)
+- Software, services and pricing: "products must improve through use" (reported by someone else)
+- AI money: "unit economics fundamentals resurface as differentiators" (reported by someone else)

@@ -1,0 +1,27 @@
+# Matt Curl
+
+Apollo.io CEO. GTM operator. 93 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"2027 is the year companies have to prove their AI investments worked." https://www.linkedin.com/posts/curlm_ive-spent-a-lot-of-time-this-year-talking-activity-7535818352770940928-vAJn
+
+## Where they stand on the shared predictions
+
+- Vendor shakeout: agrees. "2027 is the year companies have to prove their AI investments worked." https://www.linkedin.com/posts/curlm_ive-spent-a-lot-of-time-this-year-talking-activity-7535818352770940928-vAJn
+- Smaller teams: disagrees. "The headline you’re seeing everywhere right now is that AI means fewer people. I think that's backwards." https://www.linkedin.com/posts/curlm_ive-spent-a-lot-of-time-this-year-talking-activity-7535818352770940928-vAJn
+
+## Every prediction I collected (4)
+
+From https://www.linkedin.com/posts/curlm_ive-spent-a-lot-of-time-this-year-talking-activity-7535818352770940928-vAJn (2026-12-07, 93 LinkedIn likes):
+
+- Buying: "Agents are a new customer persona."
+- Sales: "The best go-to-market teams won't be the biggest or best funded."
+- Enterprise adoption: "2027 is the year companies have to prove their AI investments worked."
+- Enterprise adoption: "The winners in 2027 will be the companies asking what they can now afford to do that wasn't economically viable or practical before, not how many people they can eliminate."
+
+## Who replied to or shared Matt Curl (1)
+
+- David Malpass (CMO), replied: "Building out marketing at Eve, I hired about 40% the people I did at Apollo to do the same work." https://www.linkedin.com/feed/update/urn:li:activity:7535818352770940928?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7535818352770940928%2C7536051520614744064%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287536051520614744064%2Curn%3Ali%3Aactivity%3A7535818352770940928%29

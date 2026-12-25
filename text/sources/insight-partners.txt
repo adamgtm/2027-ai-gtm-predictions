@@ -1,0 +1,52 @@
+# Insight Partners
+
+13 investors and operators. Investor. 893 X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"AI’s next market is services, not software" "We’ve actually moved from a world of software as a service to service as software." https://www.insightpartners.com/ideas/predictions-2027/
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "how do I convince you to make a decision that the LLM probably already made for you?" Pablo Dominguez. https://www.insightpartners.com/ideas/predictions-2027/
+- Brand matters more: agrees. "It’s easy to build products, but it’s not easy to get distribution." Rachel Geller. https://www.insightpartners.com/ideas/predictions-2027/
+- More cyberattacks: agrees. "Cybersecurity might be the concern that’s front and center, because you’re going to have these unhinged agent swarms attacking everything all the time." Lonne Jaffe. https://www.insightpartners.com/ideas/predictions-2027/
+- Vendor shakeout: agrees. "I think we will continue to see large incumbents seeking AI-native acquisitions." Rachel Geller. https://www.insightpartners.com/ideas/predictions-2027/
+- Fewer seats and logins: agrees. "Customers increasingly expect to pay for the finished work." https://www.insightpartners.com/ideas/predictions-2027/
+- Teams of agents: disagrees. "I don’t think we’re going to get autonomous agents working in 2027. I think we’re still going to be human in the loop." Praveen Akkiraju. https://www.insightpartners.com/ideas/predictions-2027/
+- Services grow: agrees. "AI’s next market is services, not software" https://www.insightpartners.com/ideas/predictions-2027/
+- Smaller teams: agrees. "Instead of having six or more roles as part of a sales process, I think it’ll whittle down to maybe two." Pablo Dominguez. https://www.insightpartners.com/ideas/predictions-2027/
+- Buying over building: agrees. "Chief Business Officer Byron Lichtenstein expects 2027 to be the year companies stop trying to build everything in-house." https://www.insightpartners.com/ideas/predictions-2027/
+
+## Every prediction I collected (23)
+
+From https://www.insightpartners.com/ideas/predictions-2027/ (2026-12-14, 893 X views):
+
+- Software, services and pricing: "AI’s next market is services, not software" (reported by someone else)
+- Roles and teams: "Instead of having six or more roles as part of a sales process, I think it’ll whittle down to maybe two." Pablo Dominguez. (reported by someone else)
+- Software, services and pricing: "The cost of switching SaaS vendors is a moat Jaffe expects to give way next. Leaving a vendor has historically meant moving data, retraining people, and rebuilding connections to other systems, and coding agents will soon be able to do much of that work." Lonne Jaffe. (reported by someone else)
+- Agents: "I don’t think we’re going to get autonomous agents working in 2027. I think we’re still going to be human in the loop." Praveen Akkiraju. (reported by someone else)
+- Software, services and pricing: "Traditional SaaS protections start to fail in 2027" (reported by someone else)
+- Agents: "The only harnesses that survive are the ones that stay ahead of where the models are generalizing." George Mathew. (reported by someone else)
+- Software, services and pricing: "You’re not going to have SaaS gross margins, but we do think there’s a lot of value in that harness that takes the platform all the way down to the end user." John Wolff. (reported by someone else)
+- Customer service: "We haven’t seen much quantitative evidence of switching costs eroding yet, at least not as a drop in gross retention in 2026. But I think you’ll see it in lower expansion numbers, and it may start to show up in retention in 2027." Lonne Jaffe. (reported by someone else)
+- Software, services and pricing: "Chief Business Officer Byron Lichtenstein expects 2027 to be the year companies stop trying to build everything in-house." Byron Lichtenstein. (reported by someone else)
+- AI money: "Larger incumbent software companies can move faster by acquiring great AI products and then leveraging the existing customer base and distribution. I think we will continue to see large incumbents seeking AI-native acquisitions." Rachel Geller. (reported by someone else)
+- Buying: "how do I convince you to make a decision that the LLM probably already made for you?" Pablo Dominguez.
+- Marketing and brand: "It’s easy to build products, but it’s not easy to get distribution." Rachel Geller.
+- Software, services and pricing: "Customers increasingly expect to pay for the finished work."
+- Customer service: "The customer success function is going to be disrupted." Pablo Dominguez.
+- Compute and energy: "We’re going to be supply-constrained on GPUs, we’re going to be supply-constrained on data centers." Praveen Akkiraju. (reported by someone else)
+- AI money: "The hardware names see the revenue first, then that value may start to drift or accrue to the platforms and the applications.” His bet is that the application layer wins in the long run. “I believe we are still trending towards a place where, like we ultimately said, the value will accrue longer term to the application layer. That feels still intact." John Wolff. (reported by someone else)
+- Roles and teams: "As the cost of intelligence continues to fall, Jaffe expects judgment to become the limiting factor." Lonne Jaffe. (reported by someone else)
+- Security: "Say cyberattacks keep picking up in 2027. What you care about is protecting your systems from damage, outages, and stolen data. If pulling a human into the loop doesn’t make the defense more accurate or more capable, and it slows things down so much that you get breached instead of not breached, then at some point it starts to look like malpractice to force the human into the loop." Lonne Jaffe. (reported by someone else)
+- Security: "No company has yet connected the whole path from discovery to repair, he argues, and he expects large companies to be built there." Thomas Krane. (reported by someone else)
+- Enterprise adoption: "Banks and cloud-native companies will move first, in Krane’s view. Pharmaceutical, manufacturing, and airline companies will move more slowly because their older systems are tightly linked and easy to break." Thomas Krane. (reported by someone else)
+- Security: "Cybersecurity might be the concern that’s front and center, because you’re going to have these unhinged agent swarms attacking everything all the time." Lonne Jaffe. (reported by someone else)
+- Roles and teams: "The AI edge in 2027 is talent, not models" (reported by someone else)
+
+From https://coretakes.com/vc-view/insight-partners-eight-trends-were-seeing-for-2027 (2026-12-14):
+
+- Enterprise adoption: "George Mathew expects finance, tax, accounting and biology to follow code" George Mathew. (reported by someone else)

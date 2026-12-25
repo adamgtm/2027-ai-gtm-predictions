@@ -1,0 +1,105 @@
+# Jason Lemkin
+
+SaaStr. Investor. 39K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"If your app requires a human to log in, I’m out." "At SaaStr we have 21 agents and 3 humans, and I’m done investing for the three humans." https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "The vendors that win in 2027 will be the ones an agent can try, qualify, buy and cancel in minutes." https://www.saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents/
+- Fewer seats and logins: agrees. "If your app requires a human to log in, I’m out." https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/ "Seats will never grow like they used to." https://www.linkedin.com/posts/jasonmlemkin_i-think-as-we-look-to-2027-what-is-the-future-activity-7532850173899689984-Q5Kc
+- More cyberattacks: agrees. "Cyber Could Eat a Year of AI Savings. I Think Headcount Pays for It." https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/
+- Smaller teams: agrees. "if a big company needs another $20M to $50M for security, it will cut 1,000 or 2,000 jobs to get it." https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/
+- Buying over building: partly agrees. "I do think for 2027, this is going to be the death of many SaaS players and of vibe coding." https://www.tikr.com/blog/saastrs-jason-lemkin-predicts-2027-is-the-death-of-many-saas-players-salesforce-has-to-prove-him-wrong
+
+## Every prediction I collected (26)
+
+From https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/ (2026-12-17, 39K X views):
+
+- Buying: "If your app requires a human to log in, I’m out."
+- GTM tools: "Anyone whose pitch is “we’re the system of record” loses here. I won’t churn off my CRM. But every campaign Muse runs for me is one I don’t run there. It’s stealth churn. The vendor can accommodate the agent or fight it, and if you fight it, you just lose slowly."
+- Agents: "Horizontal agents are the big story of the first half of 2027, and they may get strangled just as they get good."
+- Compute and energy: "I think we’ll need 100x more compute by the second half of 2027, and I’m skeptical anyone catches that curve."
+- Compute and energy: "We spent 2026 talking about tokens, and next year we’ll run short of computers."
+- Software, services and pricing: "My guess is Adobe becomes Dropbox: 0% to 2% growth and great margins."
+- Roles and teams: "if a big company needs another $20M to $50M for security, it will cut 1,000 or 2,000 jobs to get it."
+- Roles and teams: "Cyber Could Eat a Year of AI Savings. I Think Headcount Pays for It."
+- Agents: "Agents won’t feel ambient until they’re as fast as a conversation, and nobody had been willing to spend the compute to get there."
+- AI money: "The Nvidia of late 2027 will be weaker in China, and weaker in what it can sell and who it can backstop. It’ll also be more predictable, and that’s what markets pay for. I’d take the over on $120, but only in the 50s on confidence."
+
+From https://www.linkedin.com/posts/jasonmlemkin_many-of-you-will-be-refounding-your-companies-activity-7533911730867933184-uOTD (2026-12-02, 30K X views):
+
+- Software, services and pricing: "Many of you will be refounding your companies in early 2027, and that's great"
+
+From https://x.com/jasonlk/status/2132254009431855608 (2026-12-13, 22K X views):
+
+- Software, services and pricing: "I would challenge every vendor in 2027 to move to monthly pricing"
+
+From https://www.linkedin.com/posts/jasonmlemkin_i-would-challenge-every-vendor-in-2027-to-activity-7541219772873748480-zEKy (2026-12-22, 201 LinkedIn likes):
+
+- Software, services and pricing: "Annual contracts will lead to much agent resistance No matter how much AEO and GEO you claim to do"
+
+From https://x.com/jasonlk/status/2131495488293683596 (2026-12-11, 19K X views):
+
+- Buying: "Things I won't do in 2027: - Log in. You must have a great MCP. I do not log in. Ever. - Annual contracts. I'm done unless I literally have no choice. They're a Trap. Agents should be free to leave."
+
+From https://cloud.substack.com/p/nothing-in-b2b-is-inevitable-anymore (2026-12-16, 5K X views):
+
+- Roles and teams: "By the end of 2027, a CRO’s first call may be for more agents."
+- Security: "In 2027, your agents will be attacked, and the person running them may be in marketing."
+
+From https://x.com/jasonlk/status/2136147071455637811 (2026-12-24, 5K X views):
+
+- Software, services and pricing: "Going into 2027, not sure I can say this enough: -> For 99.5% of folks, the risk isn’t folks vibe coded their own It’s that their agents and other agentic products run more and more workflows off your platform Every time they do less on your platform, less with your product, it’s stealth churn"
+
+From https://www.saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents/ (2026-12-16, 3K X views):
+
+- Buying: "The vendors that win in 2027 will be the ones an agent can try, qualify, buy and cancel in minutes."
+- Customer service: "Net retention that depends on customers not noticing is going down."
+
+From https://www.linkedin.com/posts/jasonmlemkin_i-think-as-we-look-to-2027-what-is-the-future-activity-7532850173899689984-Q5Kc (2026-11-29):
+
+- Software, services and pricing: "Seats will never grow like they used to."
+- Software, services and pricing: "Agents will route around massive price increases, and on their own, deprecate software and seats no longer needed"
+- Software, services and pricing: "Everyone at scale will need to build a compound startup, and quickly, often in Year 1"
+- Software, services and pricing: "Muse and Grok and other horizontal agents will easily fill many gaps (they already do for us) and first party agents will have to beat them"
+- Software, services and pricing: "Being a “System of Record” will slow churn, but ultimately, their astronomical storage and access costs will lead agents to route around them as often as practical"
+
+From https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/ (2026-12-20):
+
+- Software, services and pricing: "In B2B + AI, a product that stands still for six months can get replaced, sometimes by something the customer built themselves."
+
+From https://www.tikr.com/blog/saastrs-jason-lemkin-predicts-2027-is-the-death-of-many-saas-players-salesforce-has-to-prove-him-wrong (2026-12-01):
+
+- Software, services and pricing: "“I do think for 2027, this is going to be the death of many SaaS players and of vibe coding. I think it’s going to kill SaaS and vibe coding, because you can’t trust these apps.”" (reported by someone else)
+
+## Who replied to or shared Jason Lemkin (15)
+
+- Kieran Flanagan (Ex-HubSpot), disagrees: "Literally every agentic company right now is human centric, with agentic capabilities." https://x.com/searchbrat/status/2134338052352778422
+- Sangram Vajre (GTM Partners), shared it: "Jason Lemkin posted that he churned Notion after about seven years." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
+- Peep Laja (Wynter), shared it: "The final straw was an API their AI agent couldn't use." https://www.linkedin.com/posts/peeplaja_lots-of-companies-are-getting-disrupted-by-activity-7539298369366802432-qR4f
+- Evan Dunn (TitanX marketing head), replied: "Agents open the deal. Agents process the deal. A person decides." https://x.com/evanpdunn/status/2127810079281873027
+- Nick Mehta (Led Gainsight), replied: "One of the tricks of social media is that it traffics in an intentional lack of nuance." https://x.com/nrmehta/status/2133964487749464528
+- Samar Merchant-Birwadker (Founder and growth investor), joking: "Our 21 agents hired 400 sub-agents and they work so much harder" https://x.com/samar/status/2134373166323732494
+- James Kaikis (Founded PreSales Collective), replied: "does it matter if it’s humans or agents logging in as long as the outcome is there and the tokens are consumed?" https://x.com/JamesKaikis/status/2134144912941781126
+- thefunnyguys (Digital art collector), joking: "If anyone does want to make a human-centric, post-AGI, not-intelligence-bottlenecked, contrarian investment in 2027, DMs will be open" https://x.com/thefunnyguysNFT/status/2134234186584359116
+- Akshay Murthy (Backstory CEO), disagrees: "Human expertise and judgment are actually more important than ever." https://x.com/amurthy0/status/2134188763295478238
+- Harry Stebbings (20VC host), replied: "Why I will not make an investment in 2027 that is human-centric" https://x.com/HarryStebbings/status/2133994705981411459
+- Alexander Atzberger (Optimizely CEO), agrees: "He's right. And real refounding is hard. Very hard." https://www.linkedin.com/posts/aatzberger_saas-companies-are-refounding-call-it-activity-7540436114684166144-ce_2
+- Felipe Fajardo, disagrees: "Month to month works until the buyer is regulated." https://www.linkedin.com/feed/update/urn:li:activity:7538713253816811520?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538713253816811520%2C7538961165633187841%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538961165633187841%2Curn%3Ali%3Aactivity%3A7538713253816811520%29
+- Blagoja Golubovski (Product executive), disagrees: "Monthly pricing doesn't kill renewal drama, it spreads it across twelve months, where nobody sees it." https://www.linkedin.com/feed/update/urn:li:activity:7541219772873748480?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7541219772873748480%2C7541553860914380800%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541553860914380800%2Curn%3Ali%3Aactivity%3A7541219772873748480%29
+- Jeff Breunsbach (Head of Customer Success, Junction), replied: ""agents should be free to leave" is going to scare a lot of renewal teams." https://www.linkedin.com/feed/update/urn:li:activity:7538713253816811520?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538713253816811520%2C7538955227966656512%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538955227966656512%2Curn%3Ali%3Aactivity%3A7538713253816811520%29
+- Denis Efremov (Principal at R136 Ventures), replied: "Monthly pricing is the cool story while prices keep falling – nobody wants to lock in 12 months at today's rate when next quarter is cheaper." https://www.linkedin.com/feed/update/urn:li:activity:7541219772873748480?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7541219772873748480%2C7541890418385240064%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541890418385240064%2Curn%3Ali%3Aactivity%3A7541219772873748480%29
+
+## Who Jason Lemkin replied to or shared (6)
+
+- To Jacob Eiting, shared it: "it's also more competition for more dollars" https://x.com/jasonlk/status/2135161304071704698
+- To Sam Jacobs, replied: "“Effiencient growth” though became an excuse from 2022-2025 for declining growth" https://x.com/jasonlk/status/2134326165775245319
+- To Ashton Kutcher, replied: "more and more workflows will move to agents, making many SaaS products used just ... less" https://x.com/jasonlk/status/2135796620805734833
+- To Nick Mehta, replied: "Everyone will begin moving more and more workflows off their systems of records." https://x.com/jasonlk/status/2131626029353718085
+- To Robin Choy, replied: "95% of that revenue is no longer durable That leaves 5% worth investing in in 2027" https://x.com/jasonlk/status/2133742683139256702
+- To Nick Velkovski, replied: "It's what the agents "think" and recommend They may not be "right" but this is about what they pick Vs humans" https://x.com/jasonlk/status/2135021075255930985

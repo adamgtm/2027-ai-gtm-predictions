@@ -1,0 +1,23 @@
+# Nathan Gotch
+
+Rankability cofounder and CEO. GTM operator. 3K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"AI will enable significantly smaller agency execution teams" https://x.com/nathangotch/status/2123161981813424201
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "AI will enable significantly smaller agency execution teams" https://x.com/nathangotch/status/2123161981813424201
+
+## Every prediction I collected (5)
+
+From https://x.com/nathangotch/status/2123161981813424201 (2026-11-18, 3K X views):
+
+- Search and AEO: "Google AI Mode will become the default search experience"
+- Ads and media: "ChatGPT will reveal more query intelligence to advertisers (✅ already happening)"
+- Search and AEO: "Advanced SEO work will increasingly happen inside AI agent harnesses"
+- Search and AEO: "More small businesses will build internal AI SEO capabilities"
+- Roles and teams: "AI will enable significantly smaller agency execution teams"

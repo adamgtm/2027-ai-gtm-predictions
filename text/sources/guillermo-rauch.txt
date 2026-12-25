@@ -1,0 +1,19 @@
+# Guillermo Rauch
+
+Vercel CEO. Builder. 71K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"2027 will show us the rise of agentic organizations." https://x.com/rauchg/status/2135878253055508813
+
+## Where they stand on the shared predictions
+
+- Teams of agents: agrees. "The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses" https://x.com/rauchg/status/2135878253055508813
+
+## Every prediction I collected (1)
+
+From https://x.com/rauchg/status/2135878253055508813 (2026-12-23, 71K X views):
+
+- Agents: "2027 will show us the rise of agentic organizations. When you hear about “agent ensembles,” it’s not science fiction. The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses and scientific pursuits."

@@ -1,0 +1,20 @@
+# Exit Five survey
+
+B2B marketing survey. Analyst. 24 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"In-person events are the top pick for new budget at 56%." https://exitfive.com/newsletter/the-squeeze-is-on-early-data-from-exit-fives-2027-state-of-b2b-marketing/
+
+## Where they stand on the shared predictions
+
+- Brand matters more: agrees. "In-person events are the top pick for new budget at 56%." https://exitfive.com/newsletter/the-squeeze-is-on-early-data-from-exit-fives-2027-state-of-b2b-marketing/
+
+## Every prediction I collected (2)
+
+From https://exitfive.com/newsletter/the-squeeze-is-on-early-data-from-exit-fives-2027-state-of-b2b-marketing/ (2026-12-15, 24 LinkedIn likes):
+
+- Marketing and brand: "75% of marketers say leadership expects more from marketing in 2027. Only 34% say their budget is going up, and 59% of you say it’s flat or down."
+- Marketing and brand: "In-person events are the top pick for new budget at 56%."

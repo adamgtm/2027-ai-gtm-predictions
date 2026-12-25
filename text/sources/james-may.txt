@@ -1,0 +1,27 @@
+# James May
+
+Risk Ledger AI operations lead. Builder. 17 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"AI ops / Applied AI will become the fastest growing B2B SaaS function" https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
+
+## Where they stand on the shared predictions
+
+- Fewer seats and logins: agrees. "every SaaS product will be expected to play better with the buyer's own agents via MCP or CLI than it's own interface." https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
+- Buying over building: disagrees. "'Build yourself' is the the most attractive and viable route." https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
+
+## Every prediction I collected (4)
+
+From https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2 (2026-12-18, 17 LinkedIn likes):
+
+- Software, services and pricing: "5) "BYOA" - On the product side (buyer side if you're in RevOps) by the end of 2027, every SaaS product will be expected to play better with the buyer's own agents via MCP or CLI than it's own interface. Because of that, the real winners will be the companies selling quality measurement, clean data, and context aggregation."
+- Roles and teams: "1) AI ops / Applied AI will become the fastest growing B2B SaaS function - AI sprawl is real, the benefits are difficult to quantify, and it's one of the only areas right now that 'get AI to have a go' will not work. It needs a person to act as accountable human quality assurance, and provably do more with less AI."
+- Buying: "2) Enterprise AI really heats up as a software category - It's still too underserved. 'Build yourself' is the the most attractive and viable route. Available solutions feel too expensive and inflexible for smaller companies. Others moving into the space make their vested interest in integrating their core tool too obvious (hello Zoominfo and Notion)."
+- Enterprise adoption: "4) Compounded knowledge becomes a north-star metric. In AI Ops, quantifying the learning loop - proving that your systems are actually getting smarter, more accurate, and better contextualised over time - will become the key performance metric teams aspire to demonstrate."
+
+## Who replied to or shared James May (1)
+
+- Raisa Belluyan, replied: "A learning loop metric is produced by the team that owns the loop and scored against a set that same team curates." https://www.linkedin.com/feed/update/urn:li:activity:7539714649894744064?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539714649894744064%2C7540109148785561600%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540109148785561600%2Curn%3Ali%3Aactivity%3A7539714649894744064%29

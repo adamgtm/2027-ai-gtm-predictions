@@ -1,0 +1,34 @@
+# Ryan Law
+
+Ahrefs content marketing director. GTM operator. 282 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"it will become totally normal to create content solely for machine consumption" https://www.linkedin.com/posts/thinkingslow_my-2027-non-predictions-for-seo-content-activity-7540732811188539392-9c7K
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "continued diminishing returns from search content will be met by leaner, smaller teams responsible for it." https://www.linkedin.com/posts/thinkingslow_my-2027-non-predictions-for-seo-content-activity-7540732811188539392-9c7K
+- Vendor shakeout: agrees. "we'll see more consolidation in standalone AEO/AI visibility tools." https://www.linkedin.com/posts/thinkingslow_my-2027-non-predictions-for-seo-content-activity-7540732811188539392-9c7K
+
+## Every prediction I collected (5)
+
+From https://www.linkedin.com/posts/thinkingslow_my-2027-non-predictions-for-seo-content-activity-7540732811188539392-9c7K (2026-12-21, 282 LinkedIn likes):
+
+- Search and AEO: "search content becomes largely automated. continued diminishing returns from search content will be met by leaner, smaller teams responsible for it. growing sophistication in agentic AI, MCP, and tool use means that a small team can be responsible for creating new content and keeping existing content updated."
+- Search and AEO: "it will become totally normal to create content solely for machine consumption (a.k.a. "headless content"). we will shed the decades-old stigma, seeded by Google, attached to creating content for machines. more content will be created as a vessel for influencing AI-generated responses, not for people to actually read."
+- GTM tools: "we'll see more consolidation in standalone AEO/AI visibility tools. the latest wave of AI visibility tools will be forced into acquisitions and mergers, or else they will reposition as bigger, broader marketing platforms."
+- Search and AEO: "Google won't punish websites for using AI, but they will punish them for scaling content outside of their area of topical authority. companies that refuse to accept the changing unit economics of content will continue to chase massive compounding month-over-month growth."
+
+From https://x.com/thinking_slow/status/2134967119074770974 (2026-12-21, 6K X views):
+
+- Marketing and brand: "as search content becomes leaner and more revenue-efficient, budget and headcount will move into other, more creative forms of content marketing. we will see a resurgence of newsletters, personal blogging, original research, all distributed via social media."
+
+## Who replied to or shared Ryan Law (4)
+
+- Mohib Khan (Senior SEO Specialist), disagrees: "Points 2 and 4 pull against each other, and I think that's where 2027 gets messy." https://www.linkedin.com/feed/update/urn:li:activity:7540732811188539392?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540732811188539392%2C7540957196080304128%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540957196080304128%2Curn%3Ali%3Aactivity%3A7540732811188539392%29
+- Nenad Motika (CMO at BrandedItems), replied: "once production is automated, the bottleneck moves from writing to checking." https://www.linkedin.com/feed/update/urn:li:activity:7540732811188539392?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540732811188539392%2C7541036896827629569%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541036896827629569%2Curn%3Ali%3Aactivity%3A7540732811188539392%29
+- Alexey Vasilev (Founder at Unyly.org), replied: "A lot of what goes into headless pages is facts that expire: prices, plan limits, integrations, regional availability." https://www.linkedin.com/feed/update/urn:li:activity:7540732811188539392?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540732811188539392%2C7541022430987862016%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541022430987862016%2Curn%3Ali%3Aactivity%3A7540732811188539392%29
+- Zoltán SIPOS, replied: "The page written for the models rarely stays there." https://www.linkedin.com/feed/update/urn:li:activity:7540732811188539392?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540732811188539392%2C7541449563891523586%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541449563891523586%2Curn%3Ali%3Aactivity%3A7540732811188539392%29

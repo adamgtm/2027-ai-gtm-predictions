@@ -1,0 +1,63 @@
+# Felicis
+
+Its founders and investors. Investor. 16K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Human-in-the-loop dies in 2027." "Companies still routing every agent action past a person will move at human speed while their competitors move at machine speed." https://felicisnewsletter.substack.com/p/2027-predictions
+
+## Where they stand on the shared predictions
+
+- Brand matters more: agrees. "The labs can copy a feature. They can’t copy a customer relationship." Viviana Faga. https://felicisnewsletter.substack.com/p/2027-predictions
+- More cyberattacks: agrees. "In 2027, companies will be under constant attack from autonomous AI agents." Shachar Hirshberg, Artemis. https://felicisnewsletter.substack.com/p/2027-predictions
+- Vendor shakeout: agrees. "The AI conversation will shift from abstract promises of utopia to pragmatic proof of value: what did it solve, and what was the measurable return?" Mark Elliot, Lumaril. https://felicisnewsletter.substack.com/p/2027-predictions
+- Fewer seats and logins: agrees. "Agents don’t log in, so they don’t need seats. In 2027, a top-20 SaaS company will report its first year-over-year decline in paid seats, while customers do more work in the product than ever." Andy Berman, Runlayer. https://felicisnewsletter.substack.com/p/2027-predictions
+- Teams of agents: agrees. "Human-in-the-loop dies in 2027." Andy Berman, Runlayer. https://felicisnewsletter.substack.com/p/2027-predictions
+- Buying over building: partly agrees. "The AI apps everyone wrote off when the big labs moved in will be the ones still standing." Viviana Faga. https://felicisnewsletter.substack.com/p/2027-predictions "We’ll see a secular rotation out of software and into atoms." Sundeep Peechu. https://felicisnewsletter.substack.com/p/2027-predictions
+
+## Every prediction I collected (37)
+
+From https://www.felicis.com/blog/2027-predictions-from-founders-and-investors (2026-12-08, 16K X views, 4 LinkedIn likes):
+
+- Agents: "In 2027, the best enterprises will remove the human from the loop on whole classes of work and replace approval queues with policy: what an agent may do, with what data, under what limits, enforced in real time." Andy Berman. (reported by someone else)
+- Security: "AI agents will discover and exploit critical vulnerabilities faster than humans can even triage them." Irina Denisenko. (reported by someone else)
+- Software, services and pricing: "As capable models become cheaper and more interchangeable, businesses will be able to own, customize, and deploy intelligence for a growing range of tasks. Access to intelligence will no longer be a differentiator within many verticals." Peter Deng. (reported by someone else)
+- Science and robots: "As AI moves into the physical world, regions with grid capacity, industrial infrastructure, skilled trades, and civic ambition (especially across the heartland, Gulf Coast, and former manufacturing centers) will become the new centers of economic power." Ben Duffield. (reported by someone else)
+- Science and robots: "In 2027, investors will realize the real prize is reading organ biology from blood: diagnosing disease, guiding treatment, and revealing what systemic drugs like GLP-1s are actually doing across the body." Hamed Amini. (reported by someone else)
+
+From https://felicisnewsletter.substack.com/p/2027-predictions (2026-12-08, 16K X views, 4 LinkedIn likes):
+
+- Search and AEO: "As of June 2026, the majority of internet usage comes from agents. In 2027, everything gets rebuilt for this reality: search, databases, the tools developers use." Tobi Coker. (reported by someone else)
+- Enterprise adoption: "We’ll find out how much of the AI market is real demand and how much is subsidized consumption." Jan Oberhauser. (reported by someone else)
+- Software, services and pricing: "In 2027, intelligence becomes a commodity. We’re going to see some creative reinvention of business models." Peter Deng. (reported by someone else)
+- Software, services and pricing: "Network effects will become more valuable as compounding efficiencies differentiate companies with access to the same intelligence." Peter Deng. (reported by someone else)
+- Data and context: "Companies with compounding data loops, where each interaction improves the next, will start to pull away, and we’ll see a lot more companies focusing on the business models surrounding the intelligence." Peter Deng. (reported by someone else)
+- Marketing and brand: "The labs can copy a feature. They can’t copy a customer relationship." Viviana Faga.
+- Security: "In 2027, companies will be under constant attack from autonomous AI agents." Shachar Hirshberg.
+- Software, services and pricing: "Agents don’t log in, so they don’t need seats. In 2027, a top-20 SaaS company will report its first year-over-year decline in paid seats, while customers do more work in the product than ever." Andy Berman.
+- Security: "Response time will become a board metric." Shachar Hirshberg.
+- Enterprise adoption: "The AI conversation will shift from abstract promises of utopia to pragmatic proof of value: what did it solve, and what was the measurable return?" Mark Elliot. (reported by someone else)
+- Security: "The endpoint will re-emerge as a critical decision center for security." Elias “Lou” Manousos. (reported by someone else)
+- Software development: "As agents write all of our code, traditional source control platforms will buckle under the sheer volume of commits." Cole Driver. (reported by someone else)
+- Software, services and pricing: "The AI apps everyone wrote off when the big labs moved in will be the ones still standing." Viviana Faga. (reported by someone else)
+- AI money: "We’ll see a secular rotation out of software and into atoms." Sundeep Peechu. (reported by someone else)
+- Software development: "The AI coding boom has left us with the biggest pile of technical debt in history. In 2027, the bill will come due." Anjana Rajan. (reported by someone else)
+- Security: "In 2027, companies will be under constant attack from autonomous AI agents. As a result, boards will start treating cyber the way they treat financial controls." Shachar Hirshberg. (reported by someone else)
+- Science and robots: "Research output will surge exponentially as labs put hundreds of thousands of augmented lab agents to work." Tony Shi. (reported by someone else)
+- Security: "Human-speed cybersecurity will become obsolete." Irina Denisenko. (reported by someone else)
+- Science and robots: "In 2027, healthcare AI will be judged less by how human it sounds and more by whether it can safely get work done." Jeff Liu. (reported by someone else)
+- Compute and energy: "There will be a new crop of American boomtowns defined less by tax incentives than by speed-to-power and the ability to build." Ben Duffield. (reported by someone else)
+- Compute and energy: "In 2027, the U.S. grid will run out of headroom." Feyza Haskaraman. (reported by someone else)
+- Science and robots: "Fleet learning will separate the robotics companies that scale from the ones stuck in demo land." James Detweiler. (reported by someone else)
+- Science and robots: "Defense enters growth stage, with winners doubling down on what works and consolidating through M&A." Graham Littlehale. (reported by someone else)
+- Roles and teams: "The video game nerds everyone underestimated are about to become the backbone of the robot pilot workforce." Noah Schochet. (reported by someone else)
+- AI models: "In 2027, the world’s most accurate odds will come from machines." Yaser Sheikh. (reported by someone else)
+- Science and robots: "2027 is the year “impossible” gets retired as a category." Nikola Borisov. (reported by someone else)
+- AI models: "There will be at least one frontier U.S. open-source model." Anastasios Angelopoulos. (reported by someone else)
+- AI money: "The ideas that matter will come out of university labs, even if the AI market keeps pricing startups as if industry sets the pace." Michelle Delcambre. (reported by someone else)
+- Science and robots: "ChatGPT will become the largest front door for health systems." Nishith Khandwala. (reported by someone else)
+- Jobs and economy: "Agents and robots will begin to act like a new economic input that works like labor and scales like capital." Aydin Senkut. (reported by someone else)
+- Science and robots: "Leading health systems will use patterns in patient cells to spot problems early." Jon Wang. (reported by someone else)
+- Science and robots: "Chronic disease will become the biggest market for liquid biopsy." Hamed Amini. (reported by someone else)

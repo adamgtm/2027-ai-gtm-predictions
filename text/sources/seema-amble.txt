@@ -1,0 +1,16 @@
+# Seema Amble
+
+a16z investor. Investor. 3K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"2027 will be the year everything starts to look like engineering" https://x.com/seema_amble/status/2133363394321527186
+
+## Every prediction I collected (2)
+
+From https://x.com/seema_amble/status/2133363394321527186 (2026-12-17, 3K X views):
+
+- Marketing and brand: "marketing is the most obvious area - you can simulate and dynamically change your site experience and from there the product itself for each customer"
+- Agents: "2027 will be the year everything starts to look like engineering - across the enterprise as agents become the power user, teams will model, simulate, deploy, launch, and iterate like code."

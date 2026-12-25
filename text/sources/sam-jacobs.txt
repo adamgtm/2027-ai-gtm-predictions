@@ -1,0 +1,41 @@
+# Sam Jacobs
+
+Pavilion. GTM operator. 159 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"In 2027, we're going to see a move back to basics." "People will resume calling themselves sales or marketing and it will be a badge of honor." https://www.linkedin.com/posts/samfjacobs_in-2027-were-going-to-see-a-move-back-to-activity-7536436525362819072-9c4u
+
+## Where they stand on the shared predictions
+
+- Vendor shakeout: agrees. "2027 will sort out who is real and who is fake across the AI ecosystem." https://www.linkedin.com/posts/samfjacobs_in-2027-were-going-to-see-a-move-back-to-activity-7536436525362819072-9c4u
+
+## Every prediction I collected (6)
+
+From https://www.linkedin.com/posts/samfjacobs_predictions-for-2027-chaos-uncertainty-activity-7541514218223616000-MyoL (2026-12-23, 513 LinkedIn likes):
+
+- Enterprise adoption: "Some super AI-pilled AI-native companies will hit a growth wall and go from being worth billions to nothing"
+- Software, services and pricing: "Some legacy software businesses will find their mojo and reignite growth"
+- Roles and teams: "What you will need - A big budget to spend on tokens - A small budget to spend on headcount"
+
+From https://www.linkedin.com/posts/samfjacobs_in-2027-were-going-to-see-a-move-back-to-activity-7536436525362819072-9c4u (2026-12-09, 159 LinkedIn likes):
+
+- Roles and teams: "In 2027, we're going to see a move back to basics. People will resume calling themselves sales or marketing and it will be a badge of honor. All the folks that grabbed on to "hot" terms will be viewed similarly to crypto."
+- AI money: "2027 will sort out who is real and who is fake across the AI ecosystem."
+
+From https://x.com/samfjacobs/status/2135794125698105540 (2026-12-23, 321 X views):
+
+- Jobs and economy: "Predictions for 2027: - Chaos - Uncertainty - Complicated problems will be presented as simple - Simple problems will be presented as complicated - Over confident people that had a bit of luck will be wildly wrong"
+
+## Who replied to or shared Sam Jacobs (8)
+
+- Sangram Vajre (GTM Partners), agrees: "fair call put that GTM can be just an elevated pitch." https://www.linkedin.com/feed/update/urn:li:activity:7536436525362819072?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7536436525362819072%2C7536509979617558528%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287536509979617558528%2Curn%3Ali%3Aactivity%3A7536436525362819072%29
+- Peep Laja (Wynter), shared it: "Sam Jacobs (Pavilion) says traditional SaaS will keep losing pricing power." https://www.linkedin.com/posts/peeplaja_lots-of-companies-are-getting-disrupted-by-activity-7539298369366802432-qR4f
+- Jason Lemkin (SaaStr), replied: "“Effiencient growth” though became an excuse from 2022-2025 for declining growth" https://x.com/jasonlk/status/2134326165775245319
+- Andrea Mulligan (Chief Customer Officer and COO), replied: "Buy v Build is slowing sales cycles as ‘every’ prospect is pulling IT into the process to assess if they can just build it." https://www.linkedin.com/feed/update/urn:li:activity:7540868039106293760?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540868039106293760%2C7541233710344523776%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541233710344523776%2Curn%3Ali%3Aactivity%3A7540868039106293760%29
+- Andrey Levin (Sr. Director RevOps, Gainsight), replied: "Once you've put all your vendors out of business, you've also probably put a lot of your potential customers out of business too." https://www.linkedin.com/feed/update/urn:li:activity:7540868039106293760?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540868039106293760%2C7541238283280891904%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541238283280891904%2Curn%3Ali%3Aactivity%3A7540868039106293760%29
+- Jonathan Pautler (CEO), disagrees: "This doesn't match what I'm seeing in the market. This was the narrative last year when vibe coding was new." https://www.linkedin.com/feed/update/urn:li:activity:7540868039106293760?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540868039106293760%2C7541198272716161024%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541198272716161024%2Curn%3Ali%3Aactivity%3A7540868039106293760%29
+- Sid J. (Founder, Dockvine), disagrees: "There’s a reason companies choose to spend billions on something they can get for free in 5 minutes." https://www.linkedin.com/feed/update/urn:li:activity:7540868039106293760?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540868039106293760%2C7541476864293343232%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541476864293343232%2Curn%3Ali%3Aactivity%3A7540868039106293760%29
+- Brandon Owens (VP of Sales), replied: "The threat shows up in the renewal before it shows up as churn." https://www.linkedin.com/feed/update/urn:li:activity:7540868039106293760?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540868039106293760%2C7541554755051933696%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541554755051933696%2Curn%3Ali%3Aactivity%3A7540868039106293760%29

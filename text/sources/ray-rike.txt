@@ -1,0 +1,32 @@
+# Ray Rike
+
+Benchmarkit founder. Analyst. 11 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"More AI budget will come out of labor than out of software" https://www.linkedin.com/posts/rayrike_four-years-ago-today-chatgpt-was-launched-activity-7533195813267636224-KS3-
+
+## Where they stand on the shared predictions
+
+- Vendor shakeout: agrees. "AI software vendors and their internal buyers/champions who can prove measured outcomes and their economic value will win the 2027 AI software budget wars..." https://www.linkedin.com/posts/rayrike_four-years-ago-today-chatgpt-was-launched-activity-7533195813267636224-KS3-
+
+## Every prediction I collected (6)
+
+From https://www.linkedin.com/posts/rayrike_four-years-ago-today-chatgpt-was-launched-activity-7533195813267636224-KS3- (2026-11-30, 11 LinkedIn likes):
+
+- Software, services and pricing: "More AI budget will come out of labor than out of software"
+- Software, services and pricing: "The gap between multiples at ~ 20x for Accelerators, ~6x for operators and ~3.6x for Harvesters will widen, followed by a wave of take-privates and consolidation"
+- Enterprise adoption: "AI to ROI becomes a mandate from CFOs and Investors"
+- Buying: "AI software vendors and their internal buyers/champions who can prove measured outcomes and their economic value will win the 2027 AI software budget wars..."
+- Enterprise adoption: "Revenue per employee becomes the headline AI impact efficiency metric"
+
+From https://www.linkedin.com/posts/rayrike_do-you-ever-read-those-linkedin-prediction-activity-7536059593890701312-uvcd (2026-12-08, 7 LinkedIn likes):
+
+- Enterprise adoption: "The companies that pull ahead in 2027 will redesign processes for AI first, and they'll measure leading indicators long before the financial payback shows up."
+
+## Who Ray Rike replied to or shared (2)
+
+- To Menlo Ventures, shared it: "Here is what the data says about the 48 months since, and my top predictions for 2027." https://www.linkedin.com/posts/rayrike_four-years-ago-today-chatgpt-was-launched-activity-7533195813267636224-KS3-
+- To Leopold Aschenbrenner, shared it: "Last week I read the 167-page letter from Situational Awareness LP, Leopold Aschenbrenner's hedge fund" https://www.linkedin.com/posts/rayrike_situational-awareness-letter-analysis-activity-7538595750729912320-oUCn

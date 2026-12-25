@@ -1,0 +1,29 @@
+# Capgemini
+
+Technology consulting firm. Analyst. 1K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Agentic commerce – Agents on both sides of the transaction" https://www.capgemini.com/insights/research-library/top-tech-trends-of-2027/
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "Agentic commerce – Agents on both sides of the transaction" https://www.capgemini.com/insights/research-library/top-tech-trends-of-2027/
+- Teams of agents: agrees. "Multi-agent systems can coordinate complex processes, making enterprises more responsive and autonomous" https://www.capgemini.com/insights/research-library/top-tech-trends-of-2027/
+- More cyberattacks: agrees. "Machine-speed cyber – Cyber attacks now move at machine speed" https://www.capgemini.com/insights/research-library/top-tech-trends-of-2027/
+
+## Every prediction I collected (6)
+
+From https://www.capgemini.com/insights/research-library/top-tech-trends-of-2027/ (2026-12-03):
+
+- AI shopping: "Agentic commerce – Agents on both sides of the transaction"
+- Agents: "The multi-agentic enterprise – Agents interact in ways nobody designed"
+- Agents: "Trusted autonomy & Safe AI – From explainability to containment"
+- Security: "Machine-speed cyber – Cyber attacks now move at machine speed"
+- Science and robots: "Agentic R&D – Agentic R&D breaks the capacity limit"
+
+From https://www.lemondeinformatique.fr/donnees-ia/en-2027-l-autonomie-de-l-ia-mettra-les-entreprises-a-l-epreuve (2026-12-14):
+
+- Agents: "Le confinement de l'IA devient une priorité" (reported by someone else)

@@ -1,0 +1,31 @@
+# Reid Hoffman
+
+Greylock. Investor. 38K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Next year is going to be a cyber hurricane, right? It’s already started" https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "Next year is going to be a cyber hurricane, right? It’s already started" https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/
+
+## Every prediction I collected (4)
+
+From https://x.com/reidhoffman/status/2132854647056650420 (2026-12-15, 33K X views):
+
+- Security: "in 2027, we will need to accelerate our defenses in cybersecurity."
+
+From https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/ (2026-12-07):
+
+- Security: "“Next year is going to be a cyber hurricane, right? It’s already started,” the LinkedIn cofounder and Greylock partner told Fortune editor-in-chief Alyson Shontell onstage at Fortune Brainstorm AI in San Francisco on Dec. 7. “You already see elements of it.”" (reported by someone else)
+- Security: "“Well, the crazy thing is it’s above 0% that we need to rewrite the internet,”" (reported by someone else)
+- Security: "Asked about 2029, he said, “Well, it’ll be chaotic.”" (reported by someone else)
+
+## Who replied to or shared Reid Hoffman (3)
+
+- Edouard Harris (Gladstone AI co-founder), agrees: "Based on everything I know, Reid is right about this." https://x.com/harris_edouard/status/2130710855641973102
+- Stu Hirst (Trustpilot security chief), joking: "Sweet, double my pay." https://x.com/StuHirstInfoSec/status/2130652192155512851
+- Preetam (QuillAudits CEO), agrees: "Everything that is connected to the internet, will somehow be exploited." https://x.com/raopreetam_/status/2130302076022566975

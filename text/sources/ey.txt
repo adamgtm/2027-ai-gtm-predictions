@@ -1,0 +1,47 @@
+# EY
+
+Professional services firm. Analyst. 1K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Agents will break the seat as the unit of software value" https://www.ey.com/en_gl/insights/tech-sector/top-10-predictions-for-technology-companies-in-2027
+
+## Where they stand on the shared predictions
+
+- Fewer seats and logins: agrees. "Agents will break the seat as the unit of software value" https://www.ey.com/en_gl/insights/tech-sector/top-10-predictions-for-technology-companies-in-2027
+- Agents become buyers: agrees. "As agents advise and execute more transactions, platforms that have well-vetted trust and safety protocols will capture traffic, while merchants with strong customer pull will remain destination brands." https://www.ey.com/en_gl/insights/tech-sector/top-10-predictions-for-technology-companies-in-2027
+
+## Every prediction I collected (22)
+
+From https://partners.wsj.com/ey/cfo/m-and-a-in-2027-high-costs-of-capital-choosier-buyers-and-the-impact-of-ai/ (2026-12-16):
+
+- Enterprise adoption: "For U.S. companies, 2026 was all about AI adoption. In 2027, it will be all about AI monetization."
+- AI money: "The EY-Parthenon Deal Barometer projects U.S. deal volume for transactions of $100 million or more will rise 2% in 2027."
+- AI money: "Corporate M&A deal volume is expected to finish up about 20% versus 2025 levels, according to the Deal Barometer, compared with an expected 1% increase in PE."
+
+From https://www.ey.com/en_gl/insights/tech-sector/top-10-predictions-for-technology-companies-in-2027 (2026-12-14):
+
+- Buying: "Customer ownership will be up for grabs"
+- Software, services and pricing: "Agents will break the seat as the unit of software value"
+- Software, services and pricing: "Application software will be fair game"
+- AI money: "The key prediction for 2027 is that AI value will increasingly concentrate at the edges of the technology value chain, even as those boundaries continue to move."
+- Software, services and pricing: "AI will change the economics of IT services"
+- Security: "Cyber threats will drive autonomous security"
+- AI money: "Capital constraints will change the risk profile"
+- Policy: "AI capacity will follow capital and community consent"
+- AI models: "Geopolitics will redraw the technology map"
+- Compute and energy: "Memory prices will reset hardware margins and product roadmaps"
+- Science and robots: "The price of entry for robotics will shift"
+
+From https://www.ey.com/en_us/insights/mergers-acquisitions/m-and-a-outlook (2026-11-16):
+
+- AI money: "Deal activity in 2027 is expected to consolidate at historically high levels."
+- AI money: "US deal volume is expected to rise 2% in 2027, following three consecutive years of double-digit growth, leaving activity roughly 22% above its 2015-19 average."
+- AI money: "Corporate M&A is expected to consolidate at historically elevated levels after a strong 2026, while private equity (PE) deal activity gradually improves."
+- AI money: "Our Deal Barometer points to a further 2% increase in total US deal volume in 2027. Rather than another year of rapid expansion, the outlook is for corporate deal activity to consolidate at historically elevated levels and PE deal volume to rise 4%."
+- AI money: "Scenario analysis indicates that risks are tilted to the downside. In our pessimistic scenario, escalating geopolitical tensions and a sharp rise in risk aversion trigger an equity market correction and a tightening in financial conditions. Higher energy and input costs add to inflation pressures, keeping interest rates elevated, while weaker consumer spending and business investment push the economy into recession. In this scenario, total US deal volume for transactions over $100 million contracts by about 5% in 2027."
+- AI money: "Roughly 60% of CEOs expect to pursue strategic alliances over the next 12 months, while 51% plan to pursue M&A and an equal share expect to execute divestments."
+- AI money: "We expect corporate M&A volume to finish 2026 about 20% above last year and remain at historically high levels in 2027, roughly 30% above the pre-pandemic average."
+- AI money: "The Deal Barometer projects deal volume will finish 2026 about 1% above last year before accelerating to 4% growth in 2027."

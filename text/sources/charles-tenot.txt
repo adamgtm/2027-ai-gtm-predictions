@@ -1,0 +1,40 @@
+# Charles Tenot
+
+lemlist. GTM operator. 629 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Distribution becomes the moat" https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
+
+## Where they stand on the shared predictions
+
+- Brand matters more: agrees. "Distribution becomes the moat" https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
+- Vendor shakeout: disagrees. "M&A gets harder" https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
+- Fewer seats and logins: agrees. "When agents do the work, charging per human stops making sense." https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
+- More competition: agrees. "Products converge" https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
+
+## Every prediction I collected (13)
+
+From https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG (2026-12-05, 629 LinkedIn likes):
+
+- Marketing and brand: "Companies will compete on everything but the product: brand, content, events, people. Expect more creators in residence and more in-person events."
+- Sales: "No company will hand its distribution to AI alone. The best experience will be a human powered by AI."
+- Software, services and pricing: "Revenue follows usage and gets less predictable. SaaS valuations were built on predictable subscriptions, so the way companies are valued will change."
+- GTM tools: "Every tool goes headless One version for humans, one for agents. Tools that only work through their own interface will be worked around."
+- Roles and teams: "Sales becomes the safest office job"
+- Roles and teams: "Juniors who let AI do everything won't build those skills. The smart ones will use less AI early on."
+- Software, services and pricing: "When agents do the work, charging per human stops making sense."
+- Software, services and pricing: "Switching costs go to zero"
+- Software, services and pricing: "Recurring revenue becomes usage revenue"
+- AI money: "M&A gets harder AI can read every contract and every line of code in days. Buyers will find everything, and many deals will die in due diligence."
+- Software, services and pricing: "Mid-market is the safest segment"
+- Jobs and economy: "The junior-senior salary gap widens"
+- Jobs and economy: "Business acumen becomes the scarcest skill"
+
+## Who replied to or shared Charles Tenot (3)
+
+- Alex Vacca (Frontal AI cofounder), agrees: "Any role that needs the human touch is AI proof but you need to have the right skills too" https://www.linkedin.com/feed/update/urn:li:activity:7534957333504806915?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7534957333504806915%2C7535297965305843712%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287535297965305843712%2Curn%3Ali%3Aactivity%3A7534957333504806915%29
+- Frank Sondors (Salesforge and Calendio CEO), agrees: "Yes, strong observations here." https://www.linkedin.com/feed/update/urn:li:activity:7534957333504806915?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7534957333504806915%2C7534979026201825280%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287534979026201825280%2Curn%3Ali%3Aactivity%3A7534957333504806915%29
+- Kyle Racki (Proposify co-founder), agrees: "Agree hard with all of this." https://www.linkedin.com/feed/update/urn:li:activity:7534957333504806915?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7534957333504806915%2C7534984685433544704%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287534984685433544704%2Curn%3Ali%3Aactivity%3A7534957333504806915%29

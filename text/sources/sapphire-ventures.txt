@@ -1,0 +1,40 @@
+# Sapphire Ventures
+
+Jai Das and Kevin Burke. Investor. 26K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"OpenAI buys Sierra, and Sam Altman and Bret Taylor switch roles" "Will this definitely happen? We’re not sure. But we definitely think it should." https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "We also expect agents to begin influencing a double-digit percentage of transactions in core ecommerce categories." https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/
+- More cyberattacks: agrees. "An AI-enabled cyberattack causes $10B+ in damages" https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/
+- Vendor shakeout: agrees. "Anthropic buys a major software incumbent" https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/ "OpenAI buys Sierra, and Sam Altman and Bret Taylor switch roles" https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/
+
+## Every prediction I collected (12)
+
+From https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/ (2026-12-17, 26K X views, 28 LinkedIn likes):
+
+- AI money: "OpenAI buys Sierra, and Sam Altman and Bret Taylor switch roles" Jai Das and Kevin Burke.
+- AI money: "Anthropic buys a major software incumbent" Jai Das and Kevin Burke.
+- Compute and energy: "The compute market stays extremely tight through 2027" Jai Das and Kevin Burke.
+- Buying: "We also expect agents to begin influencing a double-digit percentage of transactions in core ecommerce categories." Jai Das and Kevin Burke.
+- AI money: "40 AI-native companies reach $1B in ARR" Jai Das and Kevin Burke.
+- Consumer AI: "We predict Muse ends 2027 with 100M+ users, more than 10x growth, and we see it as the likeliest candidate to become the first personal agent used daily by a billion-plus people." Jai Das and Kevin Burke.
+- AI money: "Several new categories should produce their first 10-figure run-rate company next year." Jai Das and Kevin Burke.
+- Security: "An AI-enabled cyberattack causes $10B+ in damages" Jai Das and Kevin Burke.
+- AI models: "Chinese open-weight models lose share" Jai Das and Kevin Burke.
+- Science and robots: "Physical AI gets its first $100B valuation" Jai Das and Kevin Burke.
+- AI money: "Anduril becomes the world’s most highly valued defense contractor" Jai Das and Kevin Burke.
+- Compute and energy: "The category is not going extinct, but we expect it to look much different by the end of 2027, with 1) several mergers of existing neoclouds and 2) hyperscalers and chip companies acquiring stalled assets at highly favorable prices." Jai Das and Kevin Burke.
+
+## Who replied to or shared Sapphire Ventures (5)
+
+- Ryan Walsh (RepVue CEO), joking: "I'm sure Sam Altman has a really small ego and he'll have no problem just stepping aside. Come on." https://x.com/ryan_c_walsh/status/2133959755139788802
+- Pat McGovern (Runs Accipiter Labs), disagrees: "there's zero chance sama is going to downgrade from running openai to manage customer support bots" https://x.com/pw_mcgovern/status/2133938807074386091
+- Steven Xi (Eastlink Capital founder), agrees: "I agree that Bret has a way better trackrecord as an CEO" https://x.com/StevenXi07/status/2133825194888511900
+- Matt Slotnick, disagrees: "some extremely generous "AI native" classifications here. lol" https://x.com/matt_slotnick/status/2133963848608833592
+- Anshu Sharma (Skyflow CEO), replied: "$10B ai cyberattack, and other "fun" predictions for '27." https://x.com/anshublog/status/2133635130136916285

@@ -1,0 +1,28 @@
+# Alex Campos
+
+Cloudera field CTO. Builder. 316 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Models and agents move to where the data lives, under the company's own control, not the other way around." https://www.linkedin.com/posts/campossalex_ai-agenticai-dataarchitecture-activity-7539223030804357120-Em1r
+
+## Where they stand on the shared predictions
+
+- Companies own their AI: agrees. "Models and agents move to where the data lives, under the company's own control, not the other way around." https://www.linkedin.com/posts/campossalex_ai-agenticai-dataarchitecture-activity-7539223030804357120-Em1r
+
+## Every prediction I collected (5)
+
+From https://www.linkedin.com/posts/campossalex_ai-agenticai-dataarchitecture-activity-7539223030804357120-Em1r (2026-12-17, 316 LinkedIn likes):
+
+- Data and context: "Ontology moves from theory to architecture Agents need to know what "customer", "asset" or "incident" mean across systems. A shared semantic layer turns raw data into context they can reason over."
+- Data and context: "Streamhouse becomes the data layer for agents Agents act in real time, so they can't reason on yesterday's batch. Streaming and lakehouse merge into one architecture: fresh events, open table formats, and history in one place."
+- Agents: "Agent proliferation hits every enterprise Every team, every SaaS tool, and every vendor ships its own agents. Soon companies will run more agents than they can name."
+- Agents: "Agent governance becomes a data problem Every tool call, retrieval, and decision is an event that has to be streamed, stored, traced, and replayed. Without it, there is no trust and no way to measure impact."
+- Data and context: "Private AI wins Models and agents move to where the data lives, under the company's own control, not the other way around."
+
+## Who replied to or shared Alex Campos (2)
+
+- Ilya Pupko (Solution and Platform Architect), disagrees: "Agree with the direction on #5, but "private" is doing a lot of work here." https://www.linkedin.com/feed/update/urn:li:activity:7539223030804357120?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539223030804357120%2C7539885459670315008%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539885459670315008%2Curn%3Ali%3Aactivity%3A7539223030804357120%29
+- Tarun Agarwal (Maritime AI Product Leader), replied: "ask three people in a ship management office for a vessel's daily fuel consumption and you'll get three correct answers" https://www.linkedin.com/feed/update/urn:li:activity:7539223030804357120?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539223030804357120%2C7539513298262827009%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539513298262827009%2Curn%3Ali%3Aactivity%3A7539223030804357120%29

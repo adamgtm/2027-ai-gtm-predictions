@@ -1,0 +1,28 @@
+# Mustafa Suleyman
+
+Microsoft AI CEO. Builder. 307K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"But another concern I have had for a while is the arrival of SSAs (Self Sustaining Agents). Next year they’ll be able to generate their own revenues, own assets (probably crypto), use their profits to buy their own compute and operate with increasing autonomy." https://x.com/mustafasuleyman/status/2129423138874401075
+
+## Every prediction I collected (3)
+
+From https://x.com/mustafasuleyman/status/2129423138874401075 (2026-12-06, 307K X views):
+
+- Agents: "another concern I have had for a while is the arrival of SSAs (Self Sustaining Agents). Next year they’ll be able to generate their own revenues, own assets (probably crypto), use their profits to buy their own compute and operate with increasing autonomy."
+
+From https://x.com/mustafasuleyman/status/2130418019352392024 (2026-12-08, 41K X views):
+
+- Agents: "Agent generated tokens 10x greater than human generated on Open Router. 2027 will probably be a further 100x on top."
+
+From https://www.youtube.com/watch?v=buOTDWCIoQg (2026-11-29):
+
+- AI models: "within 12 to 18 months, quote, I think we're going to have human-level performance on most, if not all, professional tasks." (reported by someone else)
+
+## Who replied to or shared Mustafa Suleyman (2)
+
+- Aaron Bastani (Novara Media cofounder), replied: "You don’t need to believe in the singularity to grasp how disruptive this stuff will be for market systems and (what was) the middle class." https://x.com/AaronBastani/status/2129902144287305969
+- David Shapiro (AI writer), disagrees: "The world will soon be utterly saturated with AI building shell companies and learning to grift each other" https://x.com/DaveShapi/status/2129435236689686617

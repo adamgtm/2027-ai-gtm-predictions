@@ -1,0 +1,24 @@
+# BCG
+
+Survey of 398 revenue leaders. Analyst. No post with views found. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Sixty-five percent of revenue leaders expect headcount to grow over the next year" "Revenue leaders are not choosing between growth levers next year, they are pulling several at once." https://www.bcg.com/press/19october2026-chief-revenue-officers-do-more-with-more-ai-agenda
+
+## Where they stand on the shared predictions
+
+- Smaller teams: disagrees. "Sixty-five percent of revenue leaders expect headcount to grow over the next year" https://www.bcg.com/press/19october2026-chief-revenue-officers-do-more-with-more-ai-agenda
+
+## Every prediction I collected (3)
+
+From https://www.bcg.com/press/19october2026-chief-revenue-officers-do-more-with-more-ai-agenda (2026-10-19):
+
+- Sales: "Sixty-five percent of revenue leaders expect headcount to grow over the next year, with 22% expecting growth by more than 10%. Additionally, 72% expect sales and revenue budgets to increase, and 91% expect quotas or productivity requirements per seller to rise." BCG survey of 398 revenue leaders.
+
+From https://www.aihr.com/blog/hr-trends/ (2026-09-22):
+
+- Jobs and economy: "BCG estimates that AI will substantially reshape 50% to 55% of U.S. jobs within three years."
+- Jobs and economy: "More than 60% of the leaders BCG surveyed expect de-skilling to become a material threat within three to five years."

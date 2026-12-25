@@ -1,0 +1,41 @@
+# Leopold Aschenbrenner
+
+Situational Awareness founder. Investor. 568K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"We expect 2027 to bring three years of AI progress in one" https://x.com/RealNickMugalli/status/2126551695756824671
+
+## Every prediction I collected (16)
+
+From https://x.com/RealNickMugalli/status/2126551695756824671 (2026-11-28, 76K X views):
+
+- AI models: "We expect 2027 to bring three years of AI progress in one; a jump from GPT-4 (high schooler) to Opus 5.5 (summer associate and L5 engineer?) on top of current models by EOY27."
+- AI models: "80th percentile: 6.2 years of progress in 2027 / Median: 3.0 years of progress in 2027 / 20th percentile: 1.8 years of progress in 2027"
+
+From https://x.com/nicbstme/status/2126777747385008387 (2026-11-28, 46K X views):
+
+- Enterprise adoption: "The typical company goes from under 0.1% to over 1% of opex spent on models" (reported by someone else)
+- Agents: "2027 is the year of the virtual department: hundreds of agents working for weeks under manager agents." (reported by someone else)
+- Agents: "White-collar work gets its Claude Code moment: 2027 brings the drop-in remote knowledge worker." (reported by someone else)
+- Policy: "Labs coordinating, state rules or US-China guardrails slow progress down (he calls this near-certain)" (reported by someone else)
+- AI money: "Anthropic + OpenAI pass $500B of combined revenue run rate by end of 2027 (about $130B today)" (reported by someone else)
+- Science and robots: "A "ChatGPT moment" for robotics in 2027" (reported by someone else)
+- AI models: "Claude fully automates 50% of Anthropic's research by June 2027, and 95% by November 2027" (reported by someone else)
+- AI models: "Automated researchers better than the best humans by end of 2027" (reported by someone else)
+- AI models: "Superintelligence in 2028, "a civilization of alien geniuses"" (reported by someone else)
+- AI money: "Anthropic alone approaching $1T of run rate by end of 2027, when the market expects $120-200B" (reported by someone else)
+- Compute and energy: "Compute earning hundreds of dollars per GPU-hour, up from about $1" (reported by someone else)
+- AI money: "400+ of the S&P 500 worth little within five years, Nvidia included" (reported by someone else)
+- AI money: "Anthropic and OpenAI exit 2027 with over $1 trillion of combined revenue run rate." (reported by someone else)
+
+From https://forecastingresearch.org/research/recursive-self-improvement (2026-11-24, 33 X views):
+
+- AI models: "“ it is strikingly plausible that by 2027, models will be able to do the work of an AI researcher/engineer”"
+
+## Who replied to or shared Leopold Aschenbrenner (2)
+
+- Nicolas Bustamante (AI at Microsoft, founded Fintool), shared it: "15 predictions from Leopold Situational Awareness letter!" https://x.com/nicbstme/status/2126777747385008387
+- Ray Rike (Benchmarkit founder), shared it: "Last week I read the 167-page letter from Situational Awareness LP, Leopold Aschenbrenner's hedge fund" https://www.linkedin.com/posts/rayrike_situational-awareness-letter-analysis-activity-7538595750729912320-oUCn

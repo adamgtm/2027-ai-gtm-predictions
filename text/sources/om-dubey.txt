@@ -1,0 +1,32 @@
+# Om Dubey
+
+Lucidity founder’s office. GTM operator. 35 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Nobody opens the CRM anymore. Agents write to it." https://www.linkedin.com/posts/om-dubey_my-predictions-for-gtm-in-2027-screenshot-activity-7537743130524180480-6PXH
+
+## Where they stand on the shared predictions
+
+- Fewer seats and logins: agrees. "Nobody opens the CRM anymore. Agents write to it." https://www.linkedin.com/posts/om-dubey_my-predictions-for-gtm-in-2027-screenshot-activity-7537743130524180480-6PXH
+- Vendor shakeout: agrees. "GTM tool stacks shrink by half. Most of it runs in one chat." https://www.linkedin.com/posts/om-dubey_my-predictions-for-gtm-in-2027-screenshot-activity-7537743130524180480-6PXH
+
+## Every prediction I collected (8)
+
+From https://www.linkedin.com/posts/om-dubey_my-predictions-for-gtm-in-2027-screenshot-activity-7537743130524180480-6PXH (2026-12-13, 35 LinkedIn likes):
+
+- Roles and teams: ""GTM engineer" peaks as a title. By December, it's just a skill."
+- GTM tools: "Nobody opens the CRM anymore. Agents write to it."
+- GTM tools: "Routing rules get written in plain English."
+- Sales: "Monday pipeline calls become an agent's memo."
+- Sales: "AI forecasts beat the AE's commit call. Few CROs will say it out loud."
+- Sales: "Cold calls make a comeback. Email becomes bots replying to bots."
+- GTM tools: "GTM tool stacks shrink by half. Most of it runs in one chat."
+- Roles and teams: "Startups hire generalists before a VP Sales."
+
+## Who replied to or shared Om Dubey (2)
+
+- Sripathi Chakkravarthi (SaaS Sales simplified), disagrees: "hmm 'GTM engineer' has already peaked and its a RevOps skill" https://www.linkedin.com/feed/update/urn:li:activity:7537743130524180480?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7537743130524180480%2C7537902964825300992%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287537902964825300992%2Curn%3Ali%3Aactivity%3A7537743130524180480%29
+- Chris Muldoon (CEO at Punch!), joking: "Cold calls coming back I'll happily take." https://www.linkedin.com/feed/update/urn:li:activity:7537743130524180480?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7537743130524180480%2C7537894029519364096%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287537894029519364096%2Curn%3Ali%3Aactivity%3A7537743130524180480%29

@@ -1,0 +1,31 @@
+# Gerry Hill
+
+TitanX regional manager. GTM operator. 12 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Original evidence will take a bigger share of marketing budgets." https://www.linkedin.com/posts/beaccurate_10-gtm-predictions-for-2027-these-draw-activity-7538528832673452032-0kSA
+
+## Where they stand on the shared predictions
+
+- Brand matters more: agrees. "Original evidence will take a bigger share of marketing budgets." https://www.linkedin.com/posts/beaccurate_10-gtm-predictions-for-2027-these-draw-activity-7538528832673452032-0kSA
+- Vendor shakeout: agrees. "AI’s time savings will need a defense and proof of value." https://www.linkedin.com/posts/beaccurate_10-gtm-predictions-for-2027-these-draw-activity-7538528832673452032-0kSA
+
+## Every prediction I collected (8)
+
+From https://www.linkedin.com/posts/beaccurate_10-gtm-predictions-for-2027-these-draw-activity-7538528832673452032-0kSA (2026-12-15, 12 LinkedIn likes):
+
+- Sales: "2. TAM suppression will fade. Big, supposedly impossible markets will be back. Teams using Clay to filter the same visible signals risk converging on the same buyers. I expect more businesses to catalogue their larger eligible market, discovering need and timing before those buyers appear on everyone else’s list."
+- Sales: "3. More outbound budgets will fund market learning. Conversations establish ownership, priority and timing that desk research can leave unresolved. A team that captures those facts can change its targeting, messaging and follow-up long before a meeting is booked."
+- GTM tools: "4. More data decisions will include the labour bill. A cheap list can become expensive once you include the paid hours spent trying to reach its contacts. A higher price per record can still mean a lower cost per qualified conversation."
+- Enterprise adoption: "5. AI’s time savings will need a defense and proof of value. I expect finance to ask what happens to the released hours. More qualified opportunities, an avoided hire and a less busy afternoon have different economic values."
+- Marketing and brand: "7. Original evidence will take a bigger share of marketing budgets. As content gets cheaper to produce, credible operating data and customer experience become more valuable to someone trying to justify a purchase internally."
+- Sales: "8. More pilots will have to prove an operating model. Buyers will ask whether ordinary users, within their actual systems and constraints, can repeat the result at the proposed cost. Exceptional pilot support needs to be accounted for."
+- Customer service: "9. Implementation will influence more expansion decisions. Resolving a workflow, ownership or adoption problem can unlock the next deployment. That will pull sales leadership further into making the existing customer investment work."
+- Sales: "10. Trusted distribution will attract more investment. Referrals and networks. PE and partner networks can open doors through existing relationships. A common owner or a trusted introduction still leaves each customer needing its own reason to buy. Repeatable sponsorship, deployment and renewal will determine what those relationships are worth."
+
+## Who Gerry Hill replied to or shared (1)
+
+- To Evan Dunn, replied: "Before approving another sales hire, check what it costs your existing team to produce a qualified opportunity." https://www.linkedin.com/posts/beaccurate_before-approving-another-sales-hire-check-activity-7534377268933111811-83a5

@@ -1,0 +1,25 @@
+# Xiaoyin Qu
+
+AgentSky founder. Builder. 99K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"2027 will be the year of massive layoffs and also the beginning of agent-first organizations." https://x.com/quxiaoyin/status/2127999707112943990
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "2027 will be the year of massive layoffs and also the beginning of agent-first organizations." https://x.com/quxiaoyin/status/2127999707112943990
+
+## Every prediction I collected (3)
+
+From https://x.com/quxiaoyin/status/2127999707112943990 (2026-12-02, 99K X views):
+
+- Roles and teams: "2027 will be the year of massive layoffs and also the beginning of agent-first organizations."
+- Roles and teams: "2027 will be the year a company with <10 employees burning 100B tokens a month beat corporations with 1000 employees in productivity, agility and innovation. Dinosaur corporations will start sinking for the first time."
+- Jobs and economy: "AI adoption means massive reduction of legacy jobs, and urgent demand for new ones."
+
+## Who replied to or shared Xiaoyin Qu (1)
+
+- Soups Ranjan (Sardine cofounder and CEO), replied: "Inference to host open weights models or any post trained model that takes off is the main business opportunity here" https://x.com/soupsranjan/status/2134785726332207611

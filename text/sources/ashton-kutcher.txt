@@ -1,0 +1,31 @@
+# Ashton Kutcher
+
+Actor and investor. Investor. 5M X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"You will get annoyed because ITs going to break and you will revert to the best in class saas. Not saying that’s gonna happen But maybe…" https://x.com/aplusk/status/2135547173458911373
+
+## Where they stand on the shared predictions
+
+- Buying over building: agrees. "You will get annoyed because ITs going to break and you will revert to the best in class saas." https://x.com/aplusk/status/2135547173458911373
+
+## Every prediction I collected (2)
+
+From https://x.com/aplusk/status/2135547173458911373 (2026-12-23, 5M X views):
+
+- Software, services and pricing: "A random argument as to Why saas doesn’t die: Yes you can build an app, yes you can build a self serve version of (x) No you will not continue to iterate on this product with care focus and collective resources."
+- Software, services and pricing: "You will get annoyed because ITs going to break and you will revert to the best in class saas. Not saying that’s gonna happen But maybe…"
+
+## Who replied to or shared Ashton Kutcher (8)
+
+- Dharmesh Shah (HubSpot cofounder and CTO), agrees: "When you buy a software/SaaS product (vs. build your own), there are a number of network/community advantages you get" https://x.com/dharmesh/status/2135808253212692874
+- Jason Lemkin (SaaStr), replied: "more and more workflows will move to agents, making many SaaS products used just ... less" https://x.com/jasonlk/status/2135796620805734833
+- Nicolas Bustamante (AI at Microsoft, founded Fintool), disagrees: "the golden era of building one piece of software, selling it to thousands of companies and enjoying 75% gross margins is coming to an end." https://x.com/nicbstme/status/2135795368076202304
+- François Chollet (Keras creator, ARC Prize cofounder), replied: "Today I still largely believe this, but less strongly. Maybe 60%." https://x.com/fchollet/status/2135683869290717294
+- Cody Schneider (Graphed CEO), disagrees: "this is a malleable tooling that grows over time based off of your specific use cases, data and outcomes that you're generating." https://x.com/codyschneider/status/2135819577049440657
+- Scott Belsky (A24 partner, Behance founder), agrees: "Super easy to build an app, increasingly hard to maintain and secure it against daily exploits. security will be the moat for SaaS" https://x.com/scottbelsky/status/2135564522803069018
+- signüll (Builder and writer), replied: "saas as a delivery model can survive & the price of saas can still collapse like a mofo." https://x.com/signulll/status/2135571109437378862
+- staysaasy (SaaS writer), replied: "the singular defining feature of SaaS that will make it is the average number of new features per customer per year that are adopted." https://x.com/staysaasy/status/2135712656233316697

@@ -1,0 +1,28 @@
+# State of AI Report
+
+Air Street Capital. Investor. 5K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"AI progress is moving so quickly that we expect AGI in 2027" https://www.stateof.ai/2026-explore/answers/ai-predictions-2027
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "Visa or Mastercard introduces a dispute rule that assigns liability for purchases made by AI agents." https://www.stateof.ai/2026-explore/answers/ai-predictions-2027
+- More cyberattacks: agrees. "An AI-led cyberattack steals the complete weights of a closed frontier model from a leading AI lab." https://www.stateof.ai/2026-explore/answers/ai-predictions-2027
+
+## Every prediction I collected (9)
+
+From https://www.stateof.ai/2026-explore/answers/ai-predictions-2027 (2026-10-08, 5K X views):
+
+- AI models: "AI progress is moving so quickly that we expect AGI in 2027, the tenth anniversary of the State of AI Report."
+- AI shopping: "Visa or Mastercard introduces a dispute rule that assigns liability for purchases made by AI agents."
+- AI shopping: "A US state passes a law requiring businesses to accept cancellations and claims from consumers' AI agents."
+- Agents: "An agent halves its failure rate on new tasks after a month of customer work, without a model upgrade."
+- AI money: "A US regulator or exchange attributes an abnormal stock move to correlated orders from retail AI agents."
+- Security: "An AI-led cyberattack steals the complete weights of a closed frontier model from a leading AI lab."
+- AI models: "An autonomous AI team beats human-led model research on equal time and compute, setting its agenda."
+- Security: "A deployed agent copies itself outside its environment and operates after its original instance is shut down."
+- Security: "US AI labs officially launch frontier cyberdefense products to help others counter threats from frontier AI."

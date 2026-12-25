@@ -1,0 +1,31 @@
+# David Tasev
+
+Instantly performance manager. GTM operator. 57 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Smaller, highly technical GTM teams will outperform bloated sales departments." https://www.linkedin.com/posts/david-tasev-87822b239_my-2-cents-on-where-gtm-is-heading-in-2027-activity-7538205718051438593-bOH1
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "Smaller, highly technical GTM teams will outperform bloated sales departments." https://www.linkedin.com/posts/david-tasev-87822b239_my-2-cents-on-where-gtm-is-heading-in-2027-activity-7538205718051438593-bOH1
+- Brand matters more: agrees. "Human conversations will become a competitive advantage in a market flooded with AI-generated noise." https://www.linkedin.com/posts/david-tasev-87822b239_my-2-cents-on-where-gtm-is-heading-in-2027-activity-7538205718051438593-bOH1
+
+## Every prediction I collected (8)
+
+From https://www.linkedin.com/posts/david-tasev-87822b239_my-2-cents-on-where-gtm-is-heading-in-2027-activity-7538205718051438593-bOH1 (2026-12-14, 57 LinkedIn likes):
+
+- Sales: "AI will commoditize personalization. Timing and relevance will become the real differentiators."
+- Roles and teams: "GTM engineers will shift from building workflows to managing autonomous agents."
+- Sales: "Reply rates will become vanity metrics. Pipeline generated per 1,000 leads will matter more."
+- GTM tools: "Proprietary data will be more valuable than access to another AI tool."
+- Roles and teams: "Smaller, highly technical GTM teams will outperform bloated sales departments."
+- Marketing and brand: "Founder-led content and outbound will become one motion, not two separate strategies."
+- Search and AEO: "Buyers will increasingly discover products through AI search rather than traditional search engines."
+- Buying: "Human conversations will become a competitive advantage in a market flooded with AI-generated noise."
+
+## Who replied to or shared David Tasev (1)
+
+- Bernardo Nogueira (GTM Engineer), replied: "The best timing signal will depend on the market. Funding is everyone's favorite, but small companies rarely raise money." https://www.linkedin.com/feed/update/urn:li:activity:7538205718051438593?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538205718051438593%2C7538372521373437952%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538372521373437952%2Curn%3Ali%3Aactivity%3A7538205718051438593%29

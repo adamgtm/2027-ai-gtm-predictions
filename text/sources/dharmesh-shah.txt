@@ -1,0 +1,31 @@
+# Dharmesh Shah
+
+HubSpot cofounder and CTO. Builder. 140K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Security is going to be a really, really big deal in 2027" https://x.com/dharmesh/status/2135808253212692874
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "What AI giveth with vibe coding, it taketh away by increased risk of security attacks." https://x.com/dharmesh/status/2135808253212692874
+- Buying over building: agrees. "I'm in agreement with @aplusk here, but I'd take it further. When you buy a software/SaaS product (vs. build your own), there are a number of network/community advantages you get" https://x.com/dharmesh/status/2135808253212692874
+
+## Every prediction I collected (1)
+
+From https://x.com/dharmesh/status/2135808253212692874 (2026-12-23, 140K X views):
+
+- Security: "(Security is going to be a really, really big deal in 2027). What AI giveth with vibe coding, it taketh away by increased risk of security attacks."
+
+## Who replied to or shared Dharmesh Shah (4)
+
+- David Cancel (Serial entrepreneur, investor), agrees: "1. Who patches it when a security hole shows up? 2. Who fixes it when it breaks and the person who built it has moved on?" https://x.com/dcancel/status/2136190389820211441
+- Jared Sleeper (Avenir partner), replied: "a huge amount of SaaS “R&D” was about managing the tradeoffs that come with selling fundamentally one product to thousands of customers" https://x.com/JaredSleeper/status/2135851490501603405
+- Zack Zhu, disagrees: "This is probably the weakest defense from a SaaS founder." https://x.com/the_zack_zhu/status/2135913678772052318
+- Hrush Bhatt (Fincent builder), disagrees: "1. Bloat & Complexity - that’s what “collective ideas” welcomed into the product." https://x.com/hrushb/status/2136006468579340616
+
+## Who Dharmesh Shah replied to or shared (1)
+
+- To Ashton Kutcher, agrees: "When you buy a software/SaaS product (vs. build your own), there are a number of network/community advantages you get" https://x.com/dharmesh/status/2135808253212692874

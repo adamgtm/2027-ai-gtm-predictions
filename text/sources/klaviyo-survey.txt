@@ -1,0 +1,29 @@
+# Klaviyo survey
+
+250 US brand leaders. Analyst. 450 X views, 36 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"64% believe AI assistants or agents will play a role in the purchase journey for more than 10% of their company's revenue by the end of 2027." https://www.klaviyo.com/solutions/ai/predictions
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "64% believe AI assistants or agents will play a role in the purchase journey for more than 10% of their company's revenue by the end of 2027." https://www.klaviyo.com/solutions/ai/predictions
+- Brand matters more: agrees. "In our survey of brand leaders, 62% said they think brand will become more valuable in an era where consumers increasingly use AI agents to make purchasing decisions." https://www.klaviyo.com/solutions/ai/predictions
+
+## Every prediction I collected (10)
+
+From https://www.klaviyo.com/solutions/ai/predictions (2026-12-01, 450 X views, 36 LinkedIn likes):
+
+- Buying: "64% believe AI assistants or agents will play a role in the purchase journey for more than 10% of their company's revenue by the end of 2027."
+- Search and AEO: "13% of brand leaders say they already spend meaningful dollars specifically to influence how AI systems recommend their products, and another 75% expect to by the end of 2027, according to our survey."
+- Marketing and brand: "In our survey of brand leaders, 62% said they think brand will become more valuable in an era where consumers increasingly use AI agents to make purchasing decisions."
+- AI shopping: "AI will become your brand’s new sales associate"
+- AI shopping: "AI agents will come between you and your customers, and their loyalty will be at stake"
+- Search and AEO: "AI will be the next big acquisition channel, and the next gatekeeper"
+- AI shopping: "Shoppers won’t hand AI their credit cards just yet"
+- Marketing and brand: "AI will make strong brands stronger"
+- Marketing and brand: "AI marketing agents will take over the work between the brief and the results"
+- Enterprise adoption: "2027 will be the year AI has to pay for itself"

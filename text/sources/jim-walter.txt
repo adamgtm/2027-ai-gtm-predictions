@@ -1,0 +1,22 @@
+# Jim Walter
+
+SentinelLABS threat researcher. Analyst. 5K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"We expect at least one RaaS-affiliate mass-exploitation wave against AI orchestration platforms in 2027." https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "We expect at least one RaaS-affiliate mass-exploitation wave against AI orchestration platforms in 2027." https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/
+
+## Every prediction I collected (4)
+
+From https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/ (2026-12-10, 5K X views):
+
+- Agents: "In 2027, we will see that chain shrink to a single item, a compromised AI agent." (reported by someone else)
+- Security: "Going forward, exposed AI agents will become the new edge device, the low-hanging fruit for mass targeting and commoditization." (reported by someone else)
+- Security: "We expect at least one RaaS-affiliate mass-exploitation wave against AI orchestration platforms in 2027." (reported by someone else)
+- Security: "The infostealer log ecosystem, which in turn feeds the IAB ecosystem, will continue to fully embrace and commoditize the theft of AI keys, access tokens and cookies." (reported by someone else)

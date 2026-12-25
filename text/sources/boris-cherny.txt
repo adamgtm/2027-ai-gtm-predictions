@@ -1,0 +1,36 @@
+# Boris Cherny
+
+Claude Code. Builder. 1.8M X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"We are entering the software singularity: the point at which software becomes faster to build than to plan." "it is often the case that one or two engineers own products and features that previously would have required dozens or hundreds of engineers." https://borischerny.com/ai/2026/12/21/software-singularity.html
+
+## Where they stand on the shared predictions
+
+- Teams of agents: agrees. "We have gone from hardware, to machine code, to high level languages, to agents, to agents managing agents" https://borischerny.com/ai/2026/12/21/software-singularity.html
+- Smaller teams: agrees. "it is often the case that one or two engineers own products and features that previously would have required dozens or hundreds of engineers." https://borischerny.com/ai/2026/12/21/software-singularity.html
+
+## Every prediction I collected (4)
+
+From https://borischerny.com/ai/2026/12/21/software-singularity.html (2026-12-21, 1.8M X views):
+
+- Software development: "We are entering the software singularity: the point at which software becomes faster to build than to plan."
+- Roles and teams: "it is often the case that one or two engineers own products and features that previously would have required dozens or hundreds of engineers."
+- Software development: "The distance from idea to production continues to shrink."
+- Software development: "In some cases, it still requires significant human effort to steer the model to produce the correct code and coherent systems and usable products – this is something that I struggle with, and expect will soon be improved by more advanced models."
+
+## Who replied to or shared Boris Cherny (10)
+
+- Aaron Levie (Box CEO), agrees: "The limiter on generating value from software will no longer be how fast you can code it" https://x.com/levie/status/2135395649890009359
+- Peter Yang (AI tutorials and interviews), disagrees: "I have some doubts that humans will continue to be at the center or the origin of all ideas" https://x.com/petergyang/status/2135175108188913887
+- Leo Polovets (Investor, Humba Ventures), replied: "this is up to you and Anthropic, but not the rest of us" https://x.com/lpolovets/status/2135177893328134382
+- Andrew (Builds Slopranks), joking: ">good news >we're 5 months ahead of schedule >bad news? >that was the entire schedule" https://x.com/andrewmichaelio/status/2135172139796062405
+- Tanmai Gopal (PromptQL CEO), agrees: "solve for team alignment and that’s all you need to do" https://x.com/tanmaigo/status/2135194227319705772
+- Kam Benbrik (Researcher, Bitwise), replied: "the bottleneck now is having the imagination to decide what’s worth building." https://x.com/KamBenbrik/status/2135224116055515569
+- Gergely Orosz (Pragmatic Engineer author), replied: "we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next" https://x.com/GergelyOrosz/status/2135316610931953722
+- Grady Booch (UML cocreator), disagrees: "Comparing the expressiveness of one language versus another by counting characters is as useful as comparing productivity by lines of code generated." https://x.com/Grady_Booch/status/2135831236379889971
+- Addy Osmani (Engineering leader), replied: "The most expensive thing in software is now a small idea. Anyone can ask a model for one." https://x.com/addyosmani/status/2135477690685902962
+- Aakash Gupta (Newsletter writer), replied: "If AI wrote every line of code instantly, for free, the average software engineer would get about 19% more done." https://x.com/aakashgupta/status/2135388138621292602

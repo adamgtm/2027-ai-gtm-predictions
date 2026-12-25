@@ -1,0 +1,282 @@
+# Forrester
+
+Analyst. No post with views found. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Agentic buying will play a role in 75% of B2B purchases." "Buyers will double their human interactions to validate AI-generated recommendations." https://www.forrester.com/blogs/predictions-2027-ai-takes-over-business-buying-but-humans-retain-control/
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "Agentic buying will play a role in 75% of B2B purchases." https://www.forrester.com/blogs/predictions-2027-ai-takes-over-business-buying-but-humans-retain-control/
+- Brand matters more: agrees. "Buyers will double their human interactions to validate AI-generated recommendations." https://www.forrester.com/blogs/predictions-2027-ai-takes-over-business-buying-but-humans-retain-control/
+- More cyberattacks: agrees. "Risk reviews will delay or block one-third of enterprise AI software purchases." https://www.forrester.com/blogs/predictions-2027-ai-takes-over-business-buying-but-humans-retain-control/
+- Vendor shakeout: agrees. "AI investment will continue, but its blank check will disappear." https://www.forrester.com/blogs/predictions-2027-cmos-reckon-with-an-ai-reality-check/
+- Fewer seats and logins: partly agrees. "As agents become the primary interface to marketing technology, companies will reevaluate the applications that they truly need" https://www.forrester.com/blogs/predictions-2027-cmos-reckon-with-an-ai-reality-check/ "AI consumption pricing will backfire for three major business app vendors." https://www.forrester.com/blogs/predictions-2027-the-outcome-economy-hits-enterprise-software-and-reality-hits-back/
+- Teams of agents: disagrees. "Fewer than 10% of enterprises will use autonomous agents across apps." https://www.forrester.com/blogs/predictions-2027-the-outcome-economy-hits-enterprise-software-and-reality-hits-back/
+
+## Every prediction I collected (121)
+
+From https://www.forrester.com/report/predictions-2027-b2b-go-to-market/RES202076 (2026-10-14, 54 LinkedIn likes):
+
+- Sales: "AI will move beyond improving productivity to exposing risks in B2B go-to-market strategy and execution."
+
+From https://www.forrester.com/blogs/predictions-2027-digital-commerce-enters-its-post-click-era/ (2026-10-23, 21 LinkedIn likes):
+
+- AI shopping: "In 2027, that assumption will start to break down: Consumers will shop through conversations, B2B buyers will delegate more decisions to AI, and service providers will build the infrastructure to support commerce between agents."
+- AI shopping: "One in 20 US and UK consumers will replace traditional shopping with conversations."
+- Sales: "One in 10 dollars will disappear from B2B selling budgets as buyers take control."
+- AI shopping: "One-third of commerce service providers will launch agentic commerce platforms."
+
+From https://www.forrester.com/predictions/b2b-2027/ (2026-10-20, 21 LinkedIn likes):
+
+- Buying: "The pursuit of control will define B2B go-to-market leadership in 2027."
+
+From https://www.forrester.com/report/predictions-2027-digital-commerce/RES202187 (2026-10-14, 21 LinkedIn likes):
+
+- AI shopping: "Conversations will take over traditional shopping, retailers will opt out of retail, and B2B spend will shift from sellers to buyers."
+
+From https://www.forrester.com/blogs/predictions-2027-b2b-go-to-market-teams-must-adapt-as-ai-shifts-control-to-buyers/ (2026-10-21, 13 LinkedIn likes):
+
+- Buying: "Two-thirds of providers will lose deals because buyers cannot verify claims."
+- Marketing and brand: "Five Fortune 500 companies will apologize for AI content that damages customer trust."
+- Software, services and pricing: "AI will double product feature releases, half of which won’t achieve rapid adoption."
+
+From https://www.forrester.com/blogs/predictions-2027-cx-teams-build-new-muscles-to-seize-the-ai-opportunity/ (2026-10-21, 13 LinkedIn likes):
+
+- Customer service: "In 2027, the strongest CX teams will use AI as a catalyst to transform."
+- Customer service: "Efficiency strategies will eclipse meaningful connection, weakening customer loyalty."
+- Customer service: "One in five companies will implement fully agentic journey orchestration."
+- Customer service: "One in four CX teams will transform legacy CX measurement with AI."
+
+From https://www.forrester.com/blogs/predictions-2027-the-pursuit-and-peril-of-control/ (2026-10-21, 11 LinkedIn likes):
+
+- Enterprise adoption: "In 2027, AI enters its next phase. Adoption will reach mass scale, AI agents will proliferate, and risks and costs will mount. Leaders will respond by racing to gain control. That pursuit of control will define 2027."
+- Enterprise adoption: "The organizations that pull ahead won’t try to control every dimension of AI. Instead, they’ll make deliberate choices about where control improves outcomes and where flexibility fuels progress."
+
+From https://www.forrester.com/report/predictions-2027/RES202394 (2026-10-14, 929 X views):
+
+- Agents: "The result: 2027 will bring new governance models, cost controls, management tools, and a modest resurgence of human oversight."
+
+From https://www.forrester.com/blogs/predictions-2027-ai-takes-over-business-buying-but-humans-retain-control/ (2026-10-28, 8 LinkedIn likes):
+
+- Buying: "Agentic buying will play a role in 75% of B2B purchases."
+- Buying: "In 2027, buyers will start taking greater control of AI, not only in what they buy but also in how they buy. They will delegate more work to AI agents while becoming less tolerant of AI functionality that lacks clear value. They will use AI to expand and accelerate their analysis, then turn to people for validation, accountability, and confidence. The result will be a buying process in which machines do more of the work but human judgment matters more than ever."
+- Buying: "Risk reviews will delay or block one-third of enterprise AI software purchases."
+
+From https://www.forrester.com/report/predictions-2027-b2c-marketing/RES201888 (2026-10-14, 7 LinkedIn likes):
+
+- Marketing and brand: "In 2027, the scales will tip away from AI’s promise and toward AI’s performance."
+
+From https://www.forrester.com/blogs/predictions-2027-ais-sovereignty-crisis-drives-governments-to-attempt-greater-control/ (2026-10-22, 6 LinkedIn likes):
+
+- AI models: "In the next year, AI will expose that sovereignty gap even further."
+- Buying: "Political intervention will derail $40 billion in government technology procurement."
+- Security: "At least one G7 country will air-gap a sensitive system after an autonomous AI attack."
+- Jobs and economy: "Two-fifths of OECD countries will implement AI labor-market transition strategies."
+- AI models: "In 2027, governments will discover whether they really have control."
+
+From https://www.forrester.com/report/predictions-2027-business-buyers/RES202072 (2026-10-14, 5 LinkedIn likes):
+
+- Buying: "In 2027, AI agents will take on more tasks, but buyers will also become more skeptical of weak AI functionality, more reliant on human experts to validate AI’s recommendations, and more demanding about risk evidence."
+- Software, services and pricing: "As AI reduces information asymmetry, providers will face greater pricing pressure unless they can prove differentiated value."
+
+From https://digiday.com/media-buying/media-buying-briefing-agency-leaders-predict-what-to-expect-in-2027/ (2026-12-21):
+
+- Ads and media: "Agentic media leads to much smaller, smarter media agencies in 2027. There will be fewer agency staff managing campaigns, as agents take over tasks like routing and enforcing approval gates; targeting, bidding and optimization; endpoint execution; delivery, measurement and anomaly detection." Jay Pattisall.
+
+From https://digitalinfluence.com/news/forrester-predicts-ai-agent-power-shoppers-will-stay (2026-12-03):
+
+- AI shopping: "Most consumers will remain casual users of conversational AI tools in 2027, while a small cohort, made up primarily of Gen Z, will move toward agentic commerce, Forrester predicts in a new research study reported by Retail Dive." (reported by someone else)
+- AI shopping: "Forrester predicts these shoppers will buy in social chats and on non-retailer platforms such as Amazon's Alexa and Google's Gemini, and may vibe-code their own shopping agents." (reported by someone else)
+- AI shopping: "Forrester predicts some companies will offer agentic-only products that bots can buy, while others will opt out of agentic commerce and focus on owned channels." (reported by someone else)
+- AI money: "Its analysts forecast that 12 retailers will follow Allbirds, which became an AI infrastructure company, and leave retail altogether." (reported by someone else)
+
+From https://secure.forrester.com/report/predictions-2027-b2c-marketing/RES201888 (2026-10-14):
+
+- GTM tools: "AI agents will replace portions of the traditional martech stack, but process shortcomings will derail ambitious deployments, and several brands will discover that AI mistakes have big business consequences."
+- Marketing and brand: "CMOs will be more selective, pragmatic, and disciplined about their AI investments."
+- Enterprise adoption: "Some AI initiatives will get cut. Others will become indispensable."
+
+From https://www.computerweekly.com/news/366655554/Forrester-AI-generated-bug-will-cause-global-outage-in-2027 (2026-11-26):
+
+- Data and context: "Forrester expects 60% of organisations to fund a context infrastructure initiative in 2027, which includes the development of knowledge graphs, vector databases and memory stores that provide trusted context to agents." (reported by someone else)
+- Security: "Meng Liu, principal analyst at Forrester, expects an employee’s personal AI agent to spark off an incident at a Fortune 500 business in 2027, as shadow agents linked to email, files and cloud apps bypass software inventories and identity governance." (reported by someone else)
+- Compute and energy: "Forrester expects AI to account for 19.5% of global technology spending in 2027." (reported by someone else)
+- Enterprise adoption: "Take away what cloud suppliers buy and enterprise AI spending will climb 52% to $687bn, or 12% of enterprise technology budgets. Fees paid to model labs will more than double to $172bn." (reported by someone else)
+- Enterprise adoption: "Leslie Joseph, vice-president and principal analyst at Forrester, predicted that frontier models would handle less than a quarter of the tokens purchased by enterprises in 2027 as they look to lower the cost of using agents." (reported by someone else)
+- Agents: "enterprises are also expected to move 20% of agentic workflows back to deterministic processes next year to save money." (reported by someone else)
+- AI money: "“Will it burst in 2027? Very quick answer: we don’t know,” said Giron. “So far, we are in an OK position, so we don’t expect the bubble to burst any time soon.”" (reported by someone else)
+- AI shopping: "Personal AI agents such as Meta’s Muse are already in consumers’ hands, and Joseph expects people to start asking them to send money to friends." (reported by someone else)
+
+From https://www.crmsoftwareblog.com/2026/12/2027-sales-technology-predictions-ai-and-the-revenue-revolution/ (2026-12-07):
+
+- Buying: "Forrester predicts they will double their human interactions to validate AI-generated recommendations, turning to provider teams, analysts, references, and partners."
+
+From https://www.forrester.com/blogs/ai-changed-the-revenue-game-in-2026-in-2027-its-time-to-change-how-we-play/ (2026-12-21):
+
+- Roles and teams: "RevOps must move beyond controlling the production of insights toward governing their quality and use. Its future authority will come less from owning systems and more from shaping decisions." Anthony McPartlin.
+
+From https://www.forrester.com/blogs/predictions-2027-clouds-ai-race-gets-messier/ (2026-11-02):
+
+- AI models: "Chinese cloud providers will outpace US hyperscalers in agentic AI for the first time."
+- Compute and energy: "AI-native cloud consolidation will swallow three neoclouds as finances get shaky."
+- Compute and energy: "Backlash against AI data centers will force at least two hyperscalers to cancel projects."
+
+From https://www.forrester.com/blogs/predictions-2027-cmos-reckon-with-an-ai-reality-check/ (2026-10-21):
+
+- Marketing and brand: "Exorbitant AI economics will force marketers to scale back a third of AI initiatives."
+- GTM tools: "AI agents will supersede legacy marketing and insights tools at one in 10 companies."
+- Marketing and brand: "Five brands will suffer AI-driven growth setbacks, but adoption will stay undeterred."
+- Enterprise adoption: "AI investment will continue, but its blank check will disappear."
+- GTM tools: "As agents become the primary interface to marketing technology, companies will reevaluate the applications that they truly need"
+
+From https://www.forrester.com/blogs/predictions-2027-consumers-rebel-against-invisible-influence/ (2026-10-23):
+
+- Marketing and brand: "One in three Gen Zers will sabotage AI profiling."
+- Search and AEO: "One in five users will completely bypass brand websites."
+- Consumer AI: "Three in five consumers will use technology to escape technology."
+
+From https://www.forrester.com/blogs/predictions-2027-disruption-unleashed/ (2026-10-21):
+
+- Enterprise adoption: "AI Will Take One Dollar In Five Of Business Tech Spending"
+- Agents: "Governance Gaps Will Derail Flagship AI At Three Big Enterprises"
+- Agents: "Harnesses, Not Models, Will Drive Three-Quarters Of AI Platform Decisions"
+- Data and context: "The other says that only one in four enterprise context-layer efforts will be able to support agentic AI at production scale."
+
+From https://www.forrester.com/blogs/predictions-2027-human-connection-will-be-the-next-battleground-for-customer-success-and-service/ (2026-10-30):
+
+- Customer service: "By 2027, AI alone will no longer be a competitive advantage for customer success and customer service organizations."
+- Customer service: "Personal AI assistants will be the main customer service interface for 10% of consumers."
+- Customer service: "Twenty global B2B companies will create autonomous, cross-system service networks."
+- Software, services and pricing: "A dozen brands will shift from pricing by automation to monetizing the human touch."
+
+From https://www.forrester.com/blogs/predictions-2027-humans-reclaim-content-creation-machines-dominate-content-consumption/ (2026-10-30):
+
+- Marketing and brand: "In 2027, humans will create more authentic content to help brands balance AI visibility with the risks of malicious, misleading content and consumer mistrust."
+- Marketing and brand: "The future of content will be characterized by humans creating what matters and machines amplifying content at scale."
+- Marketing and brand: "Human-generated content will become a top priority again for 50% of brands."
+- Marketing and brand: "The lifespan of content created for influence will shrink to 30 days."
+- GTM tools: "Agentic AI will trigger the consolidation of one-third of content point solutions."
+
+From https://www.forrester.com/blogs/predictions-2027-marketing-agencies-divide-between-orchestration-and-execution/ (2026-10-28):
+
+- Software, services and pricing: "No, AI won’t kill agencies, but it will divide them."
+- Software, services and pricing: "As a result, marketing agencies in 2027 will fall into two buckets: orchestrators and executors."
+- Marketing and brand: "Brands will become their own content factories."
+- Ads and media: "Marketing operating systems will become the new holding company battle."
+- Software, services and pricing: "Three-fourths of agency RFPs will require AI transformation expertise."
+
+From https://www.forrester.com/blogs/predictions-2027-prepare-for-new-infrastructure-demands/ (2026-10-27):
+
+- Enterprise adoption: "Thirty percent of large enterprises will build private AI infrastructure for inference."
+- Enterprise adoption: "AI will become just another part of I&O."
+- Science and robots: "Infrastructure investments will shift by 20% to industry-specific edge devices."
+
+From https://www.forrester.com/blogs/predictions-2027-the-outcome-economy-hits-enterprise-software-and-reality-hits-back/ (2026-10-28):
+
+- Software, services and pricing: "In 2027, that pricing will backfire for three of the largest business app vendors as organizations choose to automate on the cheapest platform they already own."
+- Agents: "In 2027, technology leaders will shift from governing applications to governing enterprise outcomes."
+- Agents: "Fewer than 10% of enterprises will use autonomous agents across apps."
+- Software, services and pricing: "Digital sovereignty will drive a 20% increase in enterprise software localization."
+- Agents: "By 2027, embedded AI agents will be mainstream. This is because software vendors tightly integrate them with app data, permissions, business logic, and controls."
+
+From https://www.forrester.com/blogs/predictions-2027-the-seat-at-the-table-comes-with-a-few-surprises/ (2026-10-27):
+
+- Data and context: "A major enterprise will publicly walk away from an acquisition because of data debt."
+- Agents: "One in four CIOs will create an agent operating model office."
+- Enterprise adoption: "More than half of CIOs will miss their AI-related ROI targets in 2027."
+
+From https://www.forrester.com/predictions/technology-2027/ (2026-10-20):
+
+- Agents: "The pursuit of control will define technology and security leadership in 2027."
+
+From https://www.forrester.com/press-newsroom/forresters-2027-b2b-go-to-market-predictions-ai-agents-will-influence-75-of-b2b-purchase-decisions/ (2026-10-21):
+
+- Buying: "Buyers will double their human interactions to validate AI-generated recommendations."
+- Marketing and brand: "Most CMOs will cut programs or accept reduced capacity after overestimating AI gains."
+
+From https://www.forrester.com/press-newsroom/forresters-2027-technology-and-security-predictions-ai-will-account-for-20-of-all-business-technology-spend/ (2026-10-21):
+
+- Enterprise adoption: "global technology spending forecasted to reach $6.1 trillion in 2027"
+- Enterprise adoption: "“AI will command an unprecedented share of technology budgets in 2027, intensifying pressure on leaders to prove its value while maintaining control over costs, infrastructure, and risk,”"
+- Security: "A quantum breakthrough will cause a broad C-suite scramble."
+- Compute and energy: "A quarter of AI infrastructure RFPs will require non-NVIDIA accelerator options."
+- Security: "An AI-generated bug or regression will cause a global outage across multiple industries."
+
+From https://www.forrester.com/report/predictions-2027-artificial-intelligence/RES202186 (2026-10-14):
+
+- Enterprise adoption: "The result will be a widening gap between organizations that successfully operationalize AI and those that remain trapped in pilots and experimentation."
+- AI models: "In 2027, AI Anticipation Will Change To Disruption Across Five Fault Lines"
+
+From https://www.forrester.com/report/predictions-2027-automation-and-robotics/RES202146 (2026-10-14):
+
+- Enterprise adoption: "In 2027, more overenthusiastic early bets on automation will be rolled back, while physical AI’s promise to combine elements of hardware and cognitive automation will create new opportunities and challenges."
+
+From https://www.forrester.com/report/predictions-2027-consumer/RES202078 (2026-10-14):
+
+- Marketing and brand: "In 2027, consumers will push back."
+
+From https://www.forrester.com/report/predictions-2027-content-and-creative/RES202075 (2026-10-14):
+
+- Marketing and brand: "In 2027, content and creative will become even more critical business assets as both humans and machines create, consume, and influence content."
+
+From https://www.forrester.com/report/predictions-2027-customer-success-and-customer-service/RES201705 (2026-10-14):
+
+- Marketing and brand: "Consequently, brands will lean into innovative human-first experiences to differentiate and add value."
+
+From https://www.forrester.com/report/predictions-2027-enterprise-software/RES202323 (2026-10-14):
+
+- Agents: "2027 will be a year of transition for enterprises: They will experiment with cross-application autonomy, struggle with the cost implications of digital sovereignty, and weigh the value of building their own applications."
+
+From https://www.forrester.com/report/predictions-2027-marketing-agencies/RES202111 (2026-10-14):
+
+- Software, services and pricing: "In 2027, marketing agencies will advance AI strategy, change management, and enablement as CMOs pursue influence over enterprise transformation."
+- Software, services and pricing: "The most valuable agencies will coordinate the systems, talent, data, technologies, and organizational change required to create business growth with AI."
+
+From https://www.forrester.com/report/predictions-2027-software-development/RES202147 (2026-10-14):
+
+- Software development: "Next year’s seismic shift is the focus on accountability for agentic software development."
+
+From https://www.forrester.com/report/predictions-2027-tech-leadership/RES202322 (2026-10-14):
+
+- Roles and teams: "In 2027, the tech executive’s job looks a little different."
+
+From https://www.forrester.com/report/predictions-2027-the-future-of-work/RES202325 (2026-10-14):
+
+- Roles and teams: "In 2027, leaders will hold themselves accountable for bringing people and tech together to achieve the benefits of AI-powered work."
+
+From https://www.govinfosecurity.com/ai-risks-put-enterprise-resilience-to-test-in-2027-a-33124 (2026-10-15):
+
+- Policy: "Forrester predicts that an AI-related negligence lawsuit will force out a CEO or prompt another leadership change." (reported by someone else)
+- Security: "Forrester expects security-related token spending to reach $1.5 billion in 2027, led by security operations and application security." (reported by someone else)
+- Security: "Forrester also predicts that a natural disaster could take a critical service offline and trigger a reporting violation under Europe's NIS2 directive, which requires significant disruptions to be reported within 24 hours." (reported by someone else)
+
+From https://www.linkedin.com/posts/forrester-research_forresters-2027-predictions-are-live-for-activity-7518657575316529152-IjdY (2026-10-21):
+
+- Agents: "For the past few years, the race has been about moving faster with AI, but in 2027, the focus will shift from speed to control."
+- Enterprise adoption: "In fact, more than 80% expect budgets to increase in 2027."
+- Data and context: "The organizations that outperform won’t be those that spend the most on AI. They’ll be the ones that invest in the foundations that make AI effective."
+- AI money: "The AI circus isn’t likely to leave town anytime soon."
+
+From https://www.mediapost.com/publications/article/418896/forrester-predicts-indie-agency-sector-will-shrink.html (2026-10-21):
+
+- Marketing and brand: "CMOs will retire agencies' "content factories" in favor of their own AI solutions." (reported by someone else)
+- Software, services and pricing: "Half of global holding company revenue and service delivery will flow through proprietary marketing operating systems." (reported by someone else)
+- Software, services and pricing: "Forrester predicts that 20% of independent agencies will be squeezed out of the market in 2027." (reported by someone else)
+- Software, services and pricing: "Enterprise demand for productivity gains and AI transformation will split the independent agency market in two" (reported by someone else)
+- Software, services and pricing: "More broadly, the report asserts that rising AI costs, production commoditization, tech debt, and changing marketer needs will "divide agencies into those that execute and those that orchestrate." (reported by someone else)
+- Software, services and pricing: "As CMOs seek greater influence over enterprise transformation and more marketing production moves in-house, "the most successful agencies" will focus on AI strategy, change management, and coordinating the people, data, technologies, and organizational change needed to drive growth, per the report." (reported by someone else)
+- Software, services and pricing: "AI will cost more than the agency jobs it’s meant to replace." (reported by someone else)
+
+From https://www.quotapath.com/blog/revops-trends-2027/ (2026-11-24):
+
+- Enterprise adoption: "Forrester predicts enterprises will defer 25% of planned AI spend into 2027 to align expectations with reality because “ fewer than one-third of decision makers” can tie AI’s value to financial growth."
+
+## Who replied to or shared Forrester (3)
+
+- Clay’s 33 voices (33 GTM operators, one prediction each), shared it: "Forrester found in November that only about a fifth of US enterprises using AI are building new workflows around it" https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- Tom Fishburne, replied: "Companies often overestimate what autonomous agents can do and underestimate the work it takes to manage them." https://www.linkedin.com/posts/tomfishburne_marketing-cartoon-marketoonist-activity-7538256601304965120-pubI
+- Ankit Kedia (Fractional CRO), replied: "The buyer will walk in with AI already: Forrester expects AI agents to play a role in about 75% of B2B purchases next year." https://www.linkedin.com/posts/kedia-ankit_my-predictions-for-sales-in-2027-after-two-activity-7540630352072065024-wRg3

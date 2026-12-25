@@ -1,0 +1,141 @@
+# Gartner
+
+Analyst. 5K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"By 2029, 80% of new applications will be intentionally disposable" https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "Gartner forecasts that by 2028, 25% of enterprise security breaches will be linked to AI agent abuse" https://www.gartner.com/en/articles/top-technology-trends-2027
+- Vendor shakeout: agrees. "By 2029, 60% of organizations deploying AI will establish a dedicated function responsible for mapping AI total cost to value or profit." https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond
+
+## Every prediction I collected (52)
+
+From https://www.gartner.com/en/articles/top-technology-trends-2027 (2026-10-20, 7K X views, 234 LinkedIn likes):
+
+- Customer service: "By 2030, Gartner predicts that more than 70% of enterprise voice interactions will be handled autonomously by speech reasoning models, enabling more advanced voice-based workflows and decision making."
+- Data and context: "Gartner predicts that organizations prioritizing semantics in AI-ready data will improve agentic AI accuracy by up to 80% and reduce costs by up to 60%, making AI context platforms a foundational capability for autonomous systems."
+- Security: "Gartner forecasts that by 2028, 25% of enterprise security breaches will be linked to AI agent abuse, increasing the importance of AI agent identity and machine governance."
+- AI models: "According to Gartner, by 2030, more than 75% of non-U.S.-based organizations will adopt digital sovereignty strategies, making SovTech a key capability for long-term resilience and continuity."
+- Agents: "In 2027, the conversation shifts from adoption to governance."
+- AI models: "Gartner predicts that by 2030, large quantitative models will replace large language models in 25% of strategic forecasting and operational modeling tasks, helping organizations improve decision making and forecasting accuracy."
+
+From https://www.gartner.com/en/articles/strategic-predictions (2026-11-19, 179 LinkedIn likes):
+
+- Software, services and pricing: "By 2029, 80% of new applications will be intentionally disposable — used for less than one year — revolutionizing the software life cycle."
+
+From https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond (2026-09-15, 5K X views, 179 LinkedIn likes):
+
+- Security: "By 2030, 80 percent of organizations with public-facing AI will have experienced a cost exhaustion attack creating excessive AI cost."
+- Agents: "By 2030, insurers – not regulators – will drive AI governance, as strict underwriting standards for AI liability insurance will be required to reduce insurance costs."
+- Enterprise adoption: "By 2029, 25% of Global 500 companies will continuously innovate componentized AI-powered offerings, creating a competitive moat that obsoletes fast follower strategies"
+- Enterprise adoption: "By 2029, 60% of organizations deploying AI will establish a dedicated function responsible for mapping AI total cost to value or profit."
+- Enterprise adoption: "By 2028, 60% of Global 500 companies will embed AI FinOps control at inference, shifting cost governance from reactive reporting to real-time optimization."
+- Agents: "By 2030, 80% of Global 500 companies will contractually make their CIO (or CAIO) the “Evidence Custodian” for AI accountability."
+- Policy: "By the end of 2030, more than 10 billion autonomous agents created by people, companies and governments will clog public services."
+- Roles and teams: "By 2030, 80% of front-line workers employed by international companies will be assisted by physical AI systems."
+- Compute and energy: "By 2030, $10 trillion in enterprise-owned energy will make Global 2000 firms unexpected power providers – selling to grids and AI data centers, reshaping the utility industry."
+- Jobs and economy: "Many of the systems we take for granted today, from public services to software, energy and workforce models, will be fundamentally transformed by AI over the next decade." Daryl Plummer.
+
+From https://www.saastr.com/gartner-sees-software-growing-14-6-to-1-68-trillion-in-2027-models-at-117-ai-app-platforms-at-39-and-price-increases-doing-a-lot-of-the-work/ (2026-11-07, 972 X views):
+
+- Software, services and pricing: "Software Grows From $1.46 Trillion to $1.68 Trillion" (reported by someone else)
+- Enterprise adoption: "Worldwide IT spending will reach $7.35 trillion in 2027, up 15%, crossing $7 trillion for the first time." (reported by someone else)
+- Enterprise adoption: "Gartner’s predictions from the same symposium include Global 500 firms moving from retrospective cost reporting to real-time AI FinOps by 2028, plus new roles tying token spend to returns." (reported by someone else)
+
+From https://adswerve.com/blog/2027-marketing-predictions-the-year-ai-gets-to-work (2026-10-29):
+
+- Buying: "Gartner projects that by 2028, 90% of B2B buying will be intermediated by AI agents, pushing more than $15 trillion in spend through agent-driven exchanges." (reported by someone else)
+
+From https://advertisingweek.com/aw360/news/old-challenges-new-playbooks-industry-leaders-share-2027-predictions/21556/ (2026-12-09):
+
+- Enterprise adoption: "Gartner predicts that over 40% of agentic AI projects will be cancelled by the end of the year." (reported by someone else)
+
+From https://dealroom.co/news/181872-battery-ventures-2027-is-ai-s-applications-year-eyeing-a-40t-market/ (2026-12-15):
+
+- Compute and energy: "Gartner projects infrastructure will account for 59% of global AI spending in 2027, even as AI software spending grows 42%." (reported by someone else)
+
+From https://diginomica.com/beyond-pilot-four-things-will-decide-whether-ai-pays-2027 (2026-12-11):
+
+- Agents: "Gartner forecasts that the average global Fortune 500 enterprise will be using over 150,000 AI agents by 2028, compared with fewer than 15 in 2025."
+
+From https://fortune.com/2026/12/18/europes-tech-leader-trends-2027/ (2026-12-18):
+
+- Security: "The market for securing AI is also growing, with Gartner projecting it will reach around $4.8 billion in 2027, a 68.7% increase over 2026. As model capabilities grow, these constraints may become more important as organizations seek safer ways to implement AI."
+
+From https://jumpcloud.com/resources/93186-iam-in-2027 (2026-11-16):
+
+- Enterprise adoption: "Gartner forecasts worldwide IT spending of $7.35 trillion in 2027, up 15% from 2026, largely driven by AI infrastructure and software."
+- Security: "Gartner predicts that by 2027, AI agents will cut the time it takes to exploit account exposures by 50%."
+
+From https://nationalcioreview.com/articles-insights/live-from-gartner-10-bold-predictions-for-cios-in-2027-and-beyond/ (2026-10-21):
+
+- Enterprise adoption: "Gartner expects 60% of organizations to establish dedicated AI cost-to-value functions by 2029, while 60% of Fortune Global 500 companies will implement AI token operations controls by 2028." (reported by someone else)
+- Agents: "Gartner predicts more than 10 million agents will clog public services by the end of 2027." (reported by someone else)
+- Compute and energy: "Gartner predicts major enterprises will increasingly become energy providers themselves by 2030, selling excess capacity to public grids and AI data centers." (reported by someone else)
+
+From https://strategyexecution.ai/learn/saas-trends-2027/ (2026-12-01):
+
+- Enterprise adoption: "Gartner expects worldwide IT spending to reach $7.35 trillion in 2027, up 15%, the first year above $7 trillion. Software alone should grow 14.6% to $1.68 trillion." (reported by someone else)
+- Compute and energy: "Gartner reports that memory prices more than doubled in the past 12 months, an effect it expects to persist through 2027." (reported by someone else)
+- Compute and energy: "Data center systems spending should rise 55.5% to $1.37 trillion in 2027" (reported by someone else)
+
+From https://uxmag.com/articles/in-2027-ai-starts-keeping-its-promises (2026-12-08):
+
+- Agents: "Its own prediction is that through 2028 more than half of AI initiatives will halt over unresolved agent identity: the agent is not a legal person, and nobody has written down who is answerable when it acts."
+- Agents: "Gartner’s longer-range figure is that 15 percent of day-to-day work decisions will be made autonomously by agents in 2028, up from none in 2024."
+- Enterprise adoption: "A separate Gartner estimate says only about 130 of the thousands of companies marketing “agentic” products are real, and that more than 40 percent of agentic projects will be canceled by the end of 2027 for cost, unclear value, or weak risk controls."
+
+From https://www.aihr.com/blog/hr-trends/ (2026-09-22):
+
+- AI models: "Gartner expects this shift toward specialization to accelerate, predicting that by 2027, organizations will use small, task-specific models at least three times as much as general-purpose LLMs."
+
+From https://www.ataccama.com/whitepaper/beyond-predictions-designing-the-human-agent-data-team-for-2027 (2026-12-10):
+
+- Agents: "Gartner predicts that by 2027, 40% of enterprises will demote or decommission autonomous AI agents due to governance gaps identified only after production incidents occur."
+
+From https://www.cio.com/article/4258856/ai-agents-in-2027-major-growth-scrutiny-and-outages-ahead.html (2026-12-15):
+
+- Enterprise adoption: "Gartner projecting worldwide spending on agents and AI assistants to more than double from $30 billion in 2026 to $67 billion." (reported by someone else)
+
+From https://www.cnbc.com/2026/12/16/ai-investing-2027-stocks-chips-software-power.html (2026-12-16):
+
+- Compute and energy: "As much as 80% of neoclouds could cease independent operations by 2030" (reported by someone else)
+
+From https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/14/leadership-trends-for-2027-from-adopting-ai-to-collaborating-with-it/ (2026-12-14):
+
+- Agents: "Gartner projects that, by 2027, half of business decisions will be augmented or automated by AI agents."
+
+From https://www.forbes.com/councils/forbestechcouncil/2026/10/05/the-great-ai-reset-2027-isnt-a-spending-story-its-a-recalibration-story/ (2026-10-05):
+
+- Agents: "Gartner predicts that more than 40% of agentic AI projects could be canceled by the end of 2027 because of escalating costs, unclear business value or inadequate risk controls."
+
+From https://www.gartner.com/en/documents/8757753 (2026-12-17):
+
+- Compute and energy: "Through 2030, AI-optimized servers will consume more power than all conventional data center hardware combined."
+
+From https://www.hcltech.com/ja-jp/trends-and-insights/enterprise-ai-trends-and-predictions (2026-12-04):
+
+- Data and context: "In September 2026, Gartner predicted that 60% of organizations that ignore data governance culture challenges will fail to govern AI successfully by 2027."
+- Roles and teams: "In October 2026, Gartner predicted that organizations that fail to overhaul workforce planning will rehire 30% of the employees they replaced with AI by 2029."
+
+From https://www.koncert.com/blog/outbound-sales-trends-2027 (2026-12-03):
+
+- Sales: "Gartner predicts that AI agents will outnumber sellers 10 to 1 by 2028. It also predicts that fewer than 40% of sellers will say those agents improved their productivity."
+- Sales: "Gartner predicts that 95% of sellers' research workflows will begin with AI by 2027, up from less than 20% in 2024."
+- Sales: "Gartner warns that through 2028, about 30% of new sellers will show gaps in social sales skills."
+
+From https://www.networkworld.com/article/4238030/gartners-top-tech-trends-for-2027-expand-and-constrain-ai-capabilities.html (2026-10-21):
+
+- Software, services and pricing: "By 2030, widespread SaaS fatigue and AI-driven software abundance will force leading organizations to ensure 80% of new applications are disposable and easy to replace." (reported by someone else)
+- Science and robots: "By 2030, 40% of robotics applications will incorporate world models to drive optimal decisions in adaptive environments, compared with less than 1% in 2025." (reported by someone else)
+- Security: "By 2031, organizations deploying autonomous exposure remediation will reduce their average vulnerability containment window from weeks to within 48 hours." (reported by someone else)
+- Compute and energy: "By 2030, 25% of enterprise organizations prioritizing specialized low-power AI will deploy biological computing to bypass traditional silicon limits." (reported by someone else)
+
+## Who replied to or shared Gartner (1)
+
+- Kevin Indig (Growth Memo), shared it: "Gartner’s survey of 322 US consumers found that willingness to let AI make purchase decisions topped out at 11%" https://www.growth-memo.com/p/2027-predictions

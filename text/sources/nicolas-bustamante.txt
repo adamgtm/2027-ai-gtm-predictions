@@ -1,0 +1,32 @@
+# Nicolas Bustamante
+
+AI at Microsoft, founded Fintool. Builder. 104K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"I think the golden era of building one piece of software, selling it to thousands of companies and enjoying 75% gross margins is coming to an end." https://x.com/nicbstme/status/2135795368076202304
+
+## Where they stand on the shared predictions
+
+- Buying over building: disagrees. "These same fleets of agents will be able to build and maintain custom software not just per company but per employee, with only the features they actually care about." https://x.com/nicbstme/status/2135795368076202304
+- Teams of agents: agrees. "It’ll be maintained 24/7 by a fleet of agents looking at telemetry, fixing bugs, optimizing performance and continuously building new features." https://x.com/nicbstme/status/2135795368076202304
+
+## Every prediction I collected (2)
+
+From https://x.com/nicbstme/status/2135795368076202304 (2026-12-23, 104K X views):
+
+- Software, services and pricing: "But I think the golden era of building one piece of software, selling it to thousands of companies and enjoying 75% gross margins is coming to an end."
+- Software, services and pricing: "Your vibe-coded SaaS won’t be a static piece of software that nobody maintains. It’ll be maintained 24/7 by a fleet of agents looking at telemetry, fixing bugs, optimizing performance and continuously building new features."
+
+## Who replied to or shared Nicolas Bustamante (3)
+
+- Christoph Janz (Point Nine managing partner), agrees: "Exactly" https://x.com/chrija/status/2135878131332579462
+- Mark Tabrett (Inginuiti cofounder), disagrees: "Do people honestly think non-tech companies are going to hire teams of full-time developers to launch armies of AI agents" https://x.com/mrtabrett/status/2135820952315306214
+- Kris Carter (Founder and software developer), replied: "Weirdly after being crushed for most of 2026, 2027 could see the resurgence of the knowledge worker and the marketer." https://x.com/krxsctr/status/2135812357624365073
+
+## Who Nicolas Bustamante replied to or shared (2)
+
+- To Ashton Kutcher, disagrees: "the golden era of building one piece of software, selling it to thousands of companies and enjoying 75% gross margins is coming to an end." https://x.com/nicbstme/status/2135795368076202304
+- To Leopold Aschenbrenner, shared it: "15 predictions from Leopold Situational Awareness letter!" https://x.com/nicbstme/status/2126777747385008387

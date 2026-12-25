@@ -1,0 +1,19 @@
+# Guillaume Lebedel
+
+StackOne cofounder and CTO. Builder. 423 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"at least one of the big data platforms cuts list prices" https://www.linkedin.com/posts/guillaumelebedel_even-databricks-isnt-safe-from-the-saaspocalypse-activity-7536872831985373184-ViWO
+
+## Every prediction I collected (1)
+
+From https://www.linkedin.com/posts/guillaumelebedel_even-databricks-isnt-safe-from-the-saaspocalypse-activity-7536872831985373184-ViWO (2026-12-10, 423 LinkedIn likes):
+
+- Software, services and pricing: "Prediction for 2027: at least one of the big data platforms cuts list prices to stop customers doing what we did."
+
+## Who replied to or shared Guillaume Lebedel (1)
+
+- Cindy Weng (Databricks FDE), disagrees: "If you have 50 employees, you probably don’t need an enterprise solution. Posthog is more than sufficient." https://www.linkedin.com/feed/update/urn:li:activity:7536872831985373184?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7536872831985373184%2C7536913455077855232%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287536913455077855232%2Curn%3Ali%3Aactivity%3A7536872831985373184%29

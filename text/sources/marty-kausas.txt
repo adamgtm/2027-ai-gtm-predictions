@@ -1,0 +1,43 @@
+# Marty Kausas
+
+Pylon CEO. Builder. 922 X views, 373 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Humans are going to start asking their agents to submit support tickets." https://www.linkedin.com/posts/martykausas_my-predictions-for-customer-support-in-2027-activity-7538287090913001472-C1IZ
+
+## Every prediction I collected (12)
+
+From https://www.linkedin.com/posts/martykausas_my-predictions-for-customer-support-in-2027-activity-7538287090913001472-C1IZ (2026-12-14, 373 LinkedIn likes):
+
+- Customer service: "AI has enabled you to track "First Meaningful Response". It's an equally important metric. I see teams moving to it completely, and some teams who want to track both now."
+- Customer service: "I believe CSAT is going away this year. We've already killed it internally at Pylon because it's so hard to measure well. What I think it's going to be replaced with is an industry wide AI Quality score. More on this from me soon..."
+- Roles and teams: "Teams will become increasingly technical as the easy work moves to AI."
+- Customer service: "Support vendors who don't publish public benchmarks that showcase quality, speed, and cost against foundation models are not going to be trusted."
+- Customer service: "Humans are going to start asking their agents to submit support tickets. I haven't submitted a support ticket by hand, myself, for the past few months. I ask my AI to do it for me."
+- Customer service: "Deflection / Resolution Rate was a great metric for the start of the industry's AI journey, but it doesn't actually measure great outcomes. You can "deflect" a ticket while providing a terrible customer experience."
+- Customer service: "Intercom was acquired by Salesforce this year primarily so they could acquire Fin, not Intercom. Given the focus needed to win in this market I think Salesforce will kill Intercom (the helpdesk)."
+- Roles and teams: "Teams will start hiring for AI Ops / Agent Managers vs just people who work on tickets + Support Ops."
+- Customer service: "As more and more Claude/ChatGPT adoption goes up, deflection of simple questions will go down and as a result tickets / customer will go down."
+
+From https://www.linkedin.com/posts/martykausas_day-17-as-head-of-support-our-2027-support-activity-7536475500819558400-6vnS (2026-12-09, 111 LinkedIn likes):
+
+- Customer service: "I expect 2027 will be the year that we radically change the shape of our team to hit speed and quality scores we never thought possible."
+
+From https://x.com/marty_kausas/status/2132521391358427461 (2026-12-14, 922 X views):
+
+- Customer service: "I believe CSAT is going away this year. We've already https://t.co/znB4gzQs4L"
+
+From https://x.com/marty_kausas/status/2130709337999814805 (2026-12-09, 773 X views):
+
+- Customer service: "Philosophically we're aiming to have 100% of tickets worked by our human team be zero-day tickets (and these will take 2-5x the amount of time they used to) and the rest should be answered quickly and well by AI agents."
+
+## Who replied to or shared Marty Kausas (1)
+
+- Josh Greenberg (VP Customer Success), replied: "Tickets have always been a free early-warning system." https://www.linkedin.com/feed/update/urn:li:activity:7538287090913001472?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538287090913001472%2C7538292314922749953%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538292314922749953%2Curn%3Ali%3Aactivity%3A7538287090913001472%29
+
+## Who Marty Kausas replied to or shared (1)
+
+- To Kyle Poyar, replied: "I believe CSAT is going away this year." https://www.linkedin.com/posts/martykausas_my-predictions-for-customer-support-in-2027-activity-7538287090913001472-C1IZ

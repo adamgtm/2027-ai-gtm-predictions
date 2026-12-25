@@ -1,0 +1,30 @@
+# Martin Heubel
+
+Amazon vendor advisor. GTM operator. 75 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"AI agents will replace Vendor Managers for long-tail vendors" https://www.linkedin.com/posts/martinheubel_12-predictions-for-amazon-vendors-in-2027-activity-7538936004288819200-BJB1
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "AI agents will replace Vendor Managers for long-tail vendors" https://www.linkedin.com/posts/martinheubel_12-predictions-for-amazon-vendors-in-2027-activity-7538936004288819200-BJB1
+
+## Every prediction I collected (12)
+
+From https://www.linkedin.com/posts/martinheubel_12-predictions-for-amazon-vendors-in-2027-activity-7538936004288819200-BJB1 (2026-12-16, 75 LinkedIn likes):
+
+- AI shopping: "4- Alexa for Shopping will replace keyword-based search"
+- GTM tools: "6- Native MCPs will be integrated into Vendor Central's Retail Analytics"
+- Roles and teams: "12- AI agents will replace Vendor Managers for long-tail vendors"
+- AI shopping: "1- Contribution Margin (CM) will replace Net PPM targets"
+- AI shopping: "2- WePay contracts will shift to Amazon Freight"
+- AI shopping: "3- Amazon will turn same-day delivery (1DC) into a standard across categories"
+- AI shopping: "5- Offshore VM/AVS teams will manage 80% of 1P vendors"
+- AI shopping: "7- Amazon will fully shut down its Fresh storefront"
+- AI shopping: "8- Sales growth will no longer be an indicator of success on Amazon"
+- AI shopping: "9- Amazon Business will become the #1 growth channel for vendors"
+- AI shopping: "10- Amazon will further narrow its 1P focus to core selection"
+- AI shopping: "11- Always-on negotiations will replace annual negotiations"

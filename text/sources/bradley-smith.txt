@@ -1,0 +1,23 @@
+# Bradley Smith
+
+BeyondTrust deputy security chief. Builder. 20K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"critical vulnerabilities in internet-facing systems could be actively exploited within hours of public disclosure" https://www.beyondtrust.com/blog/entry/beyondtrust-cybersecurity-trend-predictions
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "critical vulnerabilities in internet-facing systems could be actively exploited within hours of public disclosure" https://www.beyondtrust.com/blog/entry/beyondtrust-cybersecurity-trend-predictions
+
+## Every prediction I collected (5)
+
+From https://www.beyondtrust.com/blog/entry/beyondtrust-cybersecurity-trend-predictions (2026-11-15, 20K X views):
+
+- Security: "The Call Is Coming from Inside the House… The First AI Agent Incident The first major AI agent incident will be investigated more like an insider threat than a traditional cyberattack, challenging incident response models built around detecting and containing external threats."
+- Buying: "Delegated Authority Becomes the New Supply Chain Within five years, AI agents will routinely transact with vendors' agents, creating chains of delegated authority that extend across organizational boundaries and introduce a new dimension of third-party risk."
+- Security: "The SOC Becomes a Control Room Over the next five years, security operations centers (SOCs) will more closely resemble industrial control rooms, with autonomous systems handling machine-speed operations and human analysts serving as supervisory decision-makers with explicit authority to intervene."
+- Security: "Disclosure to Exploitation Before Your Coffee Gets Cold By the end of 2027, security teams will need to assume that critical vulnerabilities in internet-facing systems could be actively exploited within hours of public disclosure, making response models built around days increasingly obsolete."
+- Security: "The Attacker Has No Change Advisory Board By 2027, the gap between attackers and defenders will increasingly be defined by decision-making authority: how quickly each side allows its AI agents to act. Organizations constrained by traditional approval processes risk being eclipsed by adversaries operating at far higher velocity."

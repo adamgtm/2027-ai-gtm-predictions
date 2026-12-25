@@ -1,0 +1,28 @@
+# Emad Mostaque
+
+AI founder, Moonshots. Builder. 29K X views, 9 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"I think that in H1 of next year, digital advertising peaks and then goes down" https://podcasts.whipscribe.com/moonshots-with-peter-diamandis/2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bitcoin-hits
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "mass layoffs to digital twin start in second half of 2027." https://podcasts.whipscribe.com/moonshots-with-peter-diamandis/2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bitcoin-hits
+
+## Every prediction I collected (7)
+
+From https://podcasts.whipscribe.com/moonshots-with-peter-diamandis/2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bitcoin-hits (2026-12-17, 29K X views, 9 LinkedIn likes):
+
+- Ads and media: "I think that in H1 of next year, digital advertising peaks and then goes down because people's attention is going to be intermediated by agents and the pixels being generated in front of them." (reported by someone else)
+- Science and robots: "Grand unified theory of physics arrives. I think next year foundational physics gets the equation, the one that Alex alluded to earlier. One equation to bring it all together, and it'll be Wigner-style mathematics." (reported by someone else)
+- Jobs and economy: "mass layoffs to digital twin start in second half of 2027." (reported by someone else)
+- Jobs and economy: "I will say an extra half percent unemployment by Q4." (reported by someone else)
+- Consumer AI: "real-time photorealism arrives by year end." (reported by someone else)
+
+From https://www.kazuha.ai/sources/moonshots-with-peter-diamandis/posts/2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bitcoin-hits (2026-12-17):
+
+- Ads and media: "Emad predicted that digital advertising could peak in the first half of 2027 and then decline, as AI agents and generated content increasingly mediate people’s attention." (reported by someone else)
+- Consumer AI: "Emad predicted that real-time photorealistic AI generation would become available by the end of 2027 and argued that this could change how people spend attention." (reported by someone else)

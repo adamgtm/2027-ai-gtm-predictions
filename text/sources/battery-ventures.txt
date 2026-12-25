@@ -1,0 +1,49 @@
+# Battery Ventures
+
+State of AI. Investor. 29K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"2027 will be the year of AI applications." "Today, AI is making it possible to sell the work itself." https://x.com/i/article/2135460418554646528
+
+## Where they stand on the shared predictions
+
+- Companies own their AI: agrees. "Open-weight models let companies at the application layer own their intelligence, customize it with proprietary data and improve it through use." https://www.battery.com/blog/state-of-ai-2026/
+- Services grow: agrees. "That progression is coming to other major areas of knowledge work, creating opportunities to automate entire workflows and replace outsourced services." https://www.battery.com/blog/state-of-ai-2026/
+- Buying over building: agrees. "2026 was about the AI infrastructure buildout, and 2027 is shaping up to be the year of AI applications." Jason Mendel. https://www.linkedin.com/posts/jasonmendel_battery-ventures-2026-state-of-ai-report-activity-7538307587205705728-ZI3Z
+
+## Every prediction I collected (16)
+
+From https://www.linkedin.com/posts/jasonmendel_battery-ventures-2026-state-of-ai-report-activity-7538307587205705728-ZI3Z (2026-12-14, 29K X views):
+
+- AI money: "2026 was about the AI infrastructure buildout, and 2027 is shaping up to be the year of AI applications." Jason Mendel.
+- Compute and energy: "we expect their CapEx to reach ~$1T in 2027, more than their combined operating cash flow." Jason Mendel.
+
+From https://x.com/i/article/2135460418554646528 (2026-12-22, 29K X views):
+
+- AI money: "2026 was the year of the AI infrastructure buildout. 2027 will be the year of AI applications."
+- Agents: "With more mature AI models and infrastructure already in place, we expect the shift from assistance to automation will happen even faster across these functions."
+- Software, services and pricing: "Over time, these companies could displace entrenched systems of record while competing for a much larger pool of enterprise spend that includes both software and labor budgets."
+- Software, services and pricing: "As copilots evolve into agents that complete work end-to-end, the AI opportunity is expanding beyond the $1.5 trillion software market into the much vaster $40 trillion knowledge-work economy."
+- Software, services and pricing: "AI applications that sell work, not software, tapping into labor and outsourced-services budgets."
+- Data and context: "Owning intelligence will be a defining competitive advantage for application companies."
+- Software, services and pricing: "AI is expanding addressable markets while weakening the competitive advantages that have protected incumbents for decades."
+- Data and context: "Technologies that make intelligence a proprietary asset, rather than a rented resource."
+- Agents: "The agentic toolkit that enables agents to execute increasingly complex work autonomously."
+- Security: "AI-native security built to defend against AI-powered threats and secure autonomous agents."
+- Compute and energy: "New compute architectures that challenge infrastructure incumbents on cost and performance."
+
+From https://www.battery.com/blog/state-of-ai-2026/ (2026-12-14, 29K X views):
+
+- Software, services and pricing: "That progression is coming to other major areas of knowledge work, creating opportunities to automate entire workflows and replace outsourced services."
+
+From https://dealroom.co/news/181872-battery-ventures-2027-is-ai-s-applications-year-eyeing-a-40t-market/ (2026-12-15):
+
+- Software, services and pricing: "The firm sees software companies shifting from selling tools to selling completed work, with coding agents offering an early glimpse." (reported by someone else)
+- Compute and energy: "Battery expects the hyperscalers to spend more than 100% of their operating cash flow on capex from 2026 through 2028." (reported by someone else)
+
+## Who replied to or shared Battery Ventures (1)
+
+- Simon Khalaf, agrees: "We actually agree that 2027 will see great value in Labor Outcomes -- Selling Work versus selling humans or tools." https://x.com/Simonkhalaf/status/2135531974437884311

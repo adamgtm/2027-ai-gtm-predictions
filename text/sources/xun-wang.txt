@@ -1,0 +1,22 @@
+# Xun Wang
+
+Bloomreach CTO. Builder. 45 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Agentic commerce takes off, and brands will fight for control." https://www.linkedin.com/posts/thexunwang_the-biggest-ai-shifts-in-2027-in-commerce-activity-7539761014339457024-Fx2q
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "Agentic commerce takes off, and brands will fight for control." https://www.linkedin.com/posts/thexunwang_the-biggest-ai-shifts-in-2027-in-commerce-activity-7539761014339457024-Fx2q
+
+## Every prediction I collected (4)
+
+From https://www.linkedin.com/posts/thexunwang_the-biggest-ai-shifts-in-2027-in-commerce-activity-7539761014339457024-Fx2q (2026-12-18, 45 LinkedIn likes):
+
+- AI shopping: "Prediction 3: Agentic commerce takes off, and brands will fight for control."
+- AI models: "Prediction 1: AI models will fragment into specialists."
+- Software, services and pricing: "Prediction 2: The winners will build models, not prompt wrappers."
+- Software, services and pricing: "Prediction 4: The SaaS screen gives way to generative UI."

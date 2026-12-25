@@ -1,0 +1,43 @@
+# Menlo Ventures
+
+State of Consumer AI. Investor. 4K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Agentic purchases will drive $100 billion in online sales in the next 12 months." "The missing piece is trust." https://x.com/MenloVentures/status/2128916366900281401
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "Our prediction: Agentic purchases will drive $100 billion in online sales in the next 12 months." https://x.com/MenloVentures/status/2128916366900281401
+
+## Every prediction I collected (12)
+
+From https://x.com/MenloVentures/status/2128916366900281401 (2026-12-04, 4K X views):
+
+- AI shopping: "Our prediction: Agentic purchases will drive $100 billion in online sales in the next 12 months."
+
+From https://www.linkedin.com/posts/menlo-ventures_2026-the-state-of-consumer-ai-menlo-ventures-activity-7535812214872780800-D6gC (2026-12-07, 3K X views):
+
+- Ads and media: "One of our consumer AI predictions for 2027: AI becomes a critical advertising channel."
+- Consumer AI: "Horizontal personal agents will beat single-purpose apps" Amy Wu Martin.
+- Consumer AI: "The next wave of consumer AI will be built on earned trust."
+
+From https://www.linkedin.com/feed/update/urn:li:activity:7528821024323162112 (2026-11-18):
+
+- AI shopping: "Early days for personal agent adoption and agentic commerce" Amy Wu Martin.
+- Agents: "Vertical agents coming in some categories where distribution or product needs are distinct - financial services, healthcare" Amy Wu Martin.
+- Marketing and brand: "True multi-player modes leading to more viral distribution" Amy Wu Martin.
+- Consumer AI: "Tipping pt for video models unleashing agentic video creation and new form factors of entertainment" Amy Wu Martin.
+- Consumer AI: "Visual reasoning breakthroughs with Astra / Opus 5.5 leading to AI games creation (finally!)" Amy Wu Martin.
+
+From https://www.selfstorming.com/tools/libraries/wisdom/menlo-s-five-consumer-ai-predictions-for-2027 (2026-09-22):
+
+- Consumer AI: "regular agent use becomes mainstream" (reported by someone else)
+- Consumer AI: "voice shifts from dictation to instruction" (reported by someone else)
+- Science and robots: "AI-powered robots reach USD 500 million in sales while humanoids lag" (reported by someone else)
+
+## Who replied to or shared Menlo Ventures (1)
+
+- Ray Rike (Benchmarkit founder), shared it: "Here is what the data says about the 48 months since, and my top predictions for 2027." https://www.linkedin.com/posts/rayrike_four-years-ago-today-chatgpt-was-launched-activity-7533195813267636224-KS3-

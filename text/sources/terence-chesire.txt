@@ -1,0 +1,24 @@
+# Terence Chesire
+
+ServiceNow CRM product VP. Builder. 63 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"The CRM of the future won’t be another application employees have to open." https://solutionsreview.com/enterprise-resource-planning/worktech-predictions-from-industry-experts-for-2027/
+
+## Where they stand on the shared predictions
+
+- Fewer seats and logins: agrees. "The CRM of the future won’t be another application employees have to open." https://solutionsreview.com/enterprise-resource-planning/worktech-predictions-from-industry-experts-for-2027/
+
+## Every prediction I collected (3)
+
+From https://newsroom.servicenow.com/press-releases/details/2026/Execution-wins-enterprise-AI-ServiceNow-leadership-predictions-for-2027/default.aspx (2026-12-17, 63 LinkedIn likes):
+
+- Customer service: "Voice AI will be the ultimate test of a customer service platform." (reported by someone else)
+
+From https://solutionsreview.com/enterprise-resource-planning/worktech-predictions-from-industry-experts-for-2027/ (2026-12-16):
+
+- GTM tools: "The CRM of the future won’t be another application employees have to open." (reported by someone else)
+- GTM tools: "After 25+ years, CRM will finally deliver on the system of action." (reported by someone else)

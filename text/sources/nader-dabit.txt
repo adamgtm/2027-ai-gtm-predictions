@@ -1,0 +1,31 @@
+# Nader Dabit
+
+Cognition. Builder. 746K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"2027 will be the year of outcome engineering" "2026 was the year of agent orchestration" https://x.com/dabit3/status/2123105522945585406
+
+## Where they stand on the shared predictions
+
+- Services grow: agrees. "In 2027 the biggest opportunity will be the shift in demand from software engineering to Forward Deployed Engineering-adjacent work (Applied AI, AI enablement, etc..)" https://x.com/dabit3/status/2135083051617321399
+
+## Every prediction I collected (2)
+
+From https://x.com/dabit3/status/2123105522945585406 (2026-11-18, 746K X views):
+
+- Roles and teams: "2027 will be the year of outcome engineering"
+
+From https://x.com/dabit3/status/2135083051617321399 (2026-12-21, 115K X views):
+
+- Roles and teams: "In 2027 the biggest opportunity will be the shift in demand from software engineering to Forward Deployed Engineering-adjacent work (Applied AI, AI enablement, etc..) There will be hundreds of multi-million dollar companies, and probably a few billion dollar companies, born over the next year here."
+
+## Who replied to or shared Nader Dabit (5)
+
+- Aaron Levie (Box CEO), replied: "we’re clearly moving to yet another era of AI agents in our work" https://x.com/levie/status/2123278949749059756
+- Sreeram Kannan (EigenLabs founder), replied: "Distributed agent swarms" https://x.com/sreeramkannan/status/2123628327202410982
+- Tarush Agarwal (Cekura CEO), agrees: "A lot of software engineers will become forward-deployed engineers long before their job titles change." https://x.com/tarush_agarwal_/status/2135132545796972562
+- Nasser Ghanemzadeh (Wrote a book on this job), replied: "Hourly work turns into staffing." https://x.com/ghanemzadeh/status/2135148314001600512
+- Nick White (Helionova founder), replied: "On December 5th 1960, IBM created a career path called systems engineering." https://x.com/nick_white/status/2135090125017346474

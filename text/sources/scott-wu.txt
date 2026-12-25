@@ -1,0 +1,19 @@
+# Scott Wu
+
+Cognition CEO. Builder. 178K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Over the next 12-24 months we will experience decades worth of software evolution" https://x.com/ScottWu46/status/2128785544997900558
+
+## Every prediction I collected (1)
+
+From https://x.com/ScottWu46/status/2128785544997900558 (2026-12-04, 178K X views):
+
+- Software development: "Over the next 12-24 months we will experience decades worth of software evolution, with all of the upsides (new product experiences, much faster modernization, and reliablility work) and downsides (security vulnerabilities and threat vectors)."
+
+## Who replied to or shared Scott Wu (1)
+
+- Dylan Field (Figma cofounder and CEO), agrees: "can confirm what @ScottWu46 is saying... right now basically every conversation with people working at frontier labs or people who are frontier lab adjacent is depressing af" https://x.com/zoink/status/2135655311566643666

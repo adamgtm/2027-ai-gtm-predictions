@@ -1,0 +1,70 @@
+# Kevin Indig
+
+Growth Memo. GTM operator. 4K X views, 210 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"I think agentic shopping, the way it’s described today, will disappoint next year because people want to stay involved in the buying process." https://www.growth-memo.com/p/2027-predictions
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: disagrees. "I think agentic shopping, the way it’s described today, will disappoint next year because people want to stay involved in the buying process." https://www.growth-memo.com/p/2027-predictions
+- More cyberattacks: agrees. "The “SaaS is dead, just vibe code it” narrative hits a hard security wall." https://www.growth-memo.com/p/2027-predictions
+- Smaller teams: disagrees. "SWE hiring continues to grow" https://www.growth-memo.com/p/2027-predictions
+- Buying over building: agrees. "Security, compliance, and liability become the strongest surviving moat for SaaS." https://www.growth-memo.com/p/2027-predictions
+
+## Every prediction I collected (28)
+
+From https://www.growth-memo.com/p/2027-predictions (2026-12-14, 4K X views, 210 LinkedIn likes):
+
+- Buying: "I think agentic shopping, the way it’s described today, will disappoint next year because people want to stay involved in the buying process."
+- AI shopping: "In 2027, I expect the number of people who use AI, like ChatGPT or Gemini, to find and evaluate products to continue exploding."
+- Search and AEO: "When including Google’s AI clicks based on the percentage in my analysis, AI referral clicks in 2026 would make up 3.5-4.3% of total traffic and could reach 4.6-5.8% next year."
+- Software, services and pricing: "I believe 2027 is the year we realize that replacing software subscriptions with vibe-coded solutions comes at a hefty security risk."
+- Software, services and pricing: "The “SaaS is dead, just vibe code it” narrative hits a hard security wall."
+- Software, services and pricing: "CyberSec tempers “SaaS is dead”"
+- AI models: "The gap between model training to release shortens"
+- Software, services and pricing: "Security, compliance, and liability become the strongest surviving moat for SaaS."
+- Jobs and economy: "SWE hiring continues to grow"
+
+From https://www.linkedin.com/posts/kevinindig_11-predictions-for-2027-1-ai-mode-becomes-activity-7538214770467016704-AdyS (2026-12-14, 4K X views, 210 LinkedIn likes):
+
+- Search and AEO: "AI Overviews and AI Mode rebrand to Gemini (at Google I/O 2027)"
+- Search and AEO: "Zero-click rate accelerates and grows beyond 72%"
+- Search and AEO: "AI referrals (not including Google) stay below 1.5% of total traffic"
+- Search and AEO: "The AEO industry focuses on AI agents, but banks / airlines / marketplaces / etc block them for various reasons"
+- AI shopping: "Agentic shopping is a big disappointment"
+- Software, services and pricing: "Cybersecurity becomes the big moat for SaaS"
+- Ads and media: "ChatGPT's ad revenue comes in above expectations of $11b"
+- Roles and teams: "The industry hires more software engineers, not fewer"
+
+From https://www.linkedin.com/posts/kevinindig_google-launched-a-bunch-of-anti-scrape-measures-activity-7538704485372563456-_gRH (2026-12-15, 7K X views, 119 LinkedIn likes):
+
+- Search and AEO: "Google SERP Poisoning cat-and-mouse game intensifies and makes rank tracker data much harder to rely on."
+
+From https://searchengineland.com/predictions-seo-search-ai-2027-504412 (2026-12-16, 4K X views):
+
+- Search and AEO: "1. AI Mode becomes the default, but only for users who opt in"
+- Search and AEO: "2. AI Overviews and AI Mode rebrand to Gemini"
+- Search and AEO: "3. Zero-click accelerates and passes 72%"
+- Search and AEO: "4. AI referrals stay under 1.5% of total site visits"
+- AI shopping: "5. Conversational AI influences 30% of sales, but agentic shopping disappoints"
+- Data and context: "6. First-party data pollution reaches a critical level"
+- Ads and media: "10. ChatGPT’s ad revenue above forecast"
+- AI shopping: "11/ Agents are a new focus but encounter more gates (banks, marketplaces, insurers, etc.)"
+- Software, services and pricing: "7. CyberSec tempers “SaaS is dead”"
+- Jobs and economy: "9. SWE hiring continues to grow"
+
+## Who replied to or shared Kevin Indig (5)
+
+- Kaleigh Moore (Creator strategist and author), shared it: "Really good citation churn study from @Kevin_Indig this morning" https://x.com/kaleighf/status/2135021258723275239
+- Marcus Tober (Searchmetrics founder), replied: "Google now requires login after page 3. Makes your prediction already out of date." https://www.linkedin.com/feed/update/urn:li:activity:7538704485372563456?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538704485372563456%2C7539213945161641984%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539213945161641984%2Curn%3Ali%3Aactivity%3A7538704485372563456%29
+- Jess Joyce (SEO consultant), replied: "I hope Kevin is right. Truly." https://x.com/jessjoyce/status/2132503206869815744
+- Samar Merchant-Birwadker (Founder and growth investor), disagrees: "The gates read like an opening bid to me." https://www.linkedin.com/feed/update/urn:li:activity:7538214770467016704?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538214770467016704%2C7538407636006842368%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538407636006842368%2Curn%3Ali%3Aactivity%3A7538214770467016704%29
+- Jayson DeMers (SEO writer, EmailAnalytics founder), replied: "The brands that show up on the sites it cites will get recommended." https://www.linkedin.com/feed/update/urn:li:activity:7538214770467016704?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538214770467016704%2C7538275459642515458%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538275459642515458%2Curn%3Ali%3Aactivity%3A7538214770467016704%29
+
+## Who Kevin Indig replied to or shared (1)
+
+- To Gartner, shared it: "Gartner’s survey of 322 US consumers found that willingness to let AI make purchase decisions topped out at 11%" https://www.growth-memo.com/p/2027-predictions

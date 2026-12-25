@@ -1,0 +1,30 @@
+# Brendan Short
+
+The Signal founder. GTM operator. 2K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"github repos will become the resume/“portfolio” for GTM Engineers in 2027" https://x.com/brendanjshort/status/2133661987423101131
+
+## Every prediction I collected (2)
+
+From https://x.com/brendanjshort/status/2134405440825901414 (2026-12-19, 2K X views):
+
+- AI money: "apple acquires openai in 2027"
+
+From https://x.com/brendanjshort/status/2134750015503434073 (2026-12-20, 1K X views):
+
+- Policy: "ai will become incredibly politicized in 2027."
+
+## Who replied to or shared Brendan Short (2)
+
+- Dave Gerhardt (Exit Five), replied: "companies only having 5-10% of revenue for marketing if you're not one of the hot AI companies and most cases 2-5%" https://x.com/davegerhardt/status/2129951188846027254
+- Mike Yerke (Ex-Confluent), disagrees: "You’re an anon account no? Why not share the company. I’m kinda skeptical here tbh" https://x.com/mikeyerke/status/2128251615828423035
+
+## Who Brendan Short replied to or shared (3)
+
+- To Clay’s 33 voices, agrees: "officially has some of the best marketing/branding of any tech company of this decade" https://x.com/brendanjshort/status/2128846588080754754
+- To Dave Gerhardt, replied: "a lot of fractional ppl rn are just unemployed. 'fractional' is much better branding than 'open to work'." https://x.com/brendanjshort/status/2129948193643200934
+- To Mike Yerke, shared it: "for anyone building *enterprise* AI GTM systems, read Mike’s predictions" https://x.com/brendanjshort/status/2133645469511545309

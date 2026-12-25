@@ -1,0 +1,40 @@
+# Jacob Eiting
+
+RevenueCat. Builder. 631K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"So, stop selling software." "Sell your content, or your aggregated network, or your unique expertise on a subject. Sell your brand." https://x.com/jeiting/status/2135076783011815555
+
+## Where they stand on the shared predictions
+
+- Brand matters more: agrees. "So, stop selling software. Sell your content, or your aggregated network, or your unique expertise on a subject. Sell your brand." https://x.com/jeiting/status/2135076783011815555
+- Buying over building: disagrees. "Software is going to zero." https://x.com/jeiting/status/2135076783011815555
+- More competition: agrees. "Imagine that all your competitors have your source code, it’s not far from the truth, what would you do?" https://x.com/jeiting/status/2135076783011815555
+
+## Every prediction I collected (10)
+
+From https://x.com/jeiting/status/2135076783011815555 (2026-12-21, 631K X views):
+
+- Marketing and brand: "So, stop selling software. Sell your content, or your aggregated network, or your unique expertise on a subject. Sell your brand."
+- Marketing and brand: "Brand This one is hard to put a finger on, but I think it will be directly hedged against the slopification of the app world and our whole culture."
+- Customer service: "Every app should be thinking about how they can build in mechanics that increase the value of usage with continued usage. An app that does not, will struggle even more in 2027."
+- Marketing and brand: "If you are simply copying and pasting growth tactics people are threading about on X, you and your competitors will be driving the LTV/CAC spread down for everyone."
+- Marketing and brand: "A working engine of scaling, and, better than that, a meta-engine that is good at discovering the next technique consistently as markets evolve, for now maintains a bit more defensibility than software itself. Though, I expect AI to get more involved here as the tooling becomes more expansive (much of our direction at RevenueCat is about giving hands to agents to do growth work)."
+- Software, services and pricing: "Software itself used to provide pricing power, and that is no longer the case. It has become a commodity input in the value chain. That doesn’t mean all app business is over, it just means exactly what it means: that pure software is going to be near zero, and most of that residual margin will be eaten by whomever you are paying for inference."
+- Software, services and pricing: "Software is going to zero."
+- Software, services and pricing: "Imagine that all your competitors have your source code, it’s not far from the truth, what would you do?"
+- Consumer AI: "For games, I have a feeling more and more games will need to be MMOs to have any sort of pricing power (I think GTAVI may be the last of a breed)."
+- Software, services and pricing: "I believe that many of these new entrants are non-deriviative and are in fact serving new niches in better ways than previous incumbents. This should increase the total spending on consumer software as apps are better matched to nicher and nicher demand."
+
+## Who replied to or shared Jacob Eiting (7)
+
+- Jason Lemkin (SaaStr), shared it: "it's also more competition for more dollars" https://x.com/jasonlk/status/2135161304071704698
+- Viktor Seraleev (Independent app maker), replied: "What matters now is not the code itself, but everything we build around it" https://x.com/seraleev/status/2135102667311681628
+- Mo (App founder), disagrees: "False. Nothing changes." https://x.com/atmoio/status/2135105536223834391
+- Nate Kohari (Former Stripe engineer), disagrees: "isn't this exactly what every successful software company has always done?" https://x.com/nkohari/status/2135094552692248950
+- Zach Daniel (Created Ash Framework), disagrees: "Don't stop selling software. Just stop selling access to _use_ software. Sell the code." https://x.com/ZachSDaniel1/status/2135178004594864445
+- Brianne Kimmel (Worklife VC founder), agrees: "If the primary differentiating factor of your business is the existence of code, you have lost most if not all of your margin power." https://x.com/briannekimmel/status/2135286926571970635
+- Martin Tobias (Incisive Ventures pre-seed investor), replied: "The code is not the advantage, your understanding of a niche, data, network effects, brand, distribution, those are what matter." https://x.com/MartinGTobias/status/2135403563279073618

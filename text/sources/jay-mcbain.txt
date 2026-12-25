@@ -1,0 +1,21 @@
+# Jay McBain
+
+Omdia chief channel analyst. Analyst. 5 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Cloud application software will grow 24.9% to $813 billion (so much for the SaaSpocalypse)" https://linkedin.com/in/jaymcbain
+
+## Every prediction I collected (4)
+
+From https://linkedin.com/in/jaymcbain (2026-11-29, 5 LinkedIn likes):
+
+- Software, services and pricing: "2. Cloud application software will grow 24.9% to $813 billion (so much for the SaaSpocalypse), while cloud infrastructure services will grow 30.6% to $704 billion."
+- AI money: "Prediction: 2027 will be a record-breaking year for the technology...](https://www.linkedin.com/posts/jaymcbain_prediction-2027-will-be-a-record-breaking-activity-7536519910873608192-LI1d) > Prediction: 2027 will be a record-breaking year for the technology industry and the partnerships that fuel 96% of it. But the 14.2% growth won't be evenly distributed."
+- Compute and energy: "1. Infrastructure is becoming the growth engine of the technology industry. Servers will grow 48.6% to nearly $1 trillion, networking will grow 31.0%, and components and peripherals will grow 17.4%."
+
+From https://www.arnnet.com.au/article/4262080/omdias-jay-mcbain-on-2027-shifting-foundations-of-the-traditional-channel.html (2026-12-17):
+
+- AI money: "[The] fastest-growing industry for 56 years is about to double in size in the next three to four years."

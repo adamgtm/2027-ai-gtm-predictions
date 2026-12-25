@@ -1,0 +1,91 @@
+# Deloitte
+
+Professional services firm. Analyst. 474 X views, 53 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Deloitte predicts 900 to 1,000 enterprise SaaS M&A deals with a total value between US$400 billion and US$450 billion in 2027." https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-agents-in-enterprise-software.html
+
+## Where they stand on the shared predictions
+
+- Vendor shakeout: agrees. "Deloitte predicts 900 to 1,000 enterprise SaaS M&A deals with a total value between US$400 billion and US$450 billion in 2027." https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-agents-in-enterprise-software.html
+- More competition: agrees. "Major SaaS incumbents putting more effort into entering each other’s territory, concentrating on account and product expansion as traditional category boundaries and point solutions disappear because of agentic platforms." https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-agents-in-enterprise-software.html
+- More cyberattacks: agrees. "Deloitte predicts global spending on AI-enabled security solutions will grow 45% to 50% in 2027—roughly four times as fast as the overall cybersecurity market—as organizations respond to new threats and protect their AI systems." https://www.deloitte.com/global/en/about/press-room/ai-reshapes-tmt-competition.html
+
+## Every prediction I collected (44)
+
+From https://www.deloitte.com/global/en/about/press-room/ai-reshapes-tmt-competition.html (2026-12-03, 53 LinkedIn likes):
+
+- Ads and media: "Deloitte estimates agentic AI will influence 20% of global digital ad spending in 2027, rising to 50% by 2030."
+- Software, services and pricing: "Deloitte predicts 900 to 1,000 enterprise SaaS M&A deals in 2027, valued at US$400 billion to US$450 billion, as established providers seek differentiated capabilities and AI-native companies look for exit opportunities."
+- Compute and energy: "The global memory chip shortage is expected to continue into 2027, with supply improving only gradually through 2028 and into 2029."
+- Security: "Deloitte predicts global spending on AI-enabled security solutions will grow 45% to 50% in 2027—roughly four times as fast as the overall cybersecurity market—as organizations respond to new threats and protect their AI systems."
+- Consumer AI: "Nearly 15% of top TV shows and series globally will originate from or be meaningfully shaped by social and creator content in 2027, nearly double the share in 2025."
+- Compute and energy: "Companies seeking advanced-node chips for applications ranging from PC and server markets to autonomous vehicles and smartphones may need to make significant investments or partnerships, with new manufacturing capacity taking three to five years to reach volume production."
+- Compute and energy: "Telecom operators are expected to accelerate investment in edge AI infrastructure in 2027, but the path to monetization remains uncertain."
+- Compute and energy: "Deloitte predicts AI for RAN will be the first edge AI category adopted at scale, followed by on-premise AI, as both offer clearer near-term benefits."
+
+From https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-agents-in-enterprise-software.html (2026-12-03, 24 LinkedIn likes):
+
+- Software, services and pricing: "Deloitte predicts 900 to 1,000 enterprise SaaS M&A deals with a total value between US$400 billion and US$450 billion in 2027."
+- Software, services and pricing: "In 2027, replacing existing SaaS suites may prove to be very difficult."
+- Buying: "In 2027, SMBs will likely be an important test market for emerging approaches to procuring and deploying software."
+- Software, services and pricing: "The AI natives leading in their market categories, or with extremely high valuations, will likely continue to remain independent."
+- Software, services and pricing: "Although the initial wave of SaaS disruption has passed, additional significant disruptions across parts of the market are likely as frontier models become more capable and customers more skilled at creating AI agents. This will likely keep the market highly dynamic throughout 2027."
+- Software, services and pricing: "SaaS customers will likely continue to shrink their traditional SaaS spending to fund AI solutions."
+- Software, services and pricing: "Private equity assembling a collection of SaaS incumbents and AI natives to create AI-first enterprise software platforms—consolidating to create scale."
+- Software, services and pricing: "An accelerated shift to service-as-software, where autonomous AI agents produce specific results. Usage- and outcome-based pricing models to support this shift could see increased demand."
+- Software, services and pricing: "Customers becoming competitors. As AI reduces the cost of creating software, SMBs and larger enterprises could increasingly replace their current applications with internally built AI platforms and agents."
+- Software, services and pricing: "Major SaaS incumbents putting more effort into entering each other’s territory, concentrating on account and product expansion as traditional category boundaries and point solutions disappear because of agentic platforms."
+- AI money: "Deloitte expects the macroeconomic environment for M&A to show more substantial improvement in the second half of 2027."
+
+From https://softwareanalyst.io/reports/unified-agentic-defense-platforms-uadp-enterprise-ai-security-best-practices-for-2027 (2026-12-10, 474 X views):
+
+- Agents: "74% of surveyed IT and business leaders expected at least moderate agent use by 2027" (reported by someone else)
+
+From https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions.html (2026-12-03):
+
+- Ads and media: "Deloitte predicts that agentic artificial intelligence could materially influence 20% of that spending in 2027, and up to 50% by 2030."
+- Software, services and pricing: "Based on current trends, Deloitte predicts that there could be more than 1,000 enterprise SaaS M&A deals worth a combined $465 billion in 2027."
+- Compute and energy: "Deloitte predicts the memory chip shortage will worsen in 2027 and may only partially improve toward the second half of 2028."
+- Compute and energy: "The demand for leading edge advanced-node semiconductor manufacturing could outstrip supply in 2027—on top of existing shortages of memory and advanced packaging."
+- Consumer AI: "Deloitte predicts that in 2027, nearly 15% of top TV shows and series globally may originate from—or be meaningfully shaped by—social and creator content."
+- Compute and energy: "In 2027, telecom operators are likely to accelerate investment in edge AI infrastructure, but that doesn’t mean that all investments will deliver comparable returns."
+
+From https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/digital-advertising.html (2026-12-03):
+
+- Ads and media: "Global digital advertising spending could exceed US$1 trillion in 2027."
+- Ads and media: "Advertisers may soon need to influence AI bots, not just people."
+- Ads and media: "By rewiring one of the world’s largest markets, digital advertising could become one of agentic AI’s biggest success stories—and a case study for other industries."
+- Ads and media: "The use of agentic AI in digital ads will likely continue advancing because agents are proving their value, and because the industry understands the urgency to transform."
+- Ads and media: "Fifty-eight percent of ad executives surveyed in Europe expect agentic ad buying to reach operational use or scale within a year."
+
+From https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/edge-ai-monetization.html (2026-12-03):
+
+- Compute and energy: "In 2027 and 2028, Deloitte predicts that AI grid, AI and RAN, and AI on RAN are likely to remain relatively niche. We expect AI for RAN to be the first adopted at scale, followed by on-premise AI, as both offer clearer near-term benefits."
+- Science and robots: "The strongest near-term opportunities may be concentrated around enterprise edge applications such as industrial robotics, digital twins, and security cameras (figure 3)."
+- Compute and energy: "Beyond these relatively specialized use cases, most enterprise AI workloads, including software development, customer service, document processing, and business analytics, may continue to run efficiently in centralized cloud environments or on-premises."
+- Compute and energy: "Without a major shift in enterprise demand for low-latency applications, operators could risk facing some of the challenges of the 5G era, like building a sophisticated network for a market that may not fully materialize."
+
+From https://www.deloitte.com/us/en/about/press-room/deloitte-2027-technology-media-and-telecommunications-predictions-ai-growth-reshapes-the-economics-of-competition.html (2026-12-03):
+
+- Software, services and pricing: "Deloitte predicts that companies lacking unique technology, proprietary data, or strong customer relationships will struggle to compete as costs rise and the market becomes selective."
+
+From https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/advanced-node-chip-shortage.html (2026-12-03):
+
+- Compute and energy: "Volumes of PC and smartphone shipments fell more than 20% year over year in the third quarter of 2026, and shipments may fall further in 2027."
+- Compute and energy: "TSMC is expected to add 50,000 wafer starts per month (wspm) of leading-edge capacity across Asia and the United States in 2027."
+
+From https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-memory-chip-crunch.html (2026-12-03):
+
+- Compute and energy: "Dynamic random access memory (DRAM) and NAND supply-demand dynamics will likely take different paths starting in 2027. DRAM supply is expected to tighten further in 2027 due to continued strong demand for high-bandwidth memory (HBM) and AI server DRAM."
+- Compute and energy: "DRAM price pressure could persist through 2028 or even 2029, as new supply isn’t expected to come online until 2029 or 2030."
+- Compute and energy: "Memory segment sales are forecast to quadruple in 2026, to US$925 billion, and to reach $1.25 trillion in 2027."
+- Compute and energy: "Nonetheless, the broader memory crunch is likely to extend past 2028 due to several structural factors and market drivers: Customers are signing multiyear agreements to secure memory supply years in advance; new fabs and capacity expansions require a longer time to commence production; and, importantly, strong demand for HBM, server DRAM, and enterprise storage is stemming from growing AI inference and agentic workloads."
+- Compute and energy: "Semiconductor companies and other players in the broader chip and electronics ecosystem, as well as businesses across industries that require memory, will likely experience the impact of a memory supply shortage through at least early 2029."
+
+From https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/creator-led-content-streaming-services.html (2026-12-03):
+
+- Consumer AI: "Across global markets, this social-to-screen trend will likely accelerate, driven in part by persistent demographic shifts, an industry focus on audience acquisition, continued pressure on production and content economics, and the need to generate more advertising opportunities."

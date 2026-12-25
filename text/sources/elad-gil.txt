@@ -1,0 +1,68 @@
+# Elad Gil
+
+Investor. Investor. 49.8M X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"The next two years the world will split in two groups." "The 1% of AI will be massively accelerated." https://blog.eladgil.com/p/ai-10x-in-2027
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "As we move to agentic enterprise teams and personal AI agents, AI will increasingly choose tools (which database to spin up?), travel destinations, and other things for people." https://blog.eladgil.com/p/ai-10x-in-2027
+- More cyberattacks: agrees. "2027 will see an acceleration of cyber attacks, revenue for defense (Cognition, Method, SOTA Labs, Perplexity, etc) and media discourse." https://blog.eladgil.com/p/ai-10x-in-2027
+- Teams of agents: agrees. "As agentic swarms come to the mainstream (and by this I mean tech companies - it will propagate slower to others) we will move from having a smart chatbot intern to having virtual agentic departments you can spin up and down." https://blog.eladgil.com/p/ai-10x-in-2027
+- More competition: agrees. "In 2-3 years many seemingly unrelated companies will all collide in core areas of both consumer and enterprise use." https://blog.eladgil.com/p/ai-10x-in-2027
+- Vendor shakeout: agrees. "Lines will blur, companies will merge, many will go under." https://blog.eladgil.com/p/ai-10x-in-2027
+- Smaller teams: agrees. "What is right org design for AI agentic era? Smaller teams, more shards, but need ways to keep information flowing." https://blog.eladgil.com/p/ai-10x-in-2027
+
+## Every prediction I collected (22)
+
+From https://blog.eladgil.com/p/ai-10x-in-2027 (2026-12-17, 49.8M X views):
+
+- Jobs and economy: "The next two years the world will split in two groups. Most people - the 99% of AI, who will use chatGPT or Claude and Muse or Instinct. They will talk about how AI has helped them and maybe be discombobulated by media reports of cyber."
+- Roles and teams: "What is right org design for AI agentic era? Smaller teams, more shards, but need ways to keep information flowing."
+- Software, services and pricing: "Lines will blur, companies will merge, many will go under."
+- AI money: "Large capital raisers will for many industries accelerate and aggregate market segments."
+- Roles and teams: "As agentic swarms come to the mainstream (and by this I mean tech companies - it will propagate slower to others) we will move from having a smart chatbot intern to having virtual agentic departments you can spin up and down."
+- Agents: "One of the biggest shifts coming this year that the labs are already experiencing is the shift from individual agents or the need to build agentic coordination to default agentic swarms. The last 4 years of AI has been moving from chatting with an eager but slightly hallucinatory intern to working with a co-worker and swarms will be teams of agentic AI working together to get tasks done for you."
+- Enterprise adoption: "Real world builds - 2027 will see stronger adoption of AI for architecture, planning, process management and other areas that require systems thinking. This will 10X in 2027 as capabilities and weak RSI accelerate."
+- Security: "Internal guardrails in an enterprise for agents will be its own area of security and a new thing. Many companies are working on this. See early products and progress in 2027."
+- AI money: "In 2-3 years many seemingly unrelated companies will all collide in core areas of both consumer and enterprise use."
+- Roles and teams: "The 1% of AI will be massively accelerated. These are people who go AI native and adopt tools aggressively."
+- Security: "Protecting privacy of information will become both harder and more important in this world where an agent swarm can be unleashed to find something a normal group of people would be too lazy to typically pursue."
+- AI models: "2027 should similarly be a big (even bigger) year"
+- Jobs and economy: "At some point (2 years? 5 years?) these two groups will collapse into one as AI both generates the ideas but also it is impossible for linear institutions or individuals to compete with exponential ones."
+- Security: "2027 will see an acceleration of cyber attacks, revenue for defense (Cognition, Method, SOTA Labs, Perplexity, etc) and media discourse. We are likely to see the first big Cyber AI native company in 2027"
+- Policy: "Expect the media to sound hysterical on a subset of these purposefully (see also what was done with nuclear industry, how crime gets reported in the US media, etc)"
+- Science and robots: "Expect a lot more areas and disciplines to suddenly flip in 2027. As mentioned above, the 1% who adopt these things early will win markets, nobels, and entire fields."
+- Compute and energy: "Chips will be more interchangeable with SW/firmware becoming less relevant as you can engineer a kernel in days instead of a year."
+- Science and robots: "In 10 years the biggest biopharma companies in the world will be AI verticalized ones. Everything from molecule choice (Isomorphic) to IND generation (see eg Bluenote) will be done in silico. Discoveries will happen at a rate traditional pharma can not fathom with pre-selection for ADMET and other traditional impediments to clinical trial progress and human impact."
+- Policy: "2027 continues to have regulatory risk around both OSS and data centers that could impede humanities ability to move ahead."
+- AI money: "The ones that use AI to trade most may be the existing firms eg Jane Street"
+- Compute and energy: "Hardware and software co-design will increasingly become a thing"
+- Policy: "The world will be increasingly more transparent and information will be easier to find about individuals- easier to find obscure things. Press will be empowered by this, and hopefully individual citizens will too."
+
+## Who replied to or shared Elad Gil (20)
+
+- Elon Musk (Runs Tesla and SpaceX), agrees: "Sounds about right" https://x.com/elonmusk/status/2133697611886694770
+- Eric Schmidt (Former Google CEO), agrees: "One of the best 2027 summaries i have seen" https://x.com/ericschmidt/status/2134086477311303859
+- Fei-Fei Li (Stanford professor, AMD chief scientist), replied: "Every educator should read this." https://x.com/drfeifei/status/2133958135274766414
+- Aravind Srinivas (Perplexity CEO), agrees: "Elad Gil has a knack for predicting the future." https://x.com/AravSrinivas/status/2134129929541259409
+- Brian Armstrong (Coinbase CEO), replied: "Good read on what's coming in AI." https://x.com/brian_armstrong/status/2134094394605392191
+- Alexis Ohanian (Reddit co-founder, 776), agrees: "Nailed it." https://x.com/alexisohanian/status/2134022020589633813
+- Ryan Hoover (Product Hunt founder), agrees: "Always felt that more founders should give up or pivot sooner" https://x.com/rrhoover/status/2134321581899882685
+- Claire Vo (ChatPRD founder, podcast host), replied: "you will be in the 99% and I can tell you why" https://x.com/clairevo/status/2134284634431291397
+- Robert Scoble, replied: "I didn't see any that are "probably wrong."" https://x.com/Scobleizer/status/2133672239577055674
+- Tom Goodwin (Author of Digital Darwinism), disagrees: "I’m also not surprised how little the world has changed." https://x.com/tomfgoodwin/status/2134314673314922792
+- Matt MacInnis (President, Rippling), agrees: "It's better to give up fast and move on to the next thing than waste time." https://x.com/stanine/status/2134321740591632586
+- Martin Borch Jensen (Gordian Bio co-founder), disagrees: "I disagree with "Give up faster in AI era"." https://x.com/MartinBJensen/status/2134745329610408124
+- Jon Stokes (Author and CTO), replied: "EVERYONE outside that bubble rapidly losing all patience with being talked to this way" https://x.com/jon_stokes/status/2134364311300485485
+- Rory O'Driscoll (Investor, Scale Venture Partners), replied: "exponential prices for exponential growth good; exponential prices for linear growth fatal" https://x.com/rodriscoll/status/2134013058645413965
+- Jack Raines (Author of Young Money), joking: "Why did all the bots start QT hyping this article" https://x.com/Jack_Raines/status/2134685972851737056
+- Aaron Slodov (Builds Atomic Industries, a manufacturer), joking: "i read elad's viral post so you don't have to. the main takeaway is go into manufacturing." https://x.com/aphysicist/status/2134249825625629167
+- Eugenia Kuyda, replied: "now the gap between a great systems thinker and a mediocre one is more like -10x to 1000x and it's only getting wider" https://x.com/ekuyda/status/2134039946302509313
+- Ricardo Carvalho (Chief Technology Officer at Galp), agrees: "Companies will fall behind on AI because of how they work, and I think that matters more than which model they buy." https://www.linkedin.com/posts/ricardocarvalho_ai-10x-in-2027-activity-7540931988560461825-vtv4
+- Dan Bendler (CEO at OFFROAD), replied: "Soon you’ll open a new department the same way you open a Slack channel." https://www.linkedin.com/posts/bendlerd_soon-youll-open-a-new-department-the-same-activity-7541148837671870465-nX5O
+- Arne Tonning (Partner at Alliance VC), replied: "If you read one article this week, make it this one" https://www.linkedin.com/posts/arnetonning_if-you-read-one-article-this-week-make-it-activity-7540680136267026432-CmUN

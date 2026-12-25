@@ -1,0 +1,31 @@
+# Prosus Ventures
+
+Venture capital firm. Investor. 16 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"In 2027, AI will help choose most online purchases, but people will still be the ones who pay." https://www.prosus.com/news-insights/2026/prosus-ventures-2027-predictions
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: partly agrees. "In 2027, AI will help choose most online purchases, but people will still be the ones who pay." https://www.prosus.com/news-insights/2026/prosus-ventures-2027-predictions
+- Brand matters more: agrees. "In 2027, AI makes content endless, and that makes the few human-made hits worth more, not less." https://www.prosus.com/news-insights/2026/prosus-ventures-2027-predictions
+- Teams of agents: agrees. "Before the end of 2027, an AI agent swarm will produce a verified result in biology" https://www.prosus.com/news-insights/2026/prosus-ventures-2027-predictions
+
+## Every prediction I collected (11)
+
+From https://www.prosus.com/news-insights/2026/prosus-ventures-2027-predictions (2026-12-17, 16 LinkedIn likes):
+
+- AI shopping: "In 2027, AI will help choose most online purchases, but people will still be the ones who pay."
+- AI shopping: "Our bet: on Black Friday 2027, agents account for fewer than 1 in 20 transactions on Adyen’s platform."
+- Software, services and pricing: "In 2027, a major Latin American consumer platform charges AI agents for access to its proprietary data, inventory or transaction rails, rather than giving it away."
+- Marketing and brand: "In 2027, AI makes content endless, and that makes the few human-made hits worth more, not less."
+- Security: "In 2027, the security problem flips from finding bugs to fixing them, and AI-native security becomes the fastest-growing valuation story outside the AI labs."
+- Consumer AI: "In 2027, agents take over travel planning, while the trip itself stays offline and human."
+- Science and robots: "Before the end of 2027, an AI agent swarm will produce a verified result in biology: a drug candidate or disease mechanism that would have taken a top pharma company years to find."
+- AI money: "By the end of 2027, Europe will have at least one AI company, most likely Helsing or a DeepMind spin-off, worth over $100bn."
+- Science and robots: "By the end of 2027, a general-purpose AI model will run a robot it was never specifically trained for, and it will be obvious that the barrier to robots was never the hardware."
+- Science and robots: "In 2027, robots start doing everyday work: delivery robots become a normal way to get groceries and takeaway in Europe, and humanoids move from viral demos to scaled physical work."
+- Science and robots: "In 2027, delivery drones will move from isolated pilots to a routine option in the first cities that support them."

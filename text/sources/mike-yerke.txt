@@ -1,0 +1,42 @@
+# Mike Yerke
+
+Ex-Confluent. GTM operator. 15K X views, 210 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"The companies that win with AI will fund an internal GTM Systems & AI team and actually let them build." "Most companies will just buy copilot licenses nobody opens" https://x.com/mikeyerke/status/2133588538515947792
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "InfoSec and BT become the biggest blocker." https://x.com/mikeyerke/status/2133588538515947792
+- Vendor shakeout: agrees. "Platforms are going to consolidate again." https://x.com/mikeyerke/status/2133588538515947792
+- Companies own their AI: agrees. "Fine, but they shouldn't own our intelligence" https://x.com/mikeyerke/status/2133588538515947792
+- Buying over building: disagrees. "The companies that win with AI will fund an internal GTM Systems & AI team and actually let them build." https://x.com/mikeyerke/status/2133588538515947792
+
+## Every prediction I collected (7)
+
+From https://x.com/mikeyerke/status/2133588538515947792 (2026-12-17, 15K X views):
+
+- Roles and teams: "The companies that win with AI will fund an internal GTM Systems & AI team and actually let them build."
+- Security: "InfoSec and BT become the biggest blocker. The ones willing to partner with GTM and take some calculated risk are going to pull way ahead"
+- GTM tools: "Platforms are going to consolidate again."
+- Software, services and pricing: "Consumption pricing is a shitshow. Finance is confused, I'm confused and I think the vendors are too. Credits, actions, API calls, tokens... nobody can forecast it"
+- Roles and teams: "Biggest differentiator in 2027 will be how companies organize to build with AI rather than which AI tools they buy"
+- Enterprise adoption: "Most companies will just buy copilot licenses nobody opens"
+- Data and context: "Fine, but they shouldn't own our intelligence"
+
+## Who replied to or shared Mike Yerke (6)
+
+- Morgan J Ingram (Sales trainer), replied: "Same I'm not sold on the GTM engineering title at all" https://x.com/morganjingram/status/2133755659468652549
+- Shimmy Savitsky (Camber sales leader), agrees: "we chose the one with open MCP access and month-to-month terms" https://x.com/shimster96/status/2133995712463700042
+- Brendan Short (The Signal founder), shared it: "for anyone building *enterprise* AI GTM systems, read Mike’s predictions" https://x.com/brendanjshort/status/2133645469511545309
+- Adam Schoenfeld (that’s me), replied: "GTM Tech vendors should read this, especially "I don't want a vendor's AI strategy dictating mine."" https://x.com/schoeny/status/2133648300431777923
+- Nate G (VP Sales, Tray), agrees: "Spot on" https://x.com/ngemberling/status/2133697737140924859
+- Prateek Sarkar (Databricks enterprise sales), replied: "giving central IT the keys to AI wallet is a big mistake" https://x.com/Bored_Salesguy/status/2133769132386734230
+
+## Who Mike Yerke replied to or shared (2)
+
+- To Morgan J Ingram, replied: "There is real GTME work going on it’s just far and in between and rarely shared." https://x.com/mikeyerke/status/2133916105701740690
+- To Brendan Short, disagrees: "You’re an anon account no? Why not share the company. I’m kinda skeptical here tbh" https://x.com/mikeyerke/status/2128251615828423035

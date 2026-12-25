@@ -1,0 +1,36 @@
+# Bessemer
+
+Survey of 270+ founders. Investor. 7K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Companies start owning their intelligence." "57% run most of their inference on closed frontier models today. By the end of next year, they expect that to fall to 36%." https://www.linkedin.com/posts/bessemer-venture-partners_2027-trends-where-ai-is-headed-activity-7534307471998226432-CQcn
+
+## Where they stand on the shared predictions
+
+- Companies own their AI: agrees. "Companies start owning their intelligence." https://www.linkedin.com/posts/bessemer-venture-partners_2027-trends-where-ai-is-headed-activity-7534307471998226432-CQcn
+- Buying over building: agrees. "Value creation expands to the application layer" https://www.linkedin.com/posts/bessemer-venture-partners_2027-trends-where-ai-is-headed-activity-7534307471998226432-CQcn
+
+## Every prediction I collected (14)
+
+From https://www.linkedin.com/posts/bessemer-venture-partners_2027-trends-where-ai-is-headed-activity-7534307471998226432-CQcn (2026-12-03, 7K X views):
+
+- Data and context: "1. Companies start owning their intelligence."
+- Sales: "5. GTM and back office get AI-pilled"
+- Software, services and pricing: "3. Value creation expands to the application layer"
+- Data and context: "We expect a multi-model approach to become the norm as companies own more of their intelligence."
+- Compute and energy: "2. Compute stays scarce and capacity becomes a financial product"
+- Enterprise adoption: "4. Every employee gets an AI budget"
+- AI models: "57% run most of their inference on closed frontier models today. By the end of next year, they expect that to fall to 36%." AI 100 company respondents (Bessemer survey).
+
+From https://podcast.newcomer.co/episode/bessemer-on-the-36-trillion-ai-startup-race (2026-11-17):
+
+- AI money: "which is an 87% number of where people think value will accrue. Not the model providers, but the application layer ahead." AI 100 company respondents (Bessemer/Newcomer survey).
+- AI money: "we expect from the survey responses and from the emerging companies below this list, much more activity in the application layer specifically ahead." Byron Deeter.
+- Compute and energy: "Perhaps the least surprising stat in the survey was 85%. Not only is compute scarce today, but they expect it to stay scarce." AI 100 company respondents (Bessemer/Newcomer survey).
+- Science and robots: "I think that lives will be saved, outcomes will be changed, longevity will be realized because of what's going to happen over the next several years." Byron Deeter.
+- AI money: "I think 27 is going to be a really good IPO year." Byron Deeter.
+- AI money: "there will be multiple winners. There will be trillions of dollars of value creation still ahead in these markets." Byron Deeter.
+- AI money: "the biggest acquisitions, the biggest IPOs are going to come from this list." Byron Deeter.

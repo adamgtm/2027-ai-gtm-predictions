@@ -1,0 +1,31 @@
+# Redpoint
+
+Applied AI predictions. Investor. 2K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"AI agents become the new shopper of software and products." "Being easy for an agent to find, evaluate, and buy from matters as much as winning the customer." https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "AI agents become the new shopper of software and products." Alex Bard. https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
+- Vendor shakeout: agrees. "CIOs will control an increasing share of AI budgets, consolidating point solutions into AI-native platforms that automate work across the enterprise." Patrick Chase. https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
+- Teams of agents: agrees. "Prepare for the great personal agent swarm." Urvashi Barooah. https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
+
+## Every prediction I collected (11)
+
+From https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/ (2026-12-03, 2K X views):
+
+- Buying: "AI agents become the new shopper of software and products." Alex Bard.
+- Customer service: "As personal agents run around the clock at almost no cost, every business will get flooded with requests from software instead of people." Urvashi Barooah.
+- Buying: "The CIO becomes AI’s most important buyer." Patrick Chase.
+- Roles and teams: "In 2027, the first AI-native HRIS will launch at scale, with CFOs, COOs, and CIOs joining the CHRO as buyers for a workforce where humans and agents share identity, permissions, and an org chart." Meera Clark.
+- Enterprise adoption: "CIOs will control an increasing share of AI budgets, consolidating point solutions into AI-native platforms that automate work across the enterprise." Patrick Chase.
+- Consumer AI: "1 billion people will use personal AI agents monthly in 2027." Alex Bard.
+- Enterprise adoption: "In 2027, AI takes over that planning work, cutting days to minutes and scaling capacity faster than building new factories." Priscilla Russo.
+- Compute and energy: "Intelligence per watt is the new benchmark." Patrick Chase.
+- Science and robots: "Robotics’ GPT-3.5 moment remains elusive in 2027, making DeployCos critical." Alex Bard.
+- Enterprise adoption: "The physical world gets its own compliance stack." Meera Clark.
+- Science and robots: "AI labs become the biggest buyers of biology data." Priscilla Russo.

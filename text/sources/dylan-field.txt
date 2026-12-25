@@ -1,0 +1,29 @@
+# Dylan Field
+
+Figma cofounder and CEO. Builder. 985K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"the risk of a temporary societal level catastrophic event (ex: financial system or power grid or internet stops working for a few days) in 2027 is high." https://x.com/zoink/status/2135655311566643666
+
+## Every prediction I collected (1)
+
+From https://x.com/zoink/status/2135655311566643666 (2026-12-23, 985K X views):
+
+- Security: "the risk of a temporary societal level catastrophic event (ex: financial system or power grid or internet stops working for a few days) in 2027 is high."
+
+## Who replied to or shared Dylan Field (7)
+
+- Sriram Krishnan, agrees: "dylan makes some very good points here." https://x.com/sriramk/status/2135673551449423960
+- Neel Nanda (AI safety researcher), agrees: "The situation in AI is incredibly concerning, and you don't need to be an AI safety person to see this" https://x.com/NeelNanda5/status/2135798892721553679
+- Ram Ahluwalia (Lumida founder), disagrees: "Why are there assumptions like 'market share scales with intelligence'? No, that's now how the world works." https://x.com/ramahluwalia/status/2135817688819614189
+- Jonathan Birch (LSE professor), disagrees: "To me training a frontier model looks more like enriching uranium - much too big to effectively hide from the US Govt if they choose to stop it." https://x.com/birchlse/status/2135674242456867053
+- Jay Shooster (Lawyer), disagrees: "But I completely reject the idea that the singularity is inevitable and we can’t pause further development." https://x.com/JayShooster/status/2135708148283629790
+- dj patil (First US chief data scientist), agrees: "Acceleration is happening and it is accelerating (yes, I wrote that right)" https://x.com/dpatil/status/2135750045341479337
+- Josh Constine (Venture partner), agrees: "A detailed and well-reasoned “buckle the F up”" https://x.com/JoshConstine/status/2135737036493471751
+
+## Who Dylan Field replied to or shared (1)
+
+- To Scott Wu, agrees: "can confirm what @ScottWu46 is saying... right now basically every conversation with people working at frontier labs or people who are frontier lab adjacent is depressing af" https://x.com/zoink/status/2135655311566643666

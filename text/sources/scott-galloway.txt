@@ -1,0 +1,31 @@
+# Scott Galloway
+
+Prof G. Analyst. 565 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"AI Shopping Agents Are (Mostly) Overhyped" "For now, though, the agentic revolution is a rounding error." https://www.profgmedia.com/p/2027-predictions
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: disagrees. "AI Shopping Agents Are (Mostly) Overhyped" https://www.profgmedia.com/p/2027-predictions
+
+## Every prediction I collected (10)
+
+From https://www.profgmedia.com/p/2027-predictions (2026-12-18, 153 X views, 565 LinkedIn likes):
+
+- AI shopping: "AI Shopping Agents Are (Mostly) Overhyped"
+- AI shopping: "Agents will (eventually) take hold where purchases are generic and price-sensitive."
+- Ads and media: "If he spins off, sells, or shuts down hardware, I believe the stock could quadruple or quintuple."
+- Science and robots: "GLP-1s: Baby Boomlet & Fast Food Bankruptcies"
+- Compute and energy: "Tech’s Most Valuable Asset: Existing Data Centers"
+- Science and robots: "Uber Becomes the App Store of AVs"
+- AI money: "2027 will be a record year for philanthropy."
+- Policy: "Yes, I just predicted Congress will come for Jensen and Big Tech, and I don’t think he’ll last through 2027 as CEO."
+- AI money: "Anthropic’s IPO, and likely OpenAI’s, will unleash a flood of new wealth."
+
+From https://www.visualcapitalist.com/countdown-the-15-spiciest-predictions-for-2027/ (2026-12-11):
+
+- AI money: "Jensen Huang and the Majority of Nvidia’s Board Depart" (reported by someone else)

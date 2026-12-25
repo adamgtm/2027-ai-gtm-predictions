@@ -1,0 +1,101 @@
+# IDC
+
+Technology research firm. Analyst. 79 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"IDC predicts 55% of enterprises will see agentic bills rise with no published price change by the end of 2027, up from 20% today." https://www.idc.com/resource-center/blog/futurescape-2027-webinar-the-closing-window/
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "by 2029, 40% of enterprises using AI models will be forced to abandon at least one because data poisoning attacks made its results unreliable." https://www.idc.com/resource-center/blog/futurescape-2027-three-trust-decisions-are-coming/
+
+## Every prediction I collected (56)
+
+From https://www.idc.com/ap/resource-center/futurescape-predictions/ (2026-10-23, 79 LinkedIn likes):
+
+- Agents: "Production AI-agent footprints are set to double in eight months, faster than most governance models can handle. That gap is where winning gets decided, and IDC expects board-level pressure by 2029 for CEOs who haven’t closed it."
+
+From https://www.globenewswire.com/news-release/2026/10/27/3389500/0/en/idc-futurescape-2027-predicts-60-of-enterprises-will-run-a-majority-of-their-business-processes-ai-first-by-2029-up-from-13-in-2026.html (2026-10-27):
+
+- Agents: "IDC also predicts that by 2028, 70% of Global 2000 (G2000) enterprises will be able to continuously verify decisions their AI agents are making, up from 14% today."
+- AI models: "By 2028, enterprises will shift 60% of AI workloads from proprietary LLMs toward open-source models and leverage model routing strategies to reduce costs and hedge against vendor lock-in."
+- Data and context: "IDC predicts 60% of enterprises will fail to convert their data into measurable business value by 2028, as data volumes outpace their ability to define and govern the value of that data."
+- Agents: "IDC predicts G2000 enterprises without kill switches (controls that can shut down a misbehaving agent) for AI agents in production by 2028 will see 25% higher liability insurance premiums and twice as many material audit findings."
+- Software, services and pricing: "The share of enterprises worldwide whose agentic bills have risen with no published price change will also grow, from 20% today to 55% by the end of 2027, according to IDC."
+- Buying: "By 2028, 75% of G2000 vendor contracts will include liability clauses for agent-initiated actions, IDC predicts, making their absence a red flag in vendor selection."
+- Enterprise adoption: "IDC Research, Inc. (IDC) predicts that by 2029, 60% of Global 2000 (G2000) enterprises will run most of their business processes AI-first."
+- Policy: "By 2029, 35% of G2000 companies will run jurisdiction-specific AI model registries and controls, IDC predicts."
+- Roles and teams: "By 2029, IDC predicts G2000 enterprises will shift 30% of entry- and mid-level execution roles toward agent supervision and orchestration."
+- Jobs and economy: "In IDC's Future of Work Survey, 49% of midmarket organizations (1,000 to 4,999 employees) expect entry-level headcount to grow over the next 18 months, and 17% expect a decline."
+- Agents: "By 2030, IDC predicts 40% of electric utilities will use graduated authority frameworks that let AI agents carry out selected routine grid-control actions, reducing operator intervention by 25%."
+
+From https://www.idc.com/resource-center/blog/futurescape-2027-energy-and-resources-cant-build-their-way-out-of-todays-constraints/ (2026-11-04):
+
+- Compute and energy: "By 2027, 50% of AI-ready datacenters will share real-time grid and compute load data with their utilities to dynamically balance energy supply and demand."
+- Compute and energy: "By 2029, water utilities in datacenter-dense regions will shift 40% of capital spending from new water supply infrastructure to AI-driven reuse and demand management, deferring capital costs by five years."
+- Enterprise adoption: "Exploration & Production organizations that skip physics-grounded domain small language models by 2027 will see 50% longer AI pilot cycles."
+- Enterprise adoption: "Miners that haven’t unified asset and geospatial twins by 2029 will see 20% higher unplanned downtime."
+- Enterprise adoption: "The share of energy firms embedding climate intelligence in capital decisions will rise from 20% to 55% by 2028."
+- Compute and energy: "Global datacenter energy use is set to jump from 404 TWh in 2024 to 1,310 TWh by 2029, according to IDC’s Datacenter Facilities Index."
+
+From https://www.idc.com/resource-center/blog/futurescape-2027-how-ai-factories-will-rewrite-it/ (2026-12-10):
+
+- Agents: "IDC expects AI factory tooling to start building in sign-off, continuous audit trails and verification for standardized policies and controls."
+
+From https://www.idc.com/resource-center/blog/futurescape-2027-three-leadership-decisions-still-open/ (2026-11-04):
+
+- Enterprise adoption: "The target sets the pace: 60% of enterprises will run a majority of their business processes AI-first by 2029, up from 13% in 2026."
+- Roles and teams: "By 2029, G2000 enterprises will move 30% of entry- and midlevel execution roles toward supervising and orchestrating agents."
+- Roles and teams: "IDC predicts that by 2030 the traditional enterprise architect role will have transformed into a knowledge architecture role that lets AI agents evolve 50% faster."
+- Enterprise adoption: "Enterprises that have not invested in AI talent development and governance by 2029 will see 50% lower revenue growth than peers who do."
+- Roles and teams: "IDC predicts that organizations delaying AI talent investment until after 2027 will face a talent acquisition premium of two to three times, because demand outstrips supply across industries."
+
+From https://www.idc.com/resource-center/blog/futurescape-2027-three-trust-decisions-are-coming/ (2026-11-11):
+
+- Data and context: "By 2028, 75% of enterprises will adopt AI tools designed to prevent misinformation and disinformation stemming from their own data sources."
+- Roles and teams: "By 2031, 30% of G500 CEOs will step aside, replaced by tech-native leaders tasked with building AI-first businesses where 90% of non-irreversible decisions, meaning those that can still be undone, are offloaded to advanced AI models."
+- Roles and teams: "IDC also expects boards to treat AI transformation capability as a succession criterion."
+- Roles and teams: "IDC predicts that enterprises that do not hold the chief AI officer and the CIO jointly accountable on shared KPIs will strand 40% of AI investment by 2028 in efforts that never create net-new economic value."
+- Security: "by 2029, 40% of enterprises using AI models will be forced to abandon at least one because data poisoning attacks made its results unreliable."
+- Enterprise adoption: "by 2030, 40% of G2000 asset-intensive enterprises will require joint CIO, CTO, and COO sponsorship of physical AI services."
+
+From https://www.idc.com/resource-center/blog/futurescape-2027-webinar-the-closing-window/ (2026-10-30):
+
+- Software, services and pricing: "IDC predicts 55% of enterprises will see agentic bills rise with no published price change by the end of 2027, up from 20% today."
+- AI models: "By 2028, IDC expects enterprises to shift 60% of AI workloads from proprietary LLMs toward open-source models, using model routing (sending each workload to the model that best fits its needs) to reduce costs and hedge against vendor lock-in."
+- Agents: "IDC expects supervised autonomy, with defined escalation thresholds, to be the standard operating model for agents by 2028"
+- Compute and energy: "IDC’s guidance projects AI operating costs falling 30% to 50% by 2028."
+- Compute and energy: "By 2027, IDC expects 45% of G2000 organizations to justify double-digit increases in AI infrastructure CAPEX, driven by data security and sovereignty compliance demands and by the expectation that hardware costs stay high."
+- Enterprise adoption: "IDC predicts that by 2029, 40% of G2000 CIOs will be measured on AI unit economics."
+- Enterprise adoption: "IDC predicts that by 2029, 60% of enterprises will run a majority of their business processes AI-first, up from 13% in 2026."
+- Compute and energy: "IDC predicts that by 2028, 50% of G2000 enterprises will adopt GPU-as-a-service over self-built infrastructure."
+- Security: "IDC predicts that by 2029, 40% of critical infrastructure operators will make verified code origin and supplier control conditions of software procurement."
+- Compute and energy: "IDC’s dedicated private cloud research expects memory prices to start easing in the second half of 2028."
+
+From https://www.idc.com/resource-center/blog/how-much-of-your-2027-tech-budget-increase-is-just-higher-prices/ (2026-12-17):
+
+- Enterprise adoption: "Most enterprises will be spending more on technology in 2027, and a large share of that increase will buy no new capability."
+- Enterprise adoption: "59% of enterprises worldwide plan significantly higher budgets."
+- Compute and energy: "By 2027, 45% of G2000 organizations will justify double-digit increases in AI infrastructure CAPEX, according to IDC’s FutureScape 2027 analysis."
+
+From https://www.idc.com/resource-center/blog/idc-emea-predictions-for-2027/ (2026-12-09):
+
+- Software, services and pricing: "IDC predicts that by 2029, 50% of G2000 enterprises will demand contracts priced on cost per resolved outcome."
+- Software, services and pricing: "In EMEA, 34% of buyers prefer outcome-based delivery today, rising to 57% within 12 months."
+- Compute and energy: "IDC expects the cost of each action to drop about 95% by 2030, while the total token bill rises almost 500 times, because volume and sophistication outrun every price cut."
+- Software, services and pricing: "IDC predicts that by the end of 2027, 55% of enterprises will see their agent bill rise with no change in published price, up from 20% today."
+- Buying: "IDC predicts that by 2028, 75% of G2000 vendor contracts will include liability clauses for agent-initiated actions."
+- Agents: "IDC’s prediction: by 2030, 75% of enterprises will run distributed device-edge-cloud agentic AI workloads."
+- Enterprise adoption: "IDC expects adoption to arrive in three waves. In 2026, early adopters are already running agents in production across development, cybersecurity and customer service. Readiness is high and spend is still growing. In 2027, fast followers in supply chain and industry-specific operations come next. They are ready, and demand is open. By 2028, the emerging wave reaches legal, finance and procurement, where unmet demand is largest and spend is growing fastest."
+- Data and context: "IDC predicts that by 2029, 60% of G2000 enterprises will embed real-time, policy-as-code data governance."
+- Enterprise adoption: "IDC predicts that only 25% of enterprises will have secure access to services that scale pilots by 2028."
+- Policy: "IDC predicts that by 2029, 55% of G2000 enterprises will formalize jurisdiction-aware workload placement policies."
+
+From https://www.idc.com/resource-center/futurescape-2027/ (2026-10-27):
+
+- AI shopping: "By 2031: the revenue gap between G2000 brands that can identify, authenticate, transact with, and trust a customer’s AI agent and those that can’t will widen to 3X."
+- Agents: "G2000 enterprises without kill switches on production AI agents by 2028 will see 25% higher liability insurance premiums and 2X more material audit findings."
+- Software, services and pricing: "By 2029: G2000 CIOs will shift 25% of services budgets from staffed hours to outcome-priced agent fleets."

@@ -1,0 +1,25 @@
+# Peter Caputa
+
+Databox CEO. GTM operator. 100 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"I think the cost of implementing software will drop to nearly zero in 2027." https://www.linkedin.com/posts/pc4media_i-think-the-cost-of-implementing-software-activity-7536082843085754370-QDL0
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "I expect more decisions to be made by fewer managers." https://www.linkedin.com/posts/pc4media_cfos-have-started-buying-go-to-market-software-activity-7536815993675776000-83JC
+
+## Every prediction I collected (3)
+
+From https://www.linkedin.com/posts/pc4media_i-think-the-cost-of-implementing-software-activity-7536082843085754370-QDL0 (2026-12-08, 100 LinkedIn likes):
+
+- Software, services and pricing: "I think the cost of implementing software will drop to nearly zero in 2027."
+- Software, services and pricing: "Implementation and support have always been a big share of what software costs, so as those costs fall, prices will fall with them."
+- Software, services and pricing: "I think the ones that do well will stop positioning themselves as the best implementer of a particular tool"
+
+## Who replied to or shared Peter Caputa (1)
+
+- Aliaksei Maroz (CEO at Rero Technologies), replied: "Once setup is nearly free, so is leaving." https://www.linkedin.com/feed/update/urn:li:activity:7536082843085754370?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7536082843085754370%2C7536457041654181889%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287536457041654181889%2Curn%3Ali%3Aactivity%3A7536082843085754370%29

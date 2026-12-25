@@ -1,0 +1,54 @@
+# Kieran Flanagan
+
+Ex-HubSpot. GTM operator. 3K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"The word ‘Manager’ will disappear from marketing job titles in 2027." "Agents now manage the work" https://x.com/searchbrat/status/2134308720788079033
+
+## Where they stand on the shared predictions
+
+- Brand matters more: agrees. "Ban the use of repurposing in your marketing for 2027 and replace it with crafting" https://x.com/searchbrat/status/2133977516834443383
+- Teams of agents: agrees. "Agents who coordinate and execute work across the team." https://x.com/searchbrat/status/2134308720788079033
+- Smaller teams: agrees. "The word ‘Manager’ will disappear from marketing job titles in 2027." https://x.com/searchbrat/status/2134308720788079033
+
+## Every prediction I collected (8)
+
+From https://www.linkedin.com/posts/kieranjflanagan_your-marketing-plan-needs-to-look-really-activity-7538605891722297344-3-5W (2026-12-15, 585 LinkedIn likes):
+
+- Roles and teams: "SEO isn’t a standalone role: Don’t hire for SEO in 2027. You should have hyper ICs who can use AI, data, and growth tactics to scale demand for your brand. These are generalists."
+- Marketing and brand: "It’s starting to look like an inauthentic paid advertising channel. Consumers will tune it out."
+
+From https://x.com/searchbrat/status/2134308720788079033 (2026-12-19, 3K X views):
+
+- Roles and teams: "The word ‘Manager’ will disappear from marketing job titles in 2027."
+- Roles and teams: "You’ll get much flatter marketing orgs with: - Leads who own an area of expertise, set direction, and are accountable for results. - Individual contributors who do exceptional marketing amplified by AI. - Agents who coordinate and execute work across the team."
+- Roles and teams: "Agents who coordinate and execute work across the team."
+
+From https://x.com/searchbrat/status/2135114335282155628 (2026-12-21, 1K X views):
+
+- Marketing and brand: "“This email is human-generated” The best-performing email subject line in 2027"
+
+From https://x.com/searchbrat/status/2133977516834443383 (2026-12-18, 1K X views):
+
+- Marketing and brand: "Ban the use of repurposing in your marketing for 2027 and replace it with crafting"
+
+From https://x.com/searchbrat/status/2135793508250431521 (2026-12-23, 1K X views):
+
+- Buying: "In 2027, I think AI is going to give us personal one to one buying experiences. If you’re a b2b company, this is the opportunity I’d prioritise next year. You might get way less traffic."
+
+## Who replied to or shared Kieran Flanagan (7)
+
+- Kipp Bodnar (HubSpot), replied: "You out here front running Tuesday’s show." https://x.com/kippbodnar/status/2134311273240072668
+- Shann Holmberg (Growth, Lunar Strategy), replied: "I think there will be a bit more time before the "manager" word disapears" https://x.com/shannholmberg/status/2134317048796987718
+- Justin Simon (Content distribution consultant), replied: "There’s a massive difference between managing work and leading a team." https://x.com/justincsimon/status/2134326535599636918
+- Jack Malinowski (SaaS founder), agrees: "I'm the only human, so no managers at all" https://x.com/jack_startup/status/2134309517907407027
+- Lidiia Bagirova (COO), replied: "The awkward moment comes when someone puts twice as many launches in next year’s plan because the team can now work twice as fast." https://www.linkedin.com/feed/update/urn:li:activity:7538605891722297344?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538605891722297344%2C7539268570426306560%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539268570426306560%2Curn%3Ali%3Aactivity%3A7538605891722297344%29
+- Graeme Fraser (B2B Marketing Consultant), disagrees: "And yet, theres still 92% of marketing not covered here." https://www.linkedin.com/feed/update/urn:li:activity:7538605891722297344?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538605891722297344%2C7539035574511276032%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539035574511276032%2Curn%3Ali%3Aactivity%3A7538605891722297344%29
+- Jason Derr (GTM Engineer at Magnetiz.ai), joking: "AI can't do that for us until we get humanoids. Then it's just a bunch of bots sitting around a table." https://www.linkedin.com/feed/update/urn:li:activity:7538605891722297344?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538605891722297344%2C7539042784222101504%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539042784222101504%2Curn%3Ali%3Aactivity%3A7538605891722297344%29
+
+## Who Kieran Flanagan replied to or shared (1)
+
+- To Jason Lemkin, disagrees: "Literally every agentic company right now is human centric, with agentic capabilities." https://x.com/searchbrat/status/2134338052352778422

@@ -1,0 +1,27 @@
+# Soups Ranjan
+
+Sardine cofounder and CEO. Builder. 1K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"By Black Friday 2027, the majority of Americans will be using agents to at a minimum assist with their shopping" https://x.com/soupsranjan/status/2133671130959339618
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "By Black Friday 2027, the majority of Americans will be using agents to at a minimum assist with their shopping" https://x.com/soupsranjan/status/2133671130959339618
+- More cyberattacks: agrees. "We see more novel fraud vectors because of advancements in AI" https://x.com/soupsranjan/status/2133671130959339618
+
+## Every prediction I collected (4)
+
+From https://x.com/soupsranjan/status/2133671130959339618 (2026-12-17, 1K X views):
+
+- AI shopping: "2. By Black Friday 2027, the majority of Americans will be using agents to at a minimum assist with their shopping"
+- Security: "1. Token fraud continues to explode"
+- Security: "4. The point of transaction loses relevance for fraud fighting – it’s all about signup and device behavior"
+- Security: "5. The ability to differentiate between agents, bots, and malicious actors becomes one of the most important things for fraud systems to get right"
+
+## Who Soups Ranjan replied to or shared (1)
+
+- To Xiaoyin Qu, replied: "Inference to host open weights models or any post trained model that takes off is the main business opportunity here" https://x.com/soupsranjan/status/2134785726332207611

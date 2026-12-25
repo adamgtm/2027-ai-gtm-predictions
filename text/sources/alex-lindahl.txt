@@ -1,0 +1,59 @@
+# Alex Lindahl
+
+Clay. GTM operator. 647 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"In 2027 - I want the traditional rep UIs to die." "There should be no reason to have to log into Salesforce, Gong, your email sequencers, etc." https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "Agentic selling (sell to humans + agents)" https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV
+- Brand matters more: agrees. "internal media & creator teams are the next buildouts after GTM Eng." https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV
+- Fewer seats and logins: agrees. "In 2027 - I want the traditional rep UIs to die." https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV
+- Teams of agents: agrees. "Reps become the CRO of their fleet of agents" https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV
+
+## Every prediction I collected (14)
+
+From https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV (2026-11-09, 647 LinkedIn likes):
+
+- GTM tools: "In 2027 - I want the traditional rep UIs to die."
+- Data and context: "GTM-wide context layer (the big battle ground)"
+- GTM tools: "Next best play for everything (sales, CX, growth, media, etc.)"
+- GTM tools: "GTM self-learning systems (but you need 1 first)"
+- GTM tools: "Personal AIs (like Grok Bot) = new rep UI"
+- Buying: "Agentic selling (sell to humans + agents)"
+- Marketing and brand: "New distribution channels (MCP, plugins, agents)"
+- Sales: "Simulations & predictions before running plays"
+- Roles and teams: "Reps become the CRO of their fleet of agents"
+- GTM tools: "The new rep UI will be a Grok Bot like experience + generative UIs tailored to the rep's working preferences."
+- Roles and teams: "internal media & creator teams are the next buildouts after GTM Eng."
+
+From https://x.com/gtm_engineer/status/2119872712164475032 (2026-11-09, 15K X views):
+
+- GTM tools: "GTM teams in 2027 (start of Era 2) will focus on building different systems + use cases"
+
+From https://www.clay.com/gtm-engineering/gtm-predictions-2027 (2026-12-15, 4K X views):
+
+- GTM tools: "2027 will be the year of GTM loops — self-learning GTM systems that improve autonomously over time. GTM loops will get integrated into everything from ad campaigns and outbound prospecting to forecasting the next best plays for sales, marketing, and CX." (reported by someone else)
+
+From https://www.linkedin.com/feed/update/urn:li:activity:7526660198195761152 (2026-11-12):
+
+- GTM tools: "Alex’s bet: in 2027, reps stop logging into Salesforce, Gong and sequencers. Their AI does it for them."
+
+## Who replied to or shared Alex Lindahl (7)
+
+- Maja Voje (GTM Strategist), shared it: "2027 will look different, so Alex Lindahl and I built the roadmap for 2.0." https://www.linkedin.com/feed/update/urn:li:activity:7526660198195761152
+- Ariel Cohen (Swan AI GTM engineer), replied: "I'm watching GTM engineering 1.0 get replaced by 2.0" https://www.linkedin.com/posts/arielcohen-aigrowth_im-watching-gtm-engineering-10-get-replaced-activity-7532869780760866816-oK7b
+- Adam Schoenfeld (that’s me), replied: "GTM tech vendors can either be on the side of builders or get crushed by this wave." https://x.com/schoeny/status/2119909374579892444
+- Eddie Reynolds (Union Square Consulting CEO), disagrees: "there are times where I'd just rather look in Salesforce." https://www.linkedin.com/feed/update/urn:li:activity:7525689738410905600?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7525689738410905600%2C7525929971224129536%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287525929971224129536%2Curn%3Ali%3Aactivity%3A7525689738410905600%29
+- Austin Hay (Marketing technology writer), joking: "Aka sales ops with AI" https://www.linkedin.com/feed/update/urn:li:activity:7525689738410905600?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7525689738410905600%2C7525961183833673728%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287525961183833673728%2Curn%3Ali%3Aactivity%3A7525689738410905600%29
+- Anastasiia Ivannikov (Folderly CEO), agrees: "The context layer being the big battle makes sense." https://www.linkedin.com/feed/update/urn:li:activity:7525689738410905600?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7525689738410905600%2C7525913531435671552%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287525913531435671552%2Curn%3Ali%3Aactivity%3A7525689738410905600%29
+- Clay (Clay’s company account), agrees: "yezzir this is on point with what the other predictions say" https://www.linkedin.com/feed/update/urn:li:activity:7538640463046578177?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538640463046578177%2C7538643939822743552%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538643939822743552%2Curn%3Ali%3Aactivity%3A7538640463046578177%29
+
+## Who Alex Lindahl replied to or shared (2)
+
+- To Clay’s 33 voices, replied: "It might be the most exciting time in GTM ever." https://www.linkedin.com/feed/update/urn:li:ugcPost:7538627607932805120?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7538627607932805120%2C7538640636946612226%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538640636946612226%2Curn%3Ali%3AugcPost%3A7538627607932805120%29
+- To Kipp Bodnar, replied: "Run of the mill marketing, yes But really good marketing? I haven’t seen it disrupted" https://x.com/gtm_engineer/status/2135950216117334431

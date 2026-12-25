@@ -1,0 +1,54 @@
+# Kyle Poyar
+
+Growth Unhinged. GTM operator. 283 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"The next frontier in AI monetization will be how to charge for agent access (MCP)" "They want to access SaaS inside their AI tools like Claude and ChatGPT." https://www.linkedin.com/posts/kyle-poyar_its-early-for-2027-predictions-but-ill-activity-7534617651034234883-Q3gZ
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "AI search (AEO) > marketing to AI agents as a new customer segment (search, buy, use products)" https://www.linkedin.com/posts/kyle-poyar_some-unsolicited-gtm-predictions-as-we-head-activity-7537882132128583680-1iEg
+- Brand matters more: agrees. "AI slop (content, design) > craft and uniqueness stand out" https://www.linkedin.com/posts/kyle-poyar_some-unsolicited-gtm-predictions-as-we-head-activity-7537882132128583680-1iEg
+- Vendor shakeout: agrees. "AI tokenmaxxing > AI token budgets, cost optimization, pressure to BYO (demand for more transparent pricing)" https://www.linkedin.com/posts/kyle-poyar_some-unsolicited-gtm-predictions-as-we-head-activity-7537882132128583680-1iEg
+- Fewer seats and logins: partly agrees. "Companies (presumably) will need fewer seat licenses and more agent licenses." https://www.linkedin.com/posts/kyle-poyar_its-early-for-2027-predictions-but-ill-activity-7534617651034234883-Q3gZ "The seat isn't going away, it is changing it's meaning: now it's a license to a defined amount of consumption." https://www.linkedin.com/posts/kyle-poyar_its-early-for-2027-predictions-but-ill-activity-7534617651034234883-Q3gZ
+
+## Every prediction I collected (9)
+
+From https://www.linkedin.com/posts/kyle-poyar_its-early-for-2027-predictions-but-ill-activity-7534617651034234883-Q3gZ (2026-12-04, 283 LinkedIn likes):
+
+- Software, services and pricing: "The next frontier in AI monetization will be how to charge for agent access (MCP), and Salesforce just showed us how this could look."
+- Software, services and pricing: "The seat isn't going away, it is changing it's meaning: now it's a license to a defined amount of consumption."
+- Software, services and pricing: "Unlimited agent access to SaaS threatens the seat-based revenue model."
+- Software, services and pricing: "Companies (presumably) will need fewer seat licenses and more agent licenses."
+- Software, services and pricing: "Unlimited agent access to SaaS threatens the seat-based revenue model. Companies (presumably) will need fewer seat licenses and more agent licenses."
+- Software, services and pricing: "The seat isn't going away, it is changing it's meaning: now it's a license to a defined amount of consumption."
+
+From https://www.clay.com/blog/2027-go-to-market-predictions (2026-12-15, 4K X views, 158 LinkedIn likes):
+
+- Buying: "2. Buyers go back to who they know" (reported by someone else)
+
+From https://www.linkedin.com/posts/grow-with-clay_what-will-gtm-look-like-in-2027-activity-7538627611032371200-29n2 (2026-12-15, 158 LinkedIn likes):
+
+- Buying: "Overstimulated buyers will turn to friends, peers, and private communities they trust. Your network is about to become your most valuable GTM asset." (reported by someone else)
+
+From https://www.clay.com/gtm-engineering/gtm-predictions-2027 (2026-12-15, 4K X views):
+
+- Buying: "AI made outreach infinite and attention scarce. Overstimulated buyers will tune out more of it and turn to the people they trust: peers, friends, and private communities. Your network is about to become your most valuable GTM asset." (reported by someone else)
+
+## Who replied to or shared Kyle Poyar (8)
+
+- Maja Voje (GTM Strategist), shared it: "Based on an independent survey of 300 go-to-market teams we conducted with Kyle Poyar" https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- Marty Kausas (Pylon CEO), replied: "I believe CSAT is going away this year." https://www.linkedin.com/posts/martykausas_my-predictions-for-customer-support-in-2027-activity-7538287090913001472-C1IZ
+- Jacco van der Kooij (Winning by Design founder), shared it: "2027 will be the year AI dominates all of GTM." https://www.linkedin.com/posts/jaccovanderkooij_look-you-gtm-junkies-reading-this-during-activity-7540111682639998976-d20W
+- Eddie Reynolds (Union Square Consulting CEO), agrees: "If a single user is using MCP to augment their workflow instead of/alongside logging in, then the pricing needs to reflect that" https://www.linkedin.com/feed/update/urn:li:activity:7534617651034234883?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7534617651034234883%2C7534696944623869952%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287534696944623869952%2Curn%3Ali%3Aactivity%3A7534617651034234883%29
+- Bill Stathopoulos (SalesCaptain CEO), replied: "We’re already getting around 10 meetings a week from LLMs at SalesCaptain." https://www.linkedin.com/feed/update/urn:li:activity:7537882132128583680?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7537882132128583680%2C7538209888888492032%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538209888888492032%2Curn%3Ali%3Aactivity%3A7537882132128583680%29
+- Matthew Darrow (Vivun CEO), agrees: "CROs are capping AI spend per rep b/c nobody can say what all those hours saved actually bought." https://www.linkedin.com/feed/update/urn:li:activity:7537882132128583680?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7537882132128583680%2C7538271578199838721%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538271578199838721%2Curn%3Ali%3Aactivity%3A7537882132128583680%29
+- Steven Forth (Pricing consultant), replied: "My prediction for 2027 is that there will be more than one lawsuit about this." https://www.linkedin.com/feed/update/urn:li:activity:7534617651034234883?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7534617651034234883%2C7534630766232772608%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287534630766232772608%2Curn%3Ali%3Aactivity%3A7534617651034234883%29
+- Jonathan M K., replied: "I think we're going to spend a good chunk of 2027 dealing with the unintended consequences of AI actually working." https://www.linkedin.com/posts/jmkmba_i-was-inspired-by-kyle-poyar-so-i-made-my-activity-7538603876611117057-mpqi
+
+## Who Kyle Poyar replied to or shared (1)
+
+- To Clay’s 33 voices, replied: "You guys outdid yourselves with this website!!" https://www.linkedin.com/feed/update/urn:li:ugcPost:7538627607932805120?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7538627607932805120%2C7538629140803899392%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538629140803899392%2Curn%3Ali%3AugcPost%3A7538627607932805120%29

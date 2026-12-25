@@ -1,0 +1,47 @@
+# Werner Vogels
+
+Amazon. Builder. 2.9M X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"we will trust systems because the people who built them attacked them first." "In 2027, adversarial testing will move into every phase of software development." https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "In 2027, adversarial testing will move into every phase of software development." https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
+- Companies own their AI: agrees. "In 2027 and beyond, builders will design for sovereignty the way they design for security and cost. Where data lives, who holds the keys, and which model touches it, will be requirements a system proves on every deployment" https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
+
+## Every prediction I collected (12)
+
+From https://www.aboutamazon.com/news/aws/werner-vogels-tech-predictions-2027 (2026-11-24, 2.9M X views):
+
+- AI models: "Vogels predicts neuroscience will increasingly influence how systems are designed in the years to come." (reported by someone else)
+- Science and robots: "By the end of the decade, Vogels predicts non-invasive brain interfaces will become part of daily life, helping people who cannot speak communicate and people who cannot move control household devices or prosthetics." (reported by someone else)
+
+From https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html (2026-11-24, 2.9M X views):
+
+- Security: "Automated defense will become part of operating a system in the same way monitoring and on-call already are."
+- Data and context: "The organizations that get this right will decide, workload by workload, how much sovereignty each one needs."
+- AI models: "In 2027 and beyond, builders will design for sovereignty the way they design for security and cost."
+- AI models: "Increasingly, computer scientists are looking to the brain as a source of ideas, and neuroscience will increasingly influence how we design systems in the years to come."
+- Software development: "In 2027, adversarial testing will move into every phase of software development."
+- Security: "In 2027, agents will put adversarial testing in the hands of every organization, from small regional hospitals to the school down the street from your house."
+- Science and robots: "Before this decade is out, scientists working with agents will discover a cure for a disease that today’s medicine can only manage."
+- Science and robots: "By the close of the decade, non-invasive brain interfaces will become part of our daily lives."
+
+From https://cxotoday.com/others/tech-predictions-for-2027-and-beyond/ (2026-11-30, 76K X views):
+
+- Software development: "In 2027, adversarial testing will move into every phase of software development. Before software reaches the outside world, an organization’s own agents will have attacked it hundreds or thousands of times, and those attacks will continue for as long as the system runs."
+
+From https://techfinancials.co.za/2026/11/26/tech-predictions-for-2027-and-beyond-amazon-cto/ (2026-11-26, 76K X views):
+
+- Science and robots: "The outcome I am predicting is one in which a disease is cured or stopped in its tracks by people with the support of agents."
+
+## Who replied to or shared Werner Vogels (4)
+
+- Cortical Labs (The company Vogels wrote about), agrees: "Computing is returning to biology." https://x.com/CorticalLabs/status/2125364700062061036
+- Dino Dai Zovi (Security researcher), replied: "adversarial testing will move into every phase of software development" https://x.com/dinodaizovi/status/2125270614101430413
+- Ryan Snodgrass (Former Amazon engineer), agrees: "The amount of effort everyone has to put into security at every level is exploding." https://x.com/rsnodgrass/status/2125254361811124575
+- Teri Radichel (2nd Sight Lab founder), agrees: "AI is making it a reality." https://x.com/TeriRadichel/status/2125690733805949084

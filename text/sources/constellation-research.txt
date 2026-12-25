@@ -1,0 +1,13 @@
+# Constellation Research
+
+Technology research firm. Analyst. 17 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"The frontier labs may not kill SaaS. They may consolidate it." https://www.linkedin.com/posts/constellation-research_ai-enterpriseai-anthropic-activity-7538256604241014784-cb5j
+
+## Where they stand on the shared predictions
+
+- Vendor shakeout: agrees. "The frontier labs may not kill SaaS. They may consolidate it." Larry Dignan. https://www.linkedin.com/posts/constellation-research_ai-enterpriseai-anthropic-activity-7538256604241014784-cb5j

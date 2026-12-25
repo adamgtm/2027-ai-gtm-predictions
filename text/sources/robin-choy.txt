@@ -1,0 +1,29 @@
+# Robin Choy
+
+Founder and angel investor. Builder. 70K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Anybody can recreate Salesforce-level complexity products in a single prompt and a few hours of agents work." https://x.com/ChoyRb/status/2133696270040461392
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "AI layoffs hit again." https://x.com/ChoyRb/status/2133696270040461392
+- More cyberattacks: agrees. "A massive cybersecurity incident, like a major bank gets hacked or a government website." https://x.com/ChoyRb/status/2133696270040461392
+
+## Every prediction I collected (5)
+
+From https://x.com/ChoyRb/status/2133696270040461392 (2026-12-17, 70K X views):
+
+- Software, services and pricing: "1. Software gets solved for good. Anybody can recreate Salesforce-level complexity products in a single prompt and a few hours of agents work. Salesforce, Hubspot, Atlassian, Figma, all down another 50% or worse. Every influencer and their mother run one or multiple SaaS/agentic/mobile app. Users are the big winners. Cheap, high quality automation gives each individual hundreds of hours back…"
+- AI money: "2. … but Venture funding for software craters. New expectation for series A is $1m->$10m ARR in year one, and even then. 50+% of the YC F27 batch are hardware/industrials."
+- Jobs and economy: "3. AI layoffs hit again. Unemployment in the US goes beyond 6%."
+- AI money: "4. Models accelerate not decelerate. We get another Opus 4.5 moment, with a step function improvement that unlocks an entire new industry. Anthropic at >$3Tn market cap by the end of the year, OpenAI public and at >$2Tn. Astra 6.3 will look like a toy to us in a year."
+- Security: "5. Security 9/11 happens. A massive cybersecurity incident, like a major bank gets hacked or a government website. Offense seems to be progressing much, much faster than defense right now and this doesn’t bode well for 2027."
+
+## Who replied to or shared Robin Choy (2)
+
+- Jason Lemkin (SaaStr), replied: "95% of that revenue is no longer durable That leaves 5% worth investing in in 2027" https://x.com/jasonlk/status/2133742683139256702
+- Sagar Babber (Gleantap founder), disagrees: "Friendly disagreement on #1: the code was never the moat." https://x.com/SagarBabber/status/2134767635879592181

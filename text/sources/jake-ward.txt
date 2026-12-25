@@ -1,0 +1,61 @@
+# Jake Ward
+
+Byword founder. GTM operator. 20K X views, 445 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Standalone GEO/AEO tools consolidate into SEO platforms" https://x.com/jakezward/status/2130656713204273599
+
+## Where they stand on the shared predictions
+
+- Vendor shakeout: agrees. "Standalone GEO/AEO tools consolidate into SEO platforms" https://x.com/jakezward/status/2130656713204273599
+- Smaller teams: agrees. "I think 3 exceptional SEOs with the right AI infrastructure will be able to deliver more value than a traditional execution team of 20." https://x.com/jakezward/status/2130656713204273599
+- Fewer seats and logins: agrees. "AI becomes the primary interface for doing SEO" https://www.linkedin.com/posts/jakezward_21-seo-predictions-for-2027-1-ai-mode-activity-7536413595790888960-X31s
+
+## Every prediction I collected (31)
+
+From https://www.linkedin.com/posts/jakezward_21-seo-predictions-for-2027-1-ai-mode-activity-7536413595790888960-X31s (2026-12-09, 445 LinkedIn likes):
+
+- Search and AEO: "1. AI Mode becomes Google's default search experience"
+- Search and AEO: "2. Google still drives more traffic than all AIs combined"
+- Search and AEO: "4. AI personalisation forces a rethink of prompt tracking"
+- Search and AEO: "5. Optimising for AI agents becomes an SEO service"
+- Search and AEO: "6. AI crawler analysis becomes standard in tech SEO"
+- Search and AEO: "7. Off-site SEO rivals or overtakes on-site SEO"
+- Search and AEO: "8. Keyword research expands beyond human searches"
+- Marketing and brand: "9. Businesses stop funding generic "info" content"
+- Search and AEO: "10. Product-led content becomes core to AI search"
+- Search and AEO: "11. SEO reporting shifts towards share of search visibility"
+- Search and AEO: "14. SEO measurement shifts towards incrementality"
+- Search and AEO: "15. AI becomes the primary interface for doing SEO"
+- GTM tools: "16. SEO software gets dramatically cheaper"
+- GTM tools: "17. Most GEO/AEO tools consolidate into SEO platforms"
+- Search and AEO: "19. SEO execution shifts further from humans to agents"
+- Search and AEO: "21. More businesses bring SEO execution in-house"
+
+From https://www.linkedin.com/posts/jakezward_21-seo-predictions-for-2027-activity-7536413595790888960-Vh1y (2026-12-09, 445 LinkedIn likes):
+
+- Software, services and pricing: "AI-first agencies earn record revenue per employee"
+
+From https://x.com/jakezward/status/2130656713204273599 (2026-12-09, 20K X views):
+
+- Search and AEO: "Google still drives more traffic than all major AI platforms combined"
+- Ads and media: "AI ads change the economics of AI search optimisation"
+- Search and AEO: "Optimising websites for AI agents becomes a new SEO service"
+- Search and AEO: "AI crawler analysis becomes standard in technical SEO"
+- Search and AEO: "Off-site SEO becomes as important as on-site SEO, if not more"
+- Search and AEO: "Keyword research expands beyond what humans search for"
+- Marketing and brand: "Businesses stop investing in generic informational content entirely"
+- Search and AEO: "Product-led content becomes a core AI search strategy"
+- Search and AEO: "A major LLM provider releases real prompt demand data"
+- Search and AEO: "SEO moves even further away from third-party estimated data"
+- Search and AEO: "SEO measurement shifts from attribution towards incrementality"
+- GTM tools: "Standalone GEO/AEO tools consolidate into SEO platforms"
+- Search and AEO: "SEO shifts further from human-led to agent-led execution"
+- Software, services and pricing: "The best AI-first SEO agencies achieve record revenue per employee"
+
+## Who replied to or shared Jake Ward (1)
+
+- Uzi Shabat (AI and GEO Marketing Expert), replied: "A lot of businesses are abandoning SEO because “it’s all about AI now,” but the data just isn’t there yet." https://www.linkedin.com/feed/update/urn:li:ugcPost:7536373255922843648?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7536373255922843648%2C7536478448857571329%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287536478448857571329%2Curn%3Ali%3AugcPost%3A7536373255922843648%29

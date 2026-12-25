@@ -1,0 +1,28 @@
+# Jonathan Martinez
+
+GrowthPair founder. GTM operator. 66 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Claude Duet, Dot, etc are examples of proactive agents. They'll just optimize and run new campaigns for us based on learnings" https://www.linkedin.com/posts/jon4growth_heres-my-predictions-for-ai-marketing-in-activity-7539326259705806848-yGlJ
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "Instead teams will think through how they message and sell to AI agents" https://www.linkedin.com/posts/jon4growth_heres-my-predictions-for-ai-marketing-in-activity-7539326259705806848-yGlJ
+
+## Every prediction I collected (6)
+
+From https://www.linkedin.com/posts/jon4growth_heres-my-predictions-for-ai-marketing-in-activity-7539326259705806848-yGlJ (2026-12-17, 66 LinkedIn likes):
+
+- Search and AEO: "4/ RIP spamming reddit for AI citations. Instead teams will think through how they message and sell to AI agents"
+- Roles and teams: "6/ Marketing Engineer will be the hottest growth role next yera"
+- Marketing and brand: "7/ Claude Duet, Dot, etc are examples of proactive agents. They'll just optimize and run new campaigns for us based on learnings"
+- Enterprise adoption: "2/ No more unlimited budgets for tokens. Figuring out which models to use for which tasks will be top of mind"
+- Data and context: "3/ All teams will have a shared knowledge base that all their AIs work from"
+- Software development: "5/ More sites will be completely built with Claude Code. This’ll give teams way more ease to make changes, run tests, etc"
+
+## Who replied to or shared Jonathan Martinez (1)
+
+- Rachel Roundy (AI and Dev Marketing Leader), joking: "why is everyone suddenly posting screenshots of their notes app for this" https://www.linkedin.com/feed/update/urn:li:activity:7539326259705806848?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539326259705806848%2C7539401519373352960%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539401519373352960%2Curn%3Ali%3Aactivity%3A7539326259705806848%29

@@ -1,0 +1,37 @@
+# Sangram Vajre
+
+GTM Partners. GTM operator. No post with views found. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Every AI company is heading for a massive churn in 2027" "My bet: 70 to 80% of tools in the market will go away." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
+
+## Where they stand on the shared predictions
+
+- Brand matters more: agrees. "in-person events will be the biggest area of investment in 2027." https://www.linkedin.com/posts/sangramvajre_i-posted-a-hot-take-that-in-person-events-activity-7511817690836226048-J6mk
+- Vendor shakeout: agrees. "My bet: 70 to 80% of tools in the market will go away." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
+- Services grow: agrees. "What survives is the services model." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
+- Buying over building: disagrees. "Companies will build their own go-to-market tech stack, with agents that run it." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
+
+## Every prediction I collected (5)
+
+From https://www.linkedin.com/posts/sangramvajre_i-posted-a-hot-take-that-in-person-events-activity-7511817690836226048-J6mk (2026-10-02, 50 LinkedIn likes):
+
+- Marketing and brand: "in-person events will be the biggest area of investment in 2027."
+
+From https://www.linkedin.com/posts/sangramvajre_heres-the-go-to-market-news-im-paying-attention-activity-7536091309036679168-p1PY (2026-12-08, 12 LinkedIn likes):
+
+- Marketing and brand: "in 2027, the new gtm is buying audiences."
+
+From https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it (2026-11-09):
+
+- Customer service: "Every AI company is heading for a massive churn in 2027"
+- GTM tools: "My bet: 70 to 80% of tools in the market will go away. Companies will build their own go-to-market tech stack, with agents that run it."
+- Software, services and pricing: "What survives is the services model. This is the move from software as a service to service as software."
+
+## Who Sangram Vajre replied to or shared (2)
+
+- To Sam Jacobs, agrees: "fair call put that GTM can be just an elevated pitch." https://www.linkedin.com/feed/update/urn:li:activity:7536436525362819072?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7536436525362819072%2C7536509979617558528%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287536509979617558528%2Curn%3Ali%3Aactivity%3A7536436525362819072%29
+- To Jason Lemkin, shared it: "Jason Lemkin posted that he churned Notion after about seven years." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it

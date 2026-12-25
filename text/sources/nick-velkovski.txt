@@ -1,0 +1,39 @@
+# Nick Velkovski
+
+HeyReach cofounder and CEO. GTM operator. 3K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Agencies win SMB GTM. One good agency beats 5 in-house juniors" https://x.com/nickvelkovski/status/2132534228269322735
+
+## Where they stand on the shared predictions
+
+- Services grow: agrees. "Agencies win SMB GTM. One good agency beats 5 in-house juniors" https://x.com/nickvelkovski/status/2132534228269322735
+- Brand matters more: agrees. "every company sounds the same, so the ones with a real point of view win" https://x.com/nickvelkovski/status/2127410529304248825
+- Vendor shakeout: agrees. "the AI bill comes due. every tool has to prove it books meetings, or it’s cut" https://x.com/nickvelkovski/status/2127410529304248825
+
+## Every prediction I collected (11)
+
+From https://x.com/nickvelkovski/status/2132534228269322735 (2026-12-14, 3K X views):
+
+- Sales: "AI SDRs might finally have a chance"
+- Sales: "Linkedin becomes the best b2b outbound channel"
+- GTM tools: "Data costs race to the ground. The money moves to what you do with it"
+- Software, services and pricing: "Agencies win SMB GTM. One good agency beats 5 in-house juniors"
+- Marketing and brand: "AI video with real people in it goes mainstream in b2b."
+- Marketing and brand: "More GTM people post on X than on linkedin by the end of the year"
+
+From https://x.com/nickvelkovski/status/2127410529304248825 (2026-11-30, 2K X views):
+
+- Sales: "signal-based outbound becomes the default"
+- Sales: "agents do the work. humans own the offer, the conversation and the close"
+- Marketing and brand: "every company sounds the same, so the ones with a real point of view win"
+- Search and AEO: "AI search becomes a real channel. if ChatGPT doesn’t recommend u, u don’t exist"
+- GTM tools: "the AI bill comes due. every tool has to prove it books meetings, or it’s cut"
+
+## Who replied to or shared Nick Velkovski (2)
+
+- Jason Lemkin (SaaStr), replied: "It's what the agents "think" and recommend They may not be "right" but this is about what they pick Vs humans" https://x.com/jasonlk/status/2135021075255930985
+- Hlib Storchak, disagrees: "I think that signal based outbound will die in 2027" https://x.com/hlibdoesgtm/status/2127413861196124215

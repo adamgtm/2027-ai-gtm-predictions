@@ -1,0 +1,47 @@
+# Elena Verna
+
+Lovable. GTM operator. 5K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Services will become the unexpected winner of the AI era" "we’re now selling them the technology AND the humans to make adoption happen." https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "We’ll have to learn how to get discovered, evaluated, adopted, and repeatedly chosen by agents." https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
+- Vendor shakeout: agrees. "We all know that enterprises WILL start consolidating their AI spend, the window of opportunity to get in is narrowing." https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
+- Fewer seats and logins: agrees. "Companies will wake up to discover that a good chunk of their user base is no longer human" https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
+- Companies own their AI: agrees. "Owning the intelligence layer will become the norm" https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
+- Services grow: agrees. "Services will become the unexpected winner of the AI era" https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
+- More competition: agrees. "Everyone will compete with everyone" https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
+
+## Every prediction I collected (17)
+
+From https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027 (2026-12-17, 5K X views):
+
+- Software, services and pricing: "Services will become the unexpected winner of the AI era"
+- Software, services and pricing: "Product usage will go up while human engagement goes down. Customers might be getting more value out of your product while never actually logging into it."
+- Marketing and brand: "Your API documentation might become more important than your homepage."
+- GTM tools: "As the cost of building software collapses and AI becomes increasingly horizontal, product categories will start losing their meaning. Your integration partners, your infrastructure providers, and even your own customers may become your competitors."
+- Buying: "Companies will increasingly compete for ownership of the customer rather than ownership of a category."
+- Buying: "Companies will wake up to discover that a good chunk of their user base is no longer human"
+- GTM tools: "Everyone will compete with everyone"
+- Software, services and pricing: "I think services will account for a surprisingly large chunk of AI companies’ revenue next year."
+- Data and context: "I suspect we’ll see a lot more investment in open-weight models, smaller specialized models, and proprietary intelligence trained on companies’ own data and customer feedback. Frontier models will still be super important, but they’ll become one component of a company’s intelligence stack rather than the whole thing."
+- Buying: "We’ll have to learn how to get discovered, evaluated, adopted, and repeatedly chosen by agents."
+- Enterprise adoption: "We all know that enterprises WILL start consolidating their AI spend, the window of opportunity to get in is narrowing."
+- AI money: "The tension between growth and profitability will get particularly ugly"
+- Data and context: "Owning the intelligence layer will become the norm"
+- Roles and teams: "Decision fatigue and agent micromanagement are going to cause serious burnout"
+- Enterprise adoption: "I think a lot of next year will be about course correction. We’ve spent a lot of time figuring out what we CAN do with AI, and now we’ll have to spend some time figuring out what we SHOULD do with it. I suspect we’ll learn the difference the hard way."
+- Roles and teams: "Meetings will become something we actually look forward to (gasp!)"
+
+From https://revbots.ai/signal/elena-verna-predicts-services-will-dominate-ai-adoption-in-2027/ (2026-12-17):
+
+- Roles and teams: "Forward-Deployed roles will boom to bridge AI adoption gaps" (reported by someone else)
+
+## Who replied to or shared Elena Verna (1)
+
+- Nick Mehta (Led Gainsight), replied: "Ultimately companies aren't as valuable as a multiple of revenue in this new world but TAMs are bigger so revenue is bigger." https://x.com/nrmehta/status/2133934166668644799

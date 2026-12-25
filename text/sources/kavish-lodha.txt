@@ -1,0 +1,43 @@
+# Kavish Lodha
+
+Databar GTM lead. GTM operator. 12K X views, 176 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"buyers send their own agents to evaluate vendors." https://x.com/Kavish_AI/status/2129490874451284121
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "buyers send their own agents to evaluate vendors." https://x.com/Kavish_AI/status/2129490874451284121
+- Smaller teams: agrees. "the first $10m ARR company does it with zero human SDRs" https://x.com/Kavish_AI/status/2129490874451284121
+- Brand matters more: agrees. "founder-led content beats paid ads as the #1 pipeline source from seed to series B" https://x.com/Kavish_AI/status/2129490874451284121
+
+## Every prediction I collected (11)
+
+From https://x.com/Kavish_AI/status/2129490874451284121 (2026-12-06, 12K X views):
+
+- Roles and teams: "the SDR role as we know it disappears. AI SDRs won't replace it (yet), GTM engineers will"
+- Sales: "outbound becomes an infrastructure problem, not a copy problem. average copywriter loses to the best data pipeline"
+- Roles and teams: ""GTM engineer" stops being a niche title. every revenue team over 20 people will hire one"
+- Sales: "cold email volume drops for the first time in a decade. teams that send less get more replies (good offer + signal based outbound will win)"
+- GTM tools: "your CRM updates itself. reps never log a call again"
+- Buying: "buyers send their own agents to evaluate vendors. more bots than humans will read your website"
+- Sales: "the first $10m ARR company does it with zero human SDRs"
+- Sales: "demos get replaced by agents that answer every technical question async"
+- GTM tools: "the best GTM teams spend more on data than on headcount"
+- Sales: ""personalized at scale" stops being a flex. everyone has it, so it stops working"
+- Marketing and brand: "founder-led content beats paid ads as the #1 pipeline source from seed to series B"
+
+## Who replied to or shared Kavish Lodha (4)
+
+- Morgan J Ingram (Sales trainer), replied: "SDR teams become more lean and industry focused which allows hyper relevancy and specliazation in messaging" https://x.com/morganjingram/status/2129927406026703298
+- Devansh (GTM at Techolution), disagrees: "I kind of disagree with the first point itself. I don't see GTMEs replacing SDRs completely." https://x.com/DevanshAr05/status/2129941681160266173
+- Manav (Best SDR Ever), disagrees: "some really bold claims around existence of SDRs by someone who haven't done a lot of outbound himself" https://www.linkedin.com/feed/update/urn:li:activity:7535257560191352832?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7535257560191352832%2C7535358035557462016%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287535358035557462016%2Curn%3Ali%3Aactivity%3A7535257560191352832%29
+- Cem Aydemir (Senior Director Sales EMEA), disagrees: "SDRs will become more important, not less." https://www.linkedin.com/feed/update/urn:li:activity:7535257560191352832?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7535257560191352832%2C7535340821861183488%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287535340821861183488%2Curn%3Ali%3Aactivity%3A7535257560191352832%29
+
+## Who Kavish Lodha replied to or shared (2)
+
+- To Morgan J Ingram, replied: "in-person events and cold calling coming back as the cheat code in 2027 is honestly hilarious" https://x.com/Kavish_AI/status/2135729002438443468
+- To Alex Vacca, agrees: "2027 is gonna be tough for people who are not building personal brand along with their main job." https://x.com/Kavish_AI/status/2129159755583438941

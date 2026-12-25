@@ -1,0 +1,114 @@
+# a16z
+
+Big Ideas 2027, by its partners. Investor. 2.5M X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Agents need a labor market" "the first real marketplaces that match tasks with the agents best suited to complete them" https://a16zfrontier.com/posts/article/big-ideas-2027/
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "An agent will take a request, contact vendors over email, SMS, or phone, clarify the details, compare quotes, and coordinate a purchase." Kenan Saleh. https://www.a16z.news/p/big-ideas-2027-part-2
+- More cyberattacks: agrees. "everything that can be hacked will be hacked and done so for very little money in a short period of time." Joel de la Garza. https://www.a16z.news/p/big-ideas-2027-part-2
+- Teams of agents: partly agrees. "A swarm will be useful only at the frontier" Andrew Tretyakov. https://a16zfrontier.com/posts/article/big-ideas-2027/ "Cyber defense will finally enter its next S-curve, and running these swarms will become a cost of doing business." Stephenie Zhang. https://www.a16z.news/p/big-ideas-2027-part-2
+- Companies own their AI: agrees. "In 2027, enterprises will take back ownership of their intelligence" Angela Strange and James da Costa. https://a16z.com/newsletter/big-ideas-2027-part-1/
+- Buying over building: agrees. "As these forces continue to make software easier to build and even cheaper to attack, enterprise value will accrue to vendors that customers can trust" Joel de la Garza. https://www.a16z.news/p/big-ideas-2027-part-2
+
+## Every prediction I collected (67)
+
+From https://a16zfrontier.com/posts/article/big-ideas-2027/ (2026-12-16, 2.5M X views):
+
+- AI shopping: "Agents and devices unlock ‘proactive commerce’: buy before you ask" Noah Levine.
+- Buying: "Merchants will adapt how they sell products based on this new worldview. And as more purchases begin with an agent’s recommendation, brands may finally have that long-awaited incentive to build bespoke, made-to-order products matched to these personalized vs. general signals." Noah Levine.
+- Agents: "Just as people specialize inside organizations, agents will increasingly specialize by domain and by role, including the job of communicating with other agents." Guy Wuollet and Noah Levine.
+- Enterprise adoption: "In 2027, the products that fit existing enterprise systems and close that gap — especially before we see the first instances of enterprise agents acting on authority that should have been revoked — will make verifiable delegation a foundational layer of enterprise AI." Christian Crowley.
+- Security: "We’ll need to make agentic hacking more costly" a16z Frontier.
+- Science and robots: "We’ll see early commercial applications of bio-computing" a16z Frontier.
+- Science and robots: "Equipment finance for machines that learn" a16z Frontier.
+- Security: "From “believed hard” to “proven hard”" a16z Frontier.
+- Security: "Cryptography gets built for change" a16z Frontier.
+- Security: "The models that broke our software will rebuild it" a16z Frontier.
+- Software development: "AI-native programming changes how we design and verify software (but leave more room for human programmers)" a16z Frontier.
+- Roles and teams: "We’ll all become Gundam pilots" a16z Frontier.
+- AI models: "AI will start to see straight to the answer" a16z Frontier.
+- AI models: "We’ll see math we’ve never imagined" a16z Frontier.
+- Consumer AI: "We’ll move from vibecoding to vibecrafting" Robert Hackett.
+- Consumer AI: "We’re entering the fourth age of orality" Tim Sullivan.
+- Consumer AI: "Self-optimization becomes the new status game" a16z Frontier.
+- Science and robots: "The brain inspired AI, now AI will explain the mind" a16z Frontier.
+
+From https://a16z.com/newsletter/big-ideas-2027-part-1/ (2026-12-16, 158K X views, 54 LinkedIn likes):
+
+- Data and context: "In 2027, enterprises will take back ownership of their intelligence" Angela Strange; James da Costa. (reported by someone else)
+- Agents: "In 2027, I expect a new kind of AI Application to emerge: the self-improving harness." Fabrizio Serafini. (reported by someone else)
+- Agents: "companies will increasingly start reorganizing work so agents can take a messy goal, like cutting onboarding time, lowering churn or winning better supplier terms, and carry it much further on their own." Seema Amble. (reported by someone else)
+- Consumer AI: "The better version we’ll see in 2027 runs agent to agent: mine talks to yours first, privately, compares what each of us wants, and only brings us the intro when both sides would say yes." Erik Torenberg. (reported by someone else)
+- Science and robots: "In 2027, we take those same lessons and point them at interceptors, transformers, motors, satellites, reactors, sensors, chips, and much more." Jessica Leão. (reported by someone else)
+- Science and robots: "Whoever builds the tightest design, build, test, iterate loop, with atoms in the loops, wins — and brings about material abundance, just as the current frontier models brought about digital abundance in 2026." Christian Keil. (reported by someone else)
+- Science and robots: "2027 will see a similar transformation in the physical world. The infrastructure underpinning manufacturing and supply chains will be retrofitted for intelligent machines." Will Bitsky. (reported by someone else)
+- Science and robots: "In 2027, I think we’ll see that same loop in electrical and mechanical engineering." Shangda Xu. (reported by someone else)
+- Science and robots: "In 2027, the strongest software founding teams will start crossing the chasm into the physical world." Troy Kirwin. (reported by someone else)
+- Agents: "The maximalist view that I’ve come around to is that human coordination is a model capability and the most important hill climb for applied AI in 2027." Anish Acharya. (reported by someone else)
+- Agents: "In 2027, I expect we’ll see agent serendipity by design: something like “fuzzy search” for agents, and shared spaces where information spreads loosely from agent to agent instead of only through direct requests." Maggie Hsu. (reported by someone else)
+- Agents: "In 2027, we can expect the just-right number of agents for any given task to fall with each model generation." Andrew Tretyakov. (reported by someone else)
+- Science and robots: "In 2027, expect frontier models to get substantially better at running R&D, with gains showing up in outcomes like higher yields in semiconductor fabs and shorter drug discovery cycles." Lisha Li. (reported by someone else)
+- Science and robots: "Similarly, in 2027, I expect we’ll see bio-computing’s first commercial traction." Guy Wuollet. (reported by someone else)
+- Science and robots: "In 2027, we expect companies to cross the boundary between science and services — collapsing the distance between medical product development and real-world care delivery, and turning the care delivery system into a perpetual evidence-generation machine that enables both scientific validation and identification of new breakthroughs." Julie Yoo. (reported by someone else)
+- Science and robots: "In 2027, we expect physical AI to spread across the many hands-on tasks that quietly determine how much care a health system can deliver." Eva Steinman; Daisy Wolf. (reported by someone else)
+- Science and robots: "In 2027, we expect a wave of new companies and products built around an expanding ability to understand, treat, and interact with the brain." Zak Doric. (reported by someone else)
+- Science and robots: "In 2027, we expect a growing wave of shuttled medicines from companies including Arrowhead, Lilly, Denali, and Alector to enter or advance through clinical trials for Alzheimer’s and other neurodegenerative diseases." Zak Doric. (reported by someone else)
+- Science and robots: "I think 2027 will be the year cracks in the current scientific paradigm begin to show." Tom Hollands. (reported by someone else)
+- Science and robots: "In 2027, I expect some unusual claims to become firm experimental results through independent replication." Tom Hollands. (reported by someone else)
+
+From https://a16z.com/newsletter/big-ideas-2027-part-2/ (2026-12-16, 158K X views, 54 LinkedIn likes):
+
+- Marketing and brand: "2027 will mark the apex of the current new media cycle." Elena Burger. (reported by someone else)
+- Security: "In 2027, the cyber stack will start to look completely different." Stephenie Zhang. (reported by someone else)
+- Security: "Over the next year, a new generation of startups will start to solve AI safety with tools that product and engineering teams can use throughout development and deployment." Owen Colby. (reported by someone else)
+- Security: "enterprise value will accrue to vendors that customers can trust to protect their assets and data." Joel de la Garza. (reported by someone else)
+- Agents: "In 2027, I expect platforms to not only start redesigning the ways agents interact with them but also to set up agents to better interact with each other too." Pranav Garimidi. (reported by someone else)
+- Consumer AI: "In 2027, AI will use these existing channels to bring the rest of the economy online." Kenan Saleh. (reported by someone else)
+- Security: "2027 will be the year models help us solve this mess." Dan Boneh; Ittai Abraham. (reported by someone else)
+- Security: "In 2027, we expect cryptographic systems to start treating uncertainty about their assumptions as a default, ordinary design constraint — not a hypothetical exception." Ittai Abraham; Justin Thaler. (reported by someone else)
+- Security: "In 2027, I expect to see security professionals deploy active defense countermeasures built on deception, such as decoys, traps and challenges designed for agents, that drive up the cost of agentic hacking and restore a tenable equilibrium." Matt Gleason. (reported by someone else)
+- AI money: "We’ll see a $1B business created by a high school student in the near future." Jonathan Lai. (reported by someone else)
+- Roles and teams: "I expect 2027 to be the year of the specialist." Tom Hammer. (reported by someone else)
+- Roles and teams: "AI won’t diminish the value of a cofounder, but it will shift the emphasis of what founders need from one." Emily Bennett. (reported by someone else)
+- AI money: "In 2027 it does. A founder will raise a seed round the way she spins up a server: state what you have, state what you need, and capital answers." Andrew Lee. (reported by someone else)
+- AI money: "The pre-revenue seed round is disappearing, and 2027 is the year it goes." Jacqueline Young. (reported by someone else)
+- Consumer AI: "I expect 2027 to produce a breakout consumer platform built around these immersive, AI-generated experiences." Alex Immerman. (reported by someone else)
+- Consumer AI: "In 2027, consumers will demand experiencemaxxing." Alex Immerman. (reported by someone else)
+- Consumer AI: "In 2027, I expect a new wave of social products built around the handful of people who matter most to you." Joshua Lu. (reported by someone else)
+- Consumer AI: "2027 is the year most — not just some — people will encounter works made with AI that they think are, inarguably, extraordinary." Robert Hackett. (reported by someone else)
+- Consumer AI: "In 2027, we’ll realize that we’ve entered the fourth age of orality." Tim Sullivan. (reported by someone else)
+
+From https://www.a16z.news/p/big-ideas-2027-part-2 (2026-12-16, 158K X views):
+
+- Software development: "As these forces continue to make software easier to build and even cheaper to attack, enterprise value will accrue to vendors that customers can trust" Joel de la Garza.
+- Agents: "Cyber defense will finally enter its next S-curve, and running these swarms will become a cost of doing business." Stephenie Zhang.
+- Buying: "An agent will take a request, contact vendors over email, SMS, or phone, clarify the details, compare quotes, and coordinate a purchase." Kenan Saleh.
+- Security: "everything that can be hacked will be hacked and done so for very little money in a short period of time." Joel de la Garza.
+- Security: "Stephenie Zhang, Growth: The cyber stack (finally) gets rebuilt for efficacy In 2027, the cyber stack will start to look completely different. Tools built around human analysts, alert queues, and periodic assessments will be replaced by machine-speed defenses powered by swarms of agents." Stephenie Zhang.
+- Security: "Joel de la Garza, Infra: Security is the new moat" Joel de la Garza.
+- Security: "Ittai Abraham & Justin Thaler, Frontier: Cryptography gets built for change" Ittai Abraham; Justin Thaler.
+- Software development: "Joachim Neu, Frontier: AI-native programming changes how we design and verify software (but leave more room for human programmers) To avoid descending into AI slop software as AI multiplies the amount of code written, we need fewer bugs per line. So in 2027, I expect that pressure to push us toward ever more formal verification of software." Joachim Neu.
+- Roles and teams: "Katie Schwartz, New Media: 2027 will be the year of “DMing the hiring manager”" Katie Schwartz.
+
+From https://coretakes.com/vc-view/a16z-big-ideas-2027-part-2 (2026-12-16):
+
+- Software development: "Partners predict that the models which broke our software will rebuild it from formal specs, that security becomes the main moat, that fundraising turns into a function call, and that solo founders still need people with real skin in the game." (reported by someone else)
+
+## Who replied to or shared a16z (10)
+
+- Melissa Rosenthal (Outlever cofounder), shared it: "Andreessen Horowitz thinks CEOs will start running AI budgets like pod-shop hedge funds, where the teams that earn the most get more money to spend." https://www.linkedin.com/posts/melissarosenthal5_andreessen-horowitz-thinks-ceos-will-start-activity-7539754098095693824-xkum
+- Miles Deutscher (Writes about AI), replied: "They think that AI agents will start hiring and paying OTHER AI agents in 2027." https://x.com/milesdeutscher/status/2133530451927249240
+- Viktor Seraleev (Independent app maker), agrees: "Taste, attention to detail, and product quality will matter more." https://x.com/seraleev/status/2133778159757561955
+- Asuma (Agency founder), joking: "so my agent gets a budget, hires two more agents, and I'm the one doing the performance reviews 😭" https://x.com/AsumaCodes/status/2133541469898359130
+- Fernando Nikolić (Works on Perception, a Bitcoin media tool), agrees: "A general agent pays a specialist for the part it's bad at." https://x.com/basedlayer/status/2133787012113309770
+- SIBuilder, replied: "25 predictions for 2027. Not one tells you what to do on Monday." https://x.com/SIBuilder/status/2133559674654032372
+- Anton Illarionov (Founder, ODEI), replied: "An agent won't pay another agent to do what it can do itself." https://x.com/Zer0H1ro/status/2133689557166297460
+- Rob Terrin, joking: "My number one prediction for 2027 is that VCs will start 2028 prediction posting even earlier, probably in November at this rate." https://x.com/RobTerrin/status/2135784058055487512
+- Artak Seyranyan, disagrees: "I checked 18 of them. Only 6 came true. 7 came half true. 5 were wrong." https://www.linkedin.com/posts/artak-seyranyan_a-year-ago-a16z-made-47-predictions-for-2026-activity-7541845675152633856-I7mF
+- Vaibhav Sisinty (GrowthSchool founder), replied: "One of the biggest venture firms in the world just published how it thinks 2027 will look." https://www.linkedin.com/posts/vaibhavsisinty_one-of-the-biggest-venture-firms-in-the-world-activity-7539950149683392513-hi5p

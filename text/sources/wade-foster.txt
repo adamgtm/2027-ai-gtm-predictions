@@ -1,0 +1,22 @@
+# Wade Foster
+
+Zapier cofounder and CEO. Builder. 82 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"My prediction is that bots will account for over 90% of our Slack messages in 2027." https://www.linkedin.com/posts/wadefoster_bots-out-talked-us-in-slack-this-year-they-activity-7541502614694240256-z0fQ
+
+## Every prediction I collected (1)
+
+From https://www.linkedin.com/posts/wadefoster_bots-out-talked-us-in-slack-this-year-they-activity-7541502614694240256-z0fQ (2026-12-23, 82 LinkedIn likes):
+
+- Agents: "My prediction is that bots will account for over 90% of our Slack messages in 2027."
+
+## Who replied to or shared Wade Foster (4)
+
+- Bonnie Dilber (Recruiting Leader at Zapier), joking: "This is like ~6500 messages/human btw" https://www.linkedin.com/feed/update/urn:li:activity:7541502614694240256?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7541502614694240256%2C7541553366628282368%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541553366628282368%2Curn%3Ali%3Aactivity%3A7541502614694240256%29
+- Ruslan Kosinov, disagrees: "ngl, 90% bot messages sounds like a Slack I'd mute and never open again." https://www.linkedin.com/feed/update/urn:li:activity:7541502614694240256?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7541502614694240256%2C7541672010414788608%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541672010414788608%2Curn%3Ali%3Aactivity%3A7541502614694240256%29
+- Jakob Figur, replied: "One wrong assumption gets repeated until it looks like consensus." https://www.linkedin.com/feed/update/urn:li:activity:7541502614694240256?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7541502614694240256%2C7541609294874570752%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541609294874570752%2Curn%3Ali%3Aactivity%3A7541502614694240256%29
+- Ryan McCready (AI Marketing Manager at Zapier), joking: "Me turning Slack into an agent harness probably isn’t going to help those numbers" https://www.linkedin.com/feed/update/urn:li:activity:7541502614694240256?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7541502614694240256%2C7541560922528686080%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541560922528686080%2Curn%3Ali%3Aactivity%3A7541502614694240256%29

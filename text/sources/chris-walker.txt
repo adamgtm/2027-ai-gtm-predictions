@@ -1,0 +1,29 @@
+# Chris Walker
+
+ENCODED CEO. GTM operator. 362 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"As companies maintain smaller core teams, they will increasingly access specialized expertise through fractional talent, independent contractors, and external partners." https://www.linkedin.com/posts/chriswalker171_5-predictions-for-how-ai-will-reshape-the-activity-7540124180852436992-xBbq
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "As companies maintain smaller core teams, they will increasingly access specialized expertise through fractional talent, independent contractors, and external partners." https://www.linkedin.com/posts/chriswalker171_5-predictions-for-how-ai-will-reshape-the-activity-7540124180852436992-xBbq
+
+## Every prediction I collected (4)
+
+From https://www.linkedin.com/posts/chriswalker171_5-predictions-for-how-ai-will-reshape-the-activity-7540124180852436992-xBbq (2026-12-19, 362 LinkedIn likes):
+
+- Roles and teams: "Hierarchies are Collapsing. Large corporate hierarchies used to be a competitive advantage. More people meant more knowledge, more IP, and more output. But in the AI Era, it's become a distinct *disadvantage*. Large hierarchies have lots of bureaucracy, rigidity, and slow decision-making."
+- Roles and teams: "The Rise of Flexible Talent Models. As companies maintain smaller core teams, they will increasingly access specialized expertise through fractional talent, independent contractors, and external partners."
+- Roles and teams: ""Generalists" Will be in High Demand. People who can connect disciplines across the company (e.g. Finance, Marketing, Sales, Product), think holistically, and solve complex problems across the business will get paid large premiums as the value of specialized knowledge declines driven by AI."
+- Jobs and economy: "The Shift in Human Value. Knowledge and work ethic are declining in economic value because of AI. Companies will increasingly pay premiums for more rare competencies such as mental clarity, judgement, adaptability, creativity, and original thinking."
+
+## Who replied to or shared Chris Walker (4)
+
+- Abhisek Vibhuti (Sr. Data Science Manager), replied: "A big part of what middle management did was translation: turning a sales number into something finance, operations and product would agree on" https://www.linkedin.com/feed/update/urn:li:activity:7540124180852436992?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540124180852436992%2C7541198906269974529%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541198906269974529%2Curn%3Ali%3Aactivity%3A7540124180852436992%29
+- Yevhenii Kuznietsov (Co-founder and Head of Growth), replied: "One person with Claude Code can cover work that used to take several people, and testing a new channel still takes months." https://www.linkedin.com/feed/update/urn:li:activity:7540124180852436992?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540124180852436992%2C7541621797587259392%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541621797587259392%2Curn%3Ali%3Aactivity%3A7540124180852436992%29
+- Zain Muhammad (CBO at AppVerticals), replied: "Smaller core teams will hire more outside partners and have less time to manage them. That's where a lot of those deals will go wrong." https://www.linkedin.com/feed/update/urn:li:activity:7540124180852436992?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540124180852436992%2C7541170589466517505%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541170589466517505%2Curn%3Ali%3Aactivity%3A7540124180852436992%29
+- Alexander N. Jablovski, replied: "Flattening only pays off if decision rights move down with it." https://www.linkedin.com/feed/update/urn:li:activity:7540124180852436992?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7540124180852436992%2C7540745938030632960%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540745938030632960%2Curn%3Ali%3Aactivity%3A7540124180852436992%29

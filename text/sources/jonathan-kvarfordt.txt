@@ -1,0 +1,37 @@
+# Jonathan Kvarfordt
+
+Salesforce product marketing director. GTM operator. 35 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"More usage, fewer seats (AI agents become your power users)" https://www.linkedin.com/posts/jmkmba_i-was-inspired-by-kyle-poyar-so-i-made-my-activity-7538603876611117057-mpqi
+
+## Where they stand on the shared predictions
+
+- Fewer seats and logins: agrees. "More usage, fewer seats (AI agents become your power users)" https://www.linkedin.com/posts/jmkmba_i-was-inspired-by-kyle-poyar-so-i-made-my-activity-7538603876611117057-mpqi
+- Agents become buyers: agrees. "Selling to the buying committee's AI (research, evaluation, shortlisting)" https://www.linkedin.com/posts/jmkmba_i-was-inspired-by-kyle-poyar-so-i-made-my-activity-7538603876611117057-mpqi
+- Vendor shakeout: agrees. "Bending Spoons acquires 3 more companies that are classic SaaS incumbents...." https://www.linkedin.com/posts/jmkmba_i-was-inspired-by-kyle-poyar-so-i-made-my-activity-7538603876611117057-mpqi
+- Brand matters more: agrees. "Competing on proprietary intelligence (original research, exclusive data, firsthand experience)" https://www.linkedin.com/posts/jmkmba_i-was-inspired-by-kyle-poyar-so-i-made-my-activity-7538603876611117057-mpqi
+
+## Every prediction I collected (13)
+
+From https://www.linkedin.com/posts/jmkmba_next-year-in-2027-the-question-changes-from-activity-7538657090312024065-hD3l (2026-12-15, 35 LinkedIn likes):
+
+- Enterprise adoption: "Next year in 2027 the question changes from "how much time are you saving with AI?" to "how much money or revenue are you making with AI""
+- Agents: "The ones that do will give every shared agent an owner, a deadline, and a metric tied directly to a revenue outcome."
+
+From https://www.linkedin.com/posts/jmkmba_i-was-inspired-by-kyle-poyar-so-i-made-my-activity-7538603876611117057-mpqi (2026-12-15, 15 LinkedIn likes):
+
+- Software, services and pricing: "More usage, more seats > More usage, fewer seats (AI agents become your power users)"
+- Buying: "Selling to the buying committee > Selling to the buying committee's AI (research, evaluation, shortlisting)"
+- Sales: "Commission based on territory ownership > Commission based on human contribution to the deal"
+- Marketing and brand: "Competing on content production > Competing on proprietary intelligence (original research, exclusive data, firsthand experience)"
+- Customer service: "Customer churn > Workflow churn (customers replace what your software does months before they cancel it)"
+- Software, services and pricing: "Software budgets > Digital labor budgets (AI starts competing directly with headcount for funding)"
+- Software, services and pricing: "Competing against other vendors > Competing against your customer's employees (a RevOps manager, Claude and a free Friday afternoon)"
+- Roles and teams: "Hiring people who use AI > Hiring people who manage AI (delegation, performance, accountability)"
+- Roles and teams: "Revenue per employee > Revenue per dollar of human + digital labor"
+- Roles and teams: "Automating entry-level jobs > Figuring out where the next generation of experienced employees comes from"
+- Software, services and pricing: "Bending Spoons acquires 3 more companies that are classic SaaS incumbents...."

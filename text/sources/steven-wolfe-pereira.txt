@@ -1,0 +1,30 @@
+# Steven Wolfe Pereira
+
+Alpha founder and CEO. Builder. 34 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"A major payments platform processes more than $1 billion in purchases initiated by AI agents." https://www.linkedin.com/posts/wolfepereira_predictions-aigovernance-activity-7539448067218112512-3-hZ
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "A major payments platform processes more than $1 billion in purchases initiated by AI agents." https://www.linkedin.com/posts/wolfepereira_predictions-aigovernance-activity-7539448067218112512-3-hZ
+- Smaller teams: agrees. "Fortune 500 companies eliminate entire layers of management." https://www.linkedin.com/posts/wolfepereira_predictions-aigovernance-activity-7539448067218112512-3-hZ
+
+## Every prediction I collected (6)
+
+From https://www.linkedin.com/posts/wolfepereira_predictions-aigovernance-activity-7539448067218112512-3-hZ (2026-12-17, 34 LinkedIn likes):
+
+- AI shopping: "A major payments platform processes more than $1 billion in purchases initiated by AI agents."
+- AI money: "The cost of running AI causes an S&P 500 company to disappoint Wall Street."
+- Roles and teams: "Fortune 500 companies eliminate entire layers of management."
+- AI models: "AI begins building its successors (RSI)."
+- Enterprise adoption: "A major commercial insurer makes AI governance a condition of coverage."
+- Policy: "A Delaware court allows a shareholder lawsuit over AI oversight to proceed."
+
+## Who replied to or shared Steven Wolfe Pereira (2)
+
+- Jean Gerard de Rubens (Founder, CEO/CTO at CogNEXUS Labs), replied: "Cyber insurers reshaped how companies adopted MFA and endpoint controls far quicker than voluntary guidance ever did." https://www.linkedin.com/feed/update/urn:li:ugcPost:7539448066677059585?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7539448066677059585%2C7540172002431758336%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540172002431758336%2Curn%3Ali%3AugcPost%3A7539448066677059585%29
+- Joe Kennedy (Fractional CEO and CIO), replied: "Most governance I've seen is a checklist so the audit looks clean and it never asks if the inputs are any good" https://www.linkedin.com/feed/update/urn:li:ugcPost:7539448066677059585?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7539448066677059585%2C7539785330321960960%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539785330321960960%2Curn%3Ali%3AugcPost%3A7539448066677059585%29

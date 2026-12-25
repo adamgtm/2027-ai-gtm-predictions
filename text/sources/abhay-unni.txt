@@ -1,0 +1,28 @@
+# Abhay Unni
+
+Causaly GTM engineer. GTM operator. 98 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Someone will build world's first AI GTM Engineer and unlike AI SDRs, AI GTM Engineer will actually replace avg GTM Engineers." https://www.linkedin.com/posts/activity-7538243769553522688-qVpP
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "Someone will build world's first AI GTM Engineer and unlike AI SDRs, AI GTM Engineer will actually replace avg GTM Engineers." https://www.linkedin.com/posts/activity-7538243769553522688-qVpP
+
+## Every prediction I collected (6)
+
+From https://www.linkedin.com/posts/activity-7538243769553522688-qVpP (2026-12-14, 98 LinkedIn likes):
+
+- GTM tools: "GTM tech companies who win the AI race won't be the ones with better AI features but the ones with better API completeness/CLI and better MCP connection."
+- Sales: "Signal based outbound will be dead (Will explain this later)"
+- Sales: "Something like IOI (Indicator-of-Interest) based outbound will emerge. (IOI is unique to you, unlike signals that's accessible to everyone)"
+- Roles and teams: "Someone will build world's first AI GTM Engineer and unlike AI SDRs, AI GTM Engineer will actually replace avg GTM Engineers."
+- Roles and teams: "GTM engineers who can cold call will highly sought after and companies will pay big dimes for a founding GTM Eng who can build automations and can also talk to prospects."
+- Sales: "Marketplaces will emerge where you can pay someone in a company get you a demo with an ICP fitting contact."
+
+## Who replied to or shared Abhay Unni (1)
+
+- Shankar Ganapathy (Founder at Boomerang), replied: "the GTM Engineer splits by function, and the generalist loses on margin once the context layer gets this deep." https://www.linkedin.com/feed/update/urn:li:activity:7538243769553522688?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538243769553522688%2C7539847797022502912%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539847797022502912%2Curn%3Ali%3Aactivity%3A7538243769553522688%29

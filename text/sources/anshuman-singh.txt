@@ -1,0 +1,28 @@
+# Anshuman Singh
+
+HGS regional CEO. GTM operator. 14 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Frontline jobs will become fewer and harder at the same time, and most firms aren’t ready." https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "Frontline jobs will become fewer and harder at the same time, and most firms aren’t ready." https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/
+- Agents become buyers: agrees. "An agent is not swayed by clever pack design or an end-of-aisle promotion; it reads ingredients, sizes, prices, availability and reviews, and it picks what it can verify." https://internetretailing.net/retail-in-2027-10-predictions-for-the-year-ahead/
+- Brand matters more: agrees. "In 2027, how quickly a brand gets you to a capable human will say more about it than its AI does." https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/
+
+## Every prediction I collected (5)
+
+From https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/ (2026-12-14, 14 LinkedIn likes):
+
+- Roles and teams: "Frontline jobs will become fewer and harder at the same time, and most firms aren’t ready." (reported by someone else)
+- Customer service: "In 2027, the contact center becomes a fraud perimeter." (reported by someone else)
+- Customer service: "In 2027, how quickly a brand gets you to a capable human will say more about it than its AI does." (reported by someone else)
+
+From https://internetretailing.net/retail-in-2027-10-predictions-for-the-year-ahead/ (2026-12-18):
+
+- AI shopping: "AI agents will become the new retail shelf" (reported by someone else)
+- AI shopping: "Brand loyalty will increasingly be determined by algorithms" (reported by someone else)

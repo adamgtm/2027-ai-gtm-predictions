@@ -1,0 +1,84 @@
+# Clay’s 33 voices
+
+33 GTM operators, one prediction each. GTM operator. 4K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"building is cheap now. Judgment isn't." https://www.clay.com/gtm-engineering/gtm-predictions-2027
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "I think the next phase of intent is figuring out which agents are shortlisting you." Mintis Sow, FraxnGTM. https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- Brand matters more: agrees. "The fastest-growing revenue channel won’t be outbound or ads. It’ll be trust." Abbas Somji, Makingplays.ai. https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- Vendor shakeout: agrees. "AI will go from "how much time are you saving" to "how much money or revenue are you making?"" Jonathan Kvarfordt, Salesforce. https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- Teams of agents: agrees. "Cutting-edge businesses will run essentially every technical GTM function with agents." Patrick Spychalski, The Kiln. https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- Smaller teams: agrees. "The work will all be unified under one role (maybe it’s the GTM engineer or something close), and all other technical GTM roles will disappear." Patrick Spychalski, The Kiln. https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- Buying over building: disagrees. "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process now costs less than renewing the generic one." Isabelle Bensimon, Lovable. https://www.clay.com/gtm-engineering/gtm-predictions-2027
+
+## Every prediction I collected (42)
+
+From https://www.clay.com/blog/2027-go-to-market-predictions (2026-12-15, 4K X views, 158 LinkedIn likes):
+
+- Buying: "I think the next phase of intent is figuring out which agents are shortlisting you." Mintis Sow. (reported by someone else)
+- GTM tools: "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process now costs less than renewing the generic one." Isabelle Bensimon. (reported by someone else)
+- Sales: "The biggest alpha for the best teams will come from connecting product data to the GTM motion." Jordan Crawford. (reported by someone else)
+- Roles and teams: "GTM engineering becomes software engineering. GTM engineers will build one centralized agent harness that can delegate to predefined workflows or specialist agents (Clay’s Agent for GTM vs. ElevenLabs’ Agent for voice outreach). Reps interact with the agent directly through Slack or a web UI without reaching out to the GTME team." Austin Solomon. (reported by someone else)
+- Roles and teams: "For GTM engineering compensation, we’ll keep seeing a huge range, from around $75K to $300K depending on the org." Sabrina Carver. (reported by someone else)
+
+From https://www.clay.com/gtm-engineering/gtm-predictions-2027 (2026-12-15, 4K X views):
+
+- Roles and teams: "The work will all be unified under one role (maybe it's the GTM engineer or something close), and all other technical GTM roles will disappear." Patrick Spychalski. (reported by someone else)
+- GTM tools: "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process now costs less than renewing the generic one. So GTM vendors will need to prove they're infrastructure, not just a UI on top of your data." Isabelle Bensimon. (reported by someone else)
+- Sales: "You'll still build the infrastructure, but proactive agents will work with you to decide the best next step for each prospect, based on what worked for similar accounts before." Ben Broadley. (reported by someone else)
+- Roles and teams: "I can see the ceiling rising for deeply technical GTM engineers whose work affects larger teams or influences bigger deals. Outbound-only work will probably lose some of its premium as more people get comfortable with the tools and the playbooks get easier to replicate." Sabrina Carver. (reported by someone else)
+- Roles and teams: "GTM engineering becomes a shared skill across every revenue-touching team, and more of the work goes into creating demand and converting it into inbound than ever before. GTM engineering agencies will act as an extension of those teams on the larger builds." Leila Ergul Demir. (reported by someone else)
+- Data and context: "The biggest AI returns next year will come from reusing that layer across the business — more than from adding standalone AI tools." Sara McNamara. (reported by someone else)
+- Sales: "The best lists will come from companies and contacts that aren't in social-media-based databases, found with research agents. And once someone says yes, an AI agent can keep nurturing them over a time horizon no sales rep could manage, changing the follow-up as new things happen at their company." Eric Nowoslawski. (reported by someone else)
+- Marketing and brand: "Niche in-person events of all types will be in growing demand, as will communities in different forms. We'll see more online weekly get-togethers and in-person brainstorming sessions." Oriol Serra. (reported by someone else)
+- Sales: "We are going to see multi-channel, super-targeted outbound become front and center. We will put email, ads, LinkedIn, events, and the phone together more and more." Mintis Sow. (reported by someone else)
+- Marketing and brand: "The companies that win will stop treating affiliates like a coupon code and start choosing partners carefully: creators who don't sell their opinion cheaply and who commit long-term to one company in one product category." Abbas Somji. (reported by someone else)
+- Roles and teams: "Agents will handle most of the building work in GTM engineering. Setting up tables, workflows, and sequences will become the easy part. The scarce skill will be judgment." Bolaji Anifowose. (reported by someone else)
+- Marketing and brand: "2027 will be the year of the proactive feedback loop." Ben Broadley. (reported by someone else)
+- Marketing and brand: "The teams that win in 2027 will be those that have the discipline to slow down and combine AI execution with real investment in the areas where people still make the difference: trust, relationships, and a point of view." Uzair Dada. (reported by someone else)
+- Roles and teams: "The GTM engineer owns a bigger stake in how a company goes to market, and agents do most of the building." Mr Daï. (reported by someone else)
+- GTM tools: "Larger companies will build one holistic view of revenue that runs from marketing to retention." Leila Ergul Demir. (reported by someone else)
+- Sales: "Agents will build and run almost any GTM play." Jérémy Grandillon. (reported by someone else)
+- Roles and teams: "AI in go-to-market moves from single-player mode to multiplayer mode." Jonathan Kvarfordt. (reported by someone else)
+- Enterprise adoption: "AI will go from "how much time are you saving" to "how much money or revenue are you making?"" Jonathan Kvarfordt. (reported by someone else)
+- Roles and teams: "AI engineering skills will have matured enough to become table stakes." Justin Norris. (reported by someone else)
+- Sales: "Cold email volume stays the same, but the number of campaigns goes up: more audiences, each with matching messaging and case studies." Eric Nowoslawski. (reported by someone else)
+- Roles and teams: "The GTM engineer's value moves from building to judgment." Natasha Odeyemi. (reported by someone else)
+- Sales: "GTM will evolve from a campaign-driven operating model to a signal-driven operating model." Ryan Pak. (reported by someone else)
+- GTM tools: "We're going to see more configurable UIs, where reps and agents work together to get tasks done." Niharika Ray. (reported by someone else)
+- Buying: "For buyers, we will continue to see more reliance on AI and agents to conduct pre-purchase research on behalf of their human users." Joe Rhew. (reported by someone else)
+- Buying: "We will see more companies try to forgo buying a solution in favor of building it themselves." Joe Rhew. (reported by someone else)
+- Roles and teams: "The GTM engineer becomes the person who manages a company's AI agents and owns how they behave across sales and marketing processes." Mateusz Sekta. (reported by someone else)
+- Marketing and brand: "One or two channels won't cut it anymore." Javeria Shah. (reported by someone else)
+- Roles and teams: "GTM engineering becomes software engineering." Austin Solomon. (reported by someone else)
+- Marketing and brand: "The fastest-growing revenue channel won't be outbound or ads. It'll be trust." Abbas Somji. (reported by someone else)
+- Sales: "Cutting-edge businesses will run essentially every technical GTM function with agents." Patrick Spychalski. (reported by someone else)
+- Agents: "Everyone wants self-improving systems, but I think they'll need oversight too." Kushagra Tiwari. (reported by someone else)
+- Roles and teams: "Understanding human psychology becomes a much bigger part of the GTM engineer's job." Alex Vacca. (reported by someone else)
+- Customer service: "Winners will go on the offensive long before any risk indicators are flagged. Signals-based multithreading, bulletproof value narratives and executive endorsement will become life-or-death plays." Cassie Vaughn. (reported by someone else)
+- Sales: "GTM RSI (recursive self-improvement) becomes the biggest unlock for growth." Josh Whitfield. (reported by someone else)
+- Roles and teams: "Increasingly, the line between product and GTM will keep blurring." Victoria Yang. (reported by someone else)
+- Roles and teams: "The work will all be unified under one role (maybe it’s the GTM engineer or something close), and all other technical GTM roles will disappear." Patrick Spychalski.
+- Agents: "The best AI workflows will use less AI." Andy Cabasso. (reported by someone else)
+
+## Who replied to or shared Clay’s 33 voices (9)
+
+- Kyle Poyar (Growth Unhinged), replied: "You guys outdid yourselves with this website!!" https://www.linkedin.com/feed/update/urn:li:ugcPost:7538627607932805120?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7538627607932805120%2C7538629140803899392%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538629140803899392%2Curn%3Ali%3AugcPost%3A7538627607932805120%29
+- Alex Lindahl (Clay), replied: "It might be the most exciting time in GTM ever." https://www.linkedin.com/feed/update/urn:li:ugcPost:7538627607932805120?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7538627607932805120%2C7538640636946612226%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538640636946612226%2Curn%3Ali%3AugcPost%3A7538627607932805120%29
+- Maja Voje (GTM Strategist), replied: "Let's add one more; more Clay" https://www.linkedin.com/feed/update/urn:li:ugcPost:7538627607932805120?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7538627607932805120%2C7538824051587428352%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538824051587428352%2Curn%3Ali%3AugcPost%3A7538627607932805120%29
+- Alex Vacca (Frontal AI cofounder), replied: "Clay gets killed on my timeline about once a week. Most of our client work at @Frontal_AI still runs on it." https://x.com/itsalexvacca/status/2125604085797974033
+- Brendan Short (The Signal founder), agrees: "officially has some of the best marketing/branding of any tech company of this decade" https://x.com/brendanjshort/status/2128846588080754754
+- Eric Nowoslawski (Clay growth leader), shared it: "both ends of the barbell are expected to increase" https://x.com/ENowoslawski/status/2132873931484774767
+- Henry Hund (Founder and GTM engineer), agrees: "a lot of teams have 5 agents that each have a slightly different idea of who the ICP is" https://x.com/henryhund/status/2132884689153323206
+- Dawid (Builds GTM agents), replied: "Taste comes from scar tissue" https://x.com/Dawid_AI_/status/2133092372921889218
+- Bolaji Anifowose (GTM Engineer), replied: "GTM engineers will start looking more like editors than builders." https://www.linkedin.com/posts/bolajianifowose_clay-reached-out-to-me-and-asked-for-my-prediction-activity-7538617027096154112-cMQQ
+
+## Who Clay’s 33 voices replied to or shared (1)
+
+- To Forrester, shared it: "Forrester found in November that only about a fifth of US enterprises using AI are building new workflows around it" https://www.clay.com/gtm-engineering/gtm-predictions-2027

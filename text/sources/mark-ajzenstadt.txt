@@ -1,0 +1,57 @@
+# Mark Ajzenstadt
+
+Limestone founder. Builder. 45K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"2027 prediction: half the mid-market companies that deployed AI agents in 2026 will rip them out or rebuild them within 12 months." https://x.com/mardehaym/status/2135087408278602039
+
+## Where they stand on the shared predictions
+
+- Vendor shakeout: agrees. "Unused AI licenses will get cut at renewal." https://x.com/mardehaym/status/2132037610868785331
+- Smaller teams: agrees. "Two embedded engineers will beat a 40-person team." https://x.com/mardehaym/status/2132037610868785331
+- Services grow: agrees. "Palantir’s FDE model put engineers inside customers’ businesses to understand the work and build software that actually fits. That approach is spreading across enterprise AI." https://x.com/mardehaym/status/2106140196941279601
+- More cyberattacks: agrees. "The CISO will join the first meeting." https://x.com/mardehaym/status/2132037610868785331
+
+## Every prediction I collected (27)
+
+From https://x.com/mardehaym/status/2106140196941279601 (2026-10-02, 45K X views):
+
+- Software, services and pricing: "Many companies will rent that capability before they can build it internally. The question is what stays when the engineers leave: working software, documented decisions, and a team that can keep improving it."
+
+From https://x.com/mardehaym/status/2132037610868785331 (2026-12-13, 39K X views):
+
+- Software, services and pricing: "5. Vendors will put their fee on the line."
+- Buying: "6. Three-year AI contracts will get much harder to sign."
+- Buying: "17. References will matter more than logo slides."
+- Software, services and pricing: "3. AI firms that bill by the day will have to explain why."
+- Software, services and pricing: "4. Paying to have your problem diagnosed will start to feel strange."
+- Buying: "7. Legal will ask where the code lives before procurement asks the price."
+- Buying: "8. “Who runs this after you leave?” will open every pitch."
+- Enterprise adoption: "15. Data location will decide deals in regulated industries."
+- Agents: "16. Payments and customer emails will keep a person in the loop."
+- Software, services and pricing: "18. Partners will be paid on the department's results."
+- Software, services and pricing: "22. Unused AI licenses will get cut at renewal."
+- Enterprise adoption: "1. The AI strategy deck will lose its budget line."
+- Enterprise adoption: "2. Pilots will need a go-live date before they get approved."
+- Enterprise adoption: "9. Monthly run cost will sit in the business case."
+- Agents: "10. Spend limits will be set before go-live."
+- Software, services and pricing: "11. In-house teams will build the simple tools."
+- Agents: "12. Every agent will have one named owner."
+- Agents: "13. Internal audit will ask for agent logs."
+- Security: "14. The CISO will join the first meeting."
+- Software, services and pricing: "19. Two embedded engineers will beat a 40-person team."
+- Software, services and pricing: "20. Handover will become a line item."
+- Enterprise adoption: "21. AI updates will move from the IT slot to the operating review."
+- Enterprise adoption: "23. The first AI project will be the boring one."
+- Enterprise adoption: "24. Rollout will get its own budget."
+
+From https://x.com/mardehaym/status/2135321963124150662 (2026-12-22, 30K X views):
+
+- Enterprise adoption: "In 2027 the biggest advantage in mid-market companies will be the shift from buying AI seats to owning an internal AI harness."
+
+From https://x.com/mardehaym/status/2135087408278602039 (2026-12-21, 20K X views):
+
+- Agents: "2027 prediction: half the mid-market companies that deployed AI agents in 2026 will rip them out or rebuild them within 12 months."

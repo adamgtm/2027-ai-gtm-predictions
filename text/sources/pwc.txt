@@ -1,0 +1,44 @@
+# PwC
+
+Analyst. 2K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"AI’s next workforce surprise: Companies increase headcount" "you can’t cut your way to growth" https://www.pwc.com/us/en/services/ai/ai-predictions.html
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "Agents are making it friction-free for them to send out a tidal wave of price and product comparisons and service questions." https://www.pwc.com/us/en/services/ai/ai-predictions.html
+- Fewer seats and logins: agrees. "Employees access them, often without even knowing it, through agents." https://www.pwc.com/us/en/services/ai/ai-predictions.html
+- Companies own their AI: agrees. "small language models that you own, customize, and run where you choose" https://www.pwc.com/us/en/services/ai/ai-predictions.html
+- Smaller teams: disagrees. "Companies increase headcount" https://www.pwc.com/us/en/services/ai/ai-predictions.html
+
+## Every prediction I collected (14)
+
+From https://www.pwc.com/us/en/services/ai/ai-predictions.html (2026-12-03, 2K X views):
+
+- Jobs and economy: "AI’s next workforce surprise: Companies increase headcount"
+- GTM tools: "Enterprise apps are growing in value, as sources of AI data and governance. But they’re turning “invisible.” Employees access them, often without even knowing it, through agents."
+- Customer service: "Agents are making it friction-free for them to send out a tidal wave of price and product comparisons and service questions. Human associates can’t address this kind of volume. You’ll need agents of your own to provide customized answers, prices, and service."
+- Data and context: "The rise of small models, along with the need to securely and cost-effectively use frontier ones, should spur companies to evolve their architecture for AI. That means (among other upgrades) an “intelligence layer,” so agents draw on your data and expertise to meet your needs, and an “enterprise harness” to help keep your AI under your control."
+- Buying: "Agents are making it friction-free for them to send out a tidal wave of price and product comparisons and service questions."
+- Agents: "Agents on all sides: Customers, vendors, and allies speed up your AI adoption"
+- AI money: "As AI volume grows faster than prices fall, many companies will need to bring AI spend down."
+- Policy: "AI value outweighs AI fears, even as risks grow"
+- Enterprise adoption: "“Boring” AI transforms operations and poses an insider threat"
+
+From https://www.inc.com/tomas-gorny/pwc-2027-ai-hiring-report/91451519 (2026-12-15, 2K X views):
+
+- Roles and teams: "To meet the new demand that AI makes possible, we could see a surge of hiring centered on recent college graduates who live and breathe AI and aren’t locked into old ways of doing things" (reported by someone else)
+
+From https://advertising.roku.com/learn/resources/watch-rokus-2027-predictions-the-year-ahead-in-streaming (2026-12-07):
+
+- Ads and media: "ad revenue is going to drive most of the revenue growth in premium content over the next, you know, certainly 5 to 10 years." (reported by someone else)
+
+From https://www.pwc.com/us/en/industries/tmt/library/technology-deals-outlook.html (2026-12-15):
+
+- AI money: "Technology M&A heading into 2027 will remain selective."
+- AI money: "The next group of frontier AI listings could establish public benchmarks for businesses that have largely been valued in private markets."
+- Security: "84% Of surveyed security and finance leaders expect cybersecurity budgets to increase over the next 12 months as AI reshapes security priorities."

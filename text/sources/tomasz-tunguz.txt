@@ -1,0 +1,85 @@
+# Tomasz Tunguz
+
+Theory Ventures. Investor. 64K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Agentic commerce reaches 30% of ecommerce volume by value." https://tomtunguz.com/2027-predictions/
+
+## Where they stand on the shared predictions
+
+- Agents become buyers: agrees. "Agentic commerce reaches 30% of ecommerce volume by value." https://tomtunguz.com/2027-predictions/
+- More cyberattacks: agrees. "Security becomes the largest line item in the AI budget, as every major company is hacked." https://tomtunguz.com/2027-predictions/
+- Companies own their AI: agrees. "Corporate AI sovereignty becomes the hottest enterprise trend of 2027." https://tomtunguz.com/2027-predictions/
+- Vendor shakeout: agrees. "Venture-backed tech M&A finishes 2027 above $400b." https://tomtunguz.com/2027-predictions/
+- Buying over building: agrees. "That is why applications may resurge in 2027. Packaged AI SaaS secures one codebase once & spreads the bill across 10,000 customers." https://x.com/ttunguz/status/2135037308881731806
+
+## Every prediction I collected (34)
+
+From https://tomtunguz.com/2027-predictions/ (2026-12-01, 64K X views, 33 LinkedIn likes):
+
+- AI shopping: "Agentic commerce reaches 30% of ecommerce volume by value."
+- Ads and media: "AI advertising captures 10% of search ad revenue."
+- Data and context: "Corporate AI sovereignty becomes the hottest enterprise trend of 2027."
+- Compute and energy: "GPU prices double from their 2026 average."
+- Data and context: "The distrust now extends to zero-data-retention promises from closed-model vendors, so local & encrypted inference become the default for the most sensitive work."
+- Security: "Security becomes the largest line item in the AI budget, as every major company is hacked."
+- Security: "Enterprise spending on security tokens overtakes coding-agent tokens by Q4."
+- AI money: "Venture-backed tech M&A finishes 2027 above $400b."
+- Compute and energy: "Nvidia’s share of new AI GPU revenue falls to 50%."
+- AI models: "US open-source models begin to exceed Chinese open-source models."
+- Consumer AI: "Phones run a Claude Fable 5.2 class model locally by December."
+- Compute and energy: "New US data-center permits fall to zero in 2027."
+- AI models: "Google ends 2027 as the leading AI lab."
+- Policy: "American sentiment toward AI turns as the first breakout AI consumer applications succeed."
+- AI models: "Google pushes further into open-source tuning, & open token routers show Google models carrying the largest share of tokens by December."
+
+From https://x.com/ttunguz/status/2135037308881731806 (2026-12-21, 29K X views):
+
+- Software, services and pricing: "That is why applications may resurge in 2027. Packaged AI SaaS secures one codebase once & spreads the bill across 10,000 customers."
+
+From https://www.linkedin.com/posts/tomasztunguz_by-the-end-of-2027-fable-class-models-will-activity-7538363228095987712-Hbm- (2026-12-14, 12K X views, 71 LinkedIn likes):
+
+- Science and robots: "By the end of 2027, Fable-class models will run on your phone."
+
+From https://www.linkedin.com/posts/tomasztunguz_the-essential-ingredient-to-ai-has-more-than-activity-7523449578008846336-438_ (2026-11-03, 12K X views, 33 LinkedIn likes):
+
+- Compute and energy: "In 2027, the winners will be the labs that match the duration of their customers' contracts to the duration of their compute."
+
+From https://tomtunguz.com/watts-in-store-for-2027-inference/ (2026-11-04, 6K X views, 55 LinkedIn likes):
+
+- Compute and energy: "There will consistently be an active ceiling on energized compute, which will keep structural upward pressure on GPU prices per hour."
+- Software development: "Fifth, the economics of vibe-coding face a reality check."
+- Compute and energy: "The ceiling for AI in 2027 is about 80gw : doubling all the compute built in the history of the country in twelve months."
+- Compute and energy: "Second, latency becomes the release valve for too much demand."
+- Agents: "Fourth, the harness becomes critical to deliver state-of-the-art performance on limited GPU availability."
+- Compute and energy: "In 2027, AI’s constraint will be access to powered GPUs."
+- Compute and energy: "Today’s 38gw fleet earns about $140b, while the 43gw to be added in 2027 will run on chips that are 3-5x more powerful & should deliver an annualized earnings capability of about $350b, for a total of nearly $500b."
+- AI models: "Third, limitations in compute availability will encourage algorithmic innovation."
+
+From https://app.sandhill.io/posts/2027-predictions (2026-12-01):
+
+- AI shopping: "agentic commerce reaching 30% of ecommerce volume" (reported by someone else)
+
+From https://insights.euclid.vc/p/the-gang-predicts-2027 (2026-12-17):
+
+- AI shopping: "Tomasz Tunguz says agents will handle 30% of e-commerce by value in 2027. Omar thinks that's off by "orders of magnitude."" (reported by someone else)
+
+From https://www.openx.social/articles/tomasz-tunguz-makes-12-forecasts-for-2027 (2026-12-01):
+
+- Ads and media: "AI advertising could reach 10% of search ad revenue" (reported by someone else)
+- AI shopping: "agentic shopping reaching 30% of ecommerce value" (reported by someone else)
+- Enterprise adoption: "enterprise security-token spending will overtake coding-agent spending by Q4" (reported by someone else)
+- AI money: "more than $400 billion in venture-backed tech acquisitions" (reported by someone else)
+- Policy: "no new US data-center permits in 2027" (reported by someone else)
+- AI models: "US open-source models surpassing Chinese rivals" (reported by someone else)
+
+## Who replied to or shared Tomasz Tunguz (5)
+
+- Claire Vo (ChatPRD founder, podcast host), replied: "if i build it myself i only have the risk surface area of the features i need - not what 10000 other customers need" https://x.com/clairevo/status/2135094985808863723
+- Marc Benioff (Salesforce CEO), replied: "PQC enabled platforms will help protect customers" https://x.com/Benioff/status/2135164355042021779
+- Aileen Lee (Cowboy Ventures founder), agrees: "We are not prepared." https://x.com/aileenlee/status/2128228469234717150
+- Soren Larson (Applied cybernetics, aivc), disagrees: "sovereigntymaxxing may be politically hot but i think it will disappoint" https://x.com/hypersoren/status/2128878957726663161
+- Samar Merchant-Birwadker (Founder and growth investor), disagrees: "doesn't happen while the biggest store in ecommerce is blocking Muse" https://x.com/samar/status/2127938506949607476

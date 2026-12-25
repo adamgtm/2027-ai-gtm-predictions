@@ -1,0 +1,39 @@
+# Peter Diamandis
+
+Moonshots. Builder. 40K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"I expect the frequency of cyberattacks to at least triple in 2027, and that's no joke." "Every increase in autonomous intelligence creates an urgent need for better autonomous defenses." https://x.com/PeterDiamandis/status/2134778512926027832
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "I expect the frequency of cyberattacks to at least triple in 2027, and that's no joke." https://x.com/PeterDiamandis/status/2134778512926027832
+
+## Every prediction I collected (9)
+
+From https://x.com/PeterDiamandis/status/2131465799999123850 (2026-12-11, 5.2M X views):
+
+- Jobs and economy: "I think 2027 could be one of the most consequential inflection years in human history. What's extraordinary is that you don't need to be running a trillion-dollar company to participate in the discoveries and businesses emerging from it."
+
+From https://x.com/PeterDiamandis/status/2135714727330230426 (2026-12-23, 46K X views):
+
+- Agents: "An autonomous AI will be given $1,000 in starting capital and generate a 100x return, excluding inference costs."
+
+From https://x.com/PeterDiamandis/status/2134778512926027832 (2026-12-20, 40K X views):
+
+- Security: "I expect the frequency of cyberattacks to at least triple in 2027, and that's no joke."
+
+From https://podcasts.whipscribe.com/moonshots-with-peter-diamandis/2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bitcoin-hits (2026-12-17, 29K X views, 9 LinkedIn likes):
+
+- AI money: "we're going to see an AI frontier model acting autonomously, verified publicly, will generate 100x return on an investment. So if it starts with $1,000, it'll make $100,000." (reported by someone else)
+- Security: "cyber attacks triple in 2027." (reported by someone else)
+- Consumer AI: "I think we're going to see the first blockbuster full AI generated movie that hits a hundred million in total revenue." (reported by someone else)
+- Science and robots: "hits a cadence at the end of the year of two Starship flights per year, fully caught and turned around." (reported by someone else)
+
+From https://www.kazuha.ai/sources/moonshots-with-peter-diamandis/posts/2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bitcoin-hits (2026-12-17):
+
+- AI models: "Peter predicted that a U.S. open-weight AI model would rank number one globally in 2027, citing expected investment and policy support for U.S. open-weight models." (reported by someone else)
+- Security: "Peter forecast that cyberattacks would triple in 2027 versus Q4 2026, using weekly attacks per organization as a proposed yardstick." (reported by someone else)

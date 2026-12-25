@@ -1,0 +1,30 @@
+# Jason Calacanis
+
+This Week in Startups host. Investor. 364K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"2027: $ANT is going to launch email, slack and Windows/MacOS competitor next -- that order." https://x.com/Jason/status/2130378611630957054
+
+## Where they stand on the shared predictions
+
+- More competition: agrees. "2027: $ANT is going to launch email, slack and Windows/MacOS competitor next -- that order." https://x.com/Jason/status/2130378611630957054
+
+## Every prediction I collected (3)
+
+From https://x.com/Jason/status/2130378611630957054 (2026-12-08, 364K X views):
+
+- Software, services and pricing: "2027: $ANT is going to launch email, slack and Windows/MacOS competitor next -- that order."
+
+From https://x.com/Jason/status/2131901373645988298 (2026-12-12, 191K X views):
+
+- Jobs and economy: "We didn’t see white-collar jobs collapse in the first two years of actually usable AI. This was surprising. Heck, some companies started hiring more AI-first employees! The jury is still out, and my bet is on “static team size” at large companies."
+- Jobs and economy: "Given how many firms have perfected (or are about to perfect) autonomous driving, we will see significant job losses for both drivers and couriers in 2027."
+
+## Who replied to or shared Jason Calacanis (3)
+
+- Robert Scoble, replied: "On the other hand cities that turn them on will gain major benefits as “cities of the future.”" https://x.com/Scobleizer/status/2131938180635197745
+- Whole Mars Catalog, disagrees: "Companies like Uber are hoping self-driving will be banned, but it won’t." https://x.com/wholemars/status/2131903777955631542
+- Ryan Petty (Florida Board of Education chair), disagrees: "If self-driving cars are unsafe, show the crash data. If they aren't, a ban protects a business model, not people." https://x.com/rpetty/status/2132642268599189871

@@ -1,0 +1,37 @@
+# Shimmy Savitsky
+
+Camber sales leader. GTM operator. 45K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Half of the AI SDR startups are gone or have pivoted by December." https://x.com/shimster96/status/2130499401181188310
+
+## Where they stand on the shared predictions
+
+- Vendor shakeout: agrees. "Half of the AI SDR startups are gone or have pivoted by December." https://x.com/shimster96/status/2130499401181188310
+- Brand matters more: agrees. "Cold calling becomes the best channel again. Everyone's inbox is overrun with AI slop emails, so having true skills and a real voice will be a great help." https://x.com/shimster96/status/2130499401181188310
+- Fewer seats and logins: agrees. "Per seat pricing starts breaking down because, frankly, you can do the work of several seats with one agent, so the math does itself." https://x.com/shimster96/status/2130499401181188310
+
+## Every prediction I collected (8)
+
+From https://x.com/shimster96/status/2130499401181188310 (2026-12-09, 45K X views):
+
+- Sales: "Half of the AI SDR startups are gone or have pivoted by December. I've yet to meet an AI SDR that can truly book a meeting."
+- Sales: "Cold calling becomes the best channel again. Everyone's inbox is overrun with AI slop emails, so having true skills and a real voice will be a great help."
+- Buying: "Buyers will ask Claude about you before they take a call, and that will likely have even more of an impact on your close rate than any sexy sales motion."
+- Buying: ""We'll just build it ourselves" becomes the most common objection to any type of point solution. I saw a post about one buyer who threw this at Salesforce at renewal time and was able to cut their bill in half."
+- Software, services and pricing: "Per seat pricing starts breaking down because, frankly, you can do the work of several seats with one agent, so the math does itself."
+- Roles and teams: "Hiring a junior rep or an SDR will almost certainly come down to how they do on a live mock cold call or discovery call. Everyone is using AI at every stage of the hiring process, so true cold hard skills will be more important than ever."
+- Marketing and brand: "Dinners and gifts will get more budget than sequencing tools. IRL to the moon."
+- Roles and teams: "Managers who can't run their team on AI will get replaced by player-coaches who can. I'd much rather load up my best rep and let him use AI to help manage and coach the team than pay for a bloated middle manager for no reason."
+
+## Who replied to or shared Shimmy Savitsky (2)
+
+- Morgan J Ingram (Sales trainer), replied: "AI SDR has been COOKED." https://x.com/morganjingram/status/2130741431346339842
+- Frank Sondors (Salesforge and Calendio CEO), replied: "Cold calling never left. People just got scared of the phone" https://x.com/franksondors/status/2130637354327249352
+
+## Who Shimmy Savitsky replied to or shared (1)
+
+- To Mike Yerke, agrees: "we chose the one with open MCP access and month-to-month terms" https://x.com/shimster96/status/2133995712463700042

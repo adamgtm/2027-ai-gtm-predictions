@@ -1,0 +1,31 @@
+# Aaron Levie
+
+Box CEO. Builder. 138K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"This is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be." https://x.com/levie/status/2134492217263935788
+
+## Every prediction I collected (2)
+
+From https://x.com/levie/status/2134492217263935788 (2026-12-20, 138K X views):
+
+- Enterprise adoption: "This is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be. Going to be wild next few years."
+
+From https://x.com/levie/status/2135395649890009359 (2026-12-22, 125K X views):
+
+- Software development: "It used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. We’re not fully there yet, but we’re entering a window where this will no longer be a meaningful bottleneck in producing value going forward."
+
+## Who replied to or shared Aaron Levie (4)
+
+- David Cancel (Serial entrepreneur, investor), agrees: "Drop an AI agent onto a workflow that already spans departments and you just get faster bottlenecks." https://x.com/dcancel/status/2135420348761874648
+- michiko, replied: "The 10-20x gap is mostly an ownership problem." https://x.com/michikotech/status/2134528636061622511
+- jascha kaykas-wolff (Visiting Media CEO), replied: "Even when drafting gets cheap, product and pricing decisions stay just as hard." https://x.com/kaykas/status/2135485760740745641
+- Farzad, agrees: "Innovator's Dilemma at scale." https://x.com/farzyness/status/2134493792891732286
+
+## Who Aaron Levie replied to or shared (2)
+
+- To Boris Cherny, agrees: "The limiter on generating value from software will no longer be how fast you can code it" https://x.com/levie/status/2135395649890009359
+- To Nader Dabit, replied: "we’re clearly moving to yet another era of AI agents in our work" https://x.com/levie/status/2123278949749059756

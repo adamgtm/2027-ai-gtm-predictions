@@ -1,0 +1,29 @@
+# OnlyCFO
+
+Newsletter for software CFOs. Analyst. 21K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"I am predicting most companies will have higher than forecasted churn and lower sales." https://www.onlycfo.io/p/your-2027-gtm-budget-is-wrong
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "A smaller number of better-performing reps is key to that" https://www.onlycfo.io/p/your-2027-gtm-budget-is-wrong
+- Brand matters more: agrees. "Word of mouth has always been important, but its importance is increasing a lot in the AI world." https://www.onlycfo.io/p/your-2027-gtm-budget-is-wrong
+- Vendor shakeout: agrees. "AI is removing so much of the friction and creating a ton of alternatives. Mediocre products won’t survive." https://www.onlycfo.io/p/your-2027-gtm-budget-is-wrong
+
+## Every prediction I collected (6)
+
+From https://x.com/OnlyCFO/status/2135755836308017485 (2026-12-23, 21K X views):
+
+- Software, services and pricing: "Not sure how SaaSpocalypse plays out, but I am fairly confident on: 1. Pricing power gets crushed as competition explodes 2. So gross margins fall 3. And customer lifetime drops as friction goes to zero"
+
+From https://www.onlycfo.io/p/your-2027-gtm-budget-is-wrong (2026-12-23):
+
+- Software, services and pricing: "CAC payback should be a key metric for every company in 2027. Churn is going to increase, contract durations are decreasing, gross margins are going to get squeezed"
+- Roles and teams: "The Account Executive (AE) role is not dead, but mediocre AEs are cooked (as the kids say) in 2027."
+- Marketing and brand: "I think 2027 will be the year of marketing. Product needs to be great and you still need great sales reps (point #6), but better marketing will be critical in getting buyers’ attention."
+- Software, services and pricing: "There was already a shift toward shorter-term contracts in 2026. This will accelerate in 2027."
+- Software, services and pricing: "Mediocrity is the actual thing that AI is killing. AI is removing so much of the friction and creating a ton of alternatives. Mediocre products won’t survive."

@@ -1,0 +1,26 @@
+# Tejas Manohar
+
+Hightouch cofounder and co-CEO. Builder. 882 X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"But in the long term, what will really differentiate brands is strategy, taste, and creative thinking." https://content.martechday.com/martech-for-2027.pdf
+
+## Where they stand on the shared predictions
+
+- Brand matters more: agrees. "But in the long term, what will really differentiate brands is strategy, taste, and creative thinking." https://content.martechday.com/martech-for-2027.pdf
+
+## Every prediction I collected (4)
+
+From https://content.martechday.com/martech-for-2027.pdf (2026-12-01, 882 X views):
+
+- GTM tools: "I think we’re just about to see that in marketing, given where model capabilities are, with all these harness companies, Hightouch being one of them, and I’d like to think the leading one."
+- Marketing and brand: "If we had a stat on how many times a brand guidelines document is read and how important it is, it should go straight up and to the right in 2026 and 2027."
+- GTM tools: "The CDP turns from a tool that was once bought for user experience reasons (“Which tool can my marketing team adopt?”) into a question of which tool has the best infrastructure: which one will truly understand my data, provide that infrastructure to agents over MCP, and give me agents to help me use this customer data, rather than just providing UIs."
+- Data and context: "The second thing we believe is that this whole debate is a little silly, because there isn’t going to be one system where you own your context. It’s going to be multiple systems."
+
+## Who Tejas Manohar replied to or shared (1)
+
+- To Scott Brinker, replied: "The number one thing people underestimated about AI was change management." https://www.linkedin.com/posts/tejasmanohar_the-number-one-thing-people-underestimated-activity-7533592922253049856-o09w

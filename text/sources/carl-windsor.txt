@@ -1,0 +1,27 @@
+# Carl Windsor
+
+Fortinet security chief. Builder. 309 LinkedIn likes on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"AI-driven deepfake identity fraud goes industrial" https://www.fortinet.com/blog/ciso-collective/2027-ciso-predictions-and-threat-horizon
+
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "We expect many critical incidents to be caused by well-meaning but runaway agents" https://www.fortinet.com/blog/ciso-collective/2027-ciso-predictions-and-threat-horizon
+
+## Every prediction I collected (9)
+
+From https://www.fortinet.com/blog/ciso-collective/2027-ciso-predictions-and-threat-horizon (2026-11-30, 309 LinkedIn likes):
+
+- Agents: "The agent becomes an insider risk"
+- Security: "We expect many critical incidents to be caused by well-meaning but runaway agents, and attackers to use these same techniques to mask their own activity by unleashing the chaos monkeys to divert attention while they achieve their goals unscrutinized."
+- Security: "Poisoning the agent supply chain"
+- Security: "Expect the frequency of these major issues in critical open-source libraries to continue to increase into 2027 and beyond. Also, we appear to have been relatively unscathed so far but expect a major exploitation to occur through one of these critical open-source modules, and potentially one of the lesser-known foundational libraries that is part of every Linux operating system (maintained by a random person in Nebraska)."
+- Security: "The patch window collapses below ability to remediate"
+- Security: "AI-driven deepfake identity fraud goes industrial"
+- Security: "Fortinet expects simple tricks like offering gift cards to click links to become more effective, but threat actors are also shifting to offering employees a cut of any ransom payment that might occur."
+- Security: "Realistic migration for large enterprises is measured in years, which means 2027 is when inventory gaps will become visible to auditors and customers."
+- Roles and teams: "There is a risk we will lose the junior talent pipeline and building teams that can’t oversee or validate the AI doing the work."
