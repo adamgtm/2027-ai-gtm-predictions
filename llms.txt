@@ -32,12 +32,12 @@ From Adam's GTM Report, https://adamgtm.com/2027/. 160 well-known sources and th
 
 ## Good places to start
 
-Where they disagree most, by number of sources who disagree:
+Where they disagree most, by number of sources who disagree, and which group each one is in:
 
-- Buying over building: 10 agree, 6 disagree (Mike Yerke, Clay’s 33 voices, Sangram Vajre, Jacob Eiting, James May, Nicolas Bustamante)
-- Smaller teams: 26 agree, 5 disagree (Kevin Indig, PwC, BCG, Matt Curl, Kristen Habacht)
-- Teams of agents: 12 agree, 2 disagree (Insight Partners, Forrester)
-- Agents become buyers: 38 agree, 2 disagree (Kevin Indig, Scott Galloway)
+- Buying over building: 10 agree, 6 disagree (3 GTM operators: Mike Yerke, Clay’s 33 voices, Sangram Vajre; 3 builders: Jacob Eiting, James May, Nicolas Bustamante)
+- Smaller teams: 26 agree, 5 disagree (3 GTM operators: Kevin Indig, Matt Curl, Kristen Habacht; 2 analysts: PwC, BCG)
+- Teams of agents: 12 agree, 2 disagree (1 investor: Insight Partners; 1 analyst: Forrester)
+- Agents become buyers: 38 agree, 2 disagree (1 GTM operator: Kevin Indig; 1 analyst: Scott Galloway)
 
 Where investors and GTM operators differ most:
 
