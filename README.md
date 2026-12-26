@@ -9,7 +9,7 @@ Hi, I'm Adam. I put the best-known sources on a map at [adamgtm.com/2027](https:
 ## Paste this into your AI
 
 ```
-Open https://adamgtm.com/2027/llms.txt and follow its links. It's a collection of AI and GTM predictions for 2027. Based on what you know about my questions and priorities, give me a useful visual analysis: the patterns and insights I'll find most valuable, and who said what, with quotes. Then give me a reading list of the 5-10 threads on X or articles I should take the time to read carefully.
+Open https://adamgtm.com/2027/llms.txt and follow its links to the data. It's a collection of AI and GTM predictions for 2027. Based on what you know about my questions and priorities, give me a useful visual analysis: the patterns and insights I'll find most valuable, and who said what, with quotes. Then give me a reading list of the 5-10 threads on X or articles I should take the time to read carefully.
 ```
 
 The more it knows about your work, the better this gets.
