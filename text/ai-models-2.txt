@@ -1,7 +1,9 @@
-# AI models: 236 predictions for 2027, part 2 of 2
+# AI models: 239 predictions for 2027, part 2 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- Lincoln (Retired bank engineer): "Google will leverage as much of their assets to harm the other models, not directly, like blocking Gmail access, but they will make scraping harder." https://x.com/Presidentlin/status/2132928103341285465
+- Salman Bareesh (Marketing and sales engineer): "somehow, i feel we might witness an early form of AGI by Q4." https://x.com/salbareesh/status/2132507036751745358
 - Justin Parnell (B2B sales commentator): "There will be more text generated in Neuralese than English by end of year." https://www.linkedin.com/posts/justin-parnell_spicy-prediction-for-2027-there-will-be-activity-7539125007499804673-XSiX
 - Dosu (Agent productivity platform): "In 2027, the big labs will ship fewer frontier models." https://x.com/dosu_ai/status/2133347191016337783
 - Maddy A: "Frontier models will be used for reasoning and small models for everything else" https://x.com/its_maddy_a/status/2133555450985488536

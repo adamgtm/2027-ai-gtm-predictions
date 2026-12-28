@@ -27,7 +27,7 @@ The more it knows about your work, the better this gets.
 |---|---|
 | [llms.txt](llms.txt) | Start here. How to answer, numbers for charts, what's worth reading, and a link to every other file |
 | [text/reading-list.txt](text/reading-list.txt) | 62 pieces worth reading in full, with quotes from each |
-| [text/sources.txt](text/sources.txt), [part 2](text/sources-2.txt) | What the 160 sources on the map said, by shared prediction |
+| [text/sources.txt](text/sources.txt), [part 2](text/sources-2.txt) | What the 161 sources on the map said, by shared prediction |
 | [text/sources/](text/sources) | One file per source: everything they predicted, and who answered them |
 | [text/replies.txt](text/replies.txt) | Who replied to whom, in three parts |
 | [text/](text) | Every prediction, by topic |

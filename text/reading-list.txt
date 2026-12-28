@@ -1,4 +1,4 @@
-# 62 pieces worth reading in full, with what's in each
+# 63 pieces worth reading in full, with what's in each
 
 Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
@@ -133,6 +133,15 @@ Aaron Levie (Box CEO), X post, 2026-12-20, 138K X views. https://x.com/levie/sta
 Topics: Enterprise adoption. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/aaron-levie.txt
 
 - "This is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be. Going to be wild next few years."
+
+## 19 AI predictions for 2027, from custom software to private equity
+
+Dustin Pulver (Mixture of Experts cofounder), X post, 2026-12-27, 469K X views. https://x.com/PulverDustin/status/2137224081921417607
+Topics: Software, services and pricing; Enterprise adoption; Data and context; AI money. Agrees: Fewer seats and logins. Disagrees: Buying over building. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dustin-pulver.txt
+
+- "AI isn’t the bubble. The trillion-dollar SaaS ecosystem built on the scarcity of software engineering is."
+- "The VC-backed SaaS pyramid scheme will begin to unravel. Raising increasingly large rounds on the back of increasingly little value is not sustainable when execution is a commodity."
+- And 18 more.
 
 ## A public bet on marketing spend
 

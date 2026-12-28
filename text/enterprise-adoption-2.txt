@@ -1,7 +1,9 @@
-# Enterprise adoption: 364 predictions for 2027, part 2 of 2
+# Enterprise adoption: 367 predictions for 2027, part 2 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- Shobha Srinivasa; Yoav Abrahami; Oleg Koverznev; Paddy Byers (panel) (Panel from Salesforce, Wix Enterprise, JetBrains, Ably): "Automating a broken process with AI agents makes it fail faster, so the panel expects 2027's gains to go to companies that redesign their processes around agents." (reported by someone else) https://ably.com/blog/ai-engineering-challenges
+- Tom Shea (Chief executive officer, OneStream): "CFOs will start measuring AI in margin and cash." (reported by someone else) https://solutionsreview.com/enterprise-resource-planning/worktech-predictions-from-industry-experts-for-2027/
 - World Economic Forum (International economic forum): "AI is emerging as the biggest force for businesses, with six in 10 employers expecting it to affect their organisation’s growth by 2032. They also anticipate some form of workplace AI deployment across 79 percent of job roles." (reported by someone else) https://theprint.in/tech/ais-net-effect-on-jobs-will-be-close-to-zero-but-few-options-for-displaced-workers-wef-report/3116897/
 - Erik Lidman (Chief executive officer, Aimplan): "3/ Forecast accuracy becomes a public score." https://www.linkedin.com/posts/eriklidman_my-predictions-for-fpa-in-2027-1-nobody-activity-7539314154021556224-peCz
 - Al Smallwood (Builds AI agents for equity research, Primer): "Multiplayer AI will replace single-player chat inside serious investment firms." https://x.com/SmallwoodAl_/status/2130267899025842411

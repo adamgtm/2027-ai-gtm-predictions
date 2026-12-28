@@ -1,7 +1,9 @@
-# Software, services and pricing: 497 predictions for 2027, part 3 of 3
+# Software, services and pricing: 502 predictions for 2027, part 3 of 3
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- Reinhold Schilling (Pharmacovigilance head and trainer): "2. Zero-touch PV stays a myth. The per-case price model breaks anyway." https://www.linkedin.com/posts/reinhold-schilling-8b29877b_5-calls-activity-7538322283581542400-aNMJ
+- Melissa Telsrow (Growth advisor): "Specialists will be stronger together Competing in 2027 takes real technical depth in AEO, chat automation, local listings, and creative. We're seeing more agency collaboration than ever, with agencies treating each other as partners and asking how they can better support clients together. When specialists go deep in their niche and come together around a client's goals, everyone gets stronger, and so does the work. In a sea of AI-generated proposals, the experts who stand out will be those with a genuine point of view." https://www.linkedin.com/posts/melissatelsrow_2027-pr-marketing-predictions-activity-7539702416204533760-MMiQ
 - Alexander Opalic (Developer, speaker and blogger): "5. SaaS tools built for a pre-AI world stop making sense." https://www.linkedin.com/posts/alexander-opalic-55464a169_my-5-predictions-for-software-and-ai-in-2027-activity-7535777144287723521-qr4i
 - Rahul (AI content creator): "pay-per-use will beat monthly plans" https://x.com/sairahul1/status/2132849876744675729
 - Rahul (AI content creator): "cloning a product will impress nobody" https://x.com/sairahul1/status/2132849876744675729

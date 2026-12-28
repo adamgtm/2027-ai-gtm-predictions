@@ -1,4 +1,4 @@
-# AI models: 236 predictions for 2027, part 1 of 2
+# AI models: 239 predictions for 2027, part 1 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-models-2.txt
 
@@ -35,6 +35,9 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Gartner: "Gartner expects this shift toward specialization to accelerate, predicting that by 2027, organizations will use small, task-specific models at least three times as much as general-purpose LLMs." https://www.aihr.com/blog/hr-trends/
 - Peter Diamandis (Moonshots): "Peter predicted that a U.S. open-weight AI model would rank number one globally in 2027, citing expected investment and policy support for U.S. open-weight models." (reported by someone else) https://www.kazuha.ai/sources/moonshots-with-peter-diamandis/posts/2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bitcoin-hits
 - Mustafa Suleyman (Microsoft AI CEO): "within 12 to 18 months, quote, I think we're going to have human-level performance on most, if not all, professional tasks." (reported by someone else) https://www.youtube.com/watch?v=buOTDWCIoQg
+- Dustin Pulver (Mixture of Experts cofounder): "The Messiah will not arrive. Neither recursive self-improvement nor superintelligence will materialize by EOY." https://x.com/PulverDustin/status/2137224081921417607
+- Dustin Pulver (Mixture of Experts cofounder): "In 2026, AI solved execution. In 2027, it will master problem-solving and taste." https://x.com/PulverDustin/status/2137224081921417607
+- Dustin Pulver (Mixture of Experts cofounder): "Open source will unfortunately lose ground, both at the model and harness level." https://x.com/PulverDustin/status/2137224081921417607
 - Gavin Baker (Atreides managing partner): "Competitive intensity at the frontier going to be much higher in 2027 vs. 2026." https://x.com/GavinSBaker/status/2133183651131117806
 - Christoph Janz (Point Nine managing partner): "I see no signs of this slowing down. If anything it's speeding up, as the frontier labs are all figuring out recursive self-improvement. So 2027 will be even crazier." https://www.linkedin.com/posts/christophjanz_a-few-observations-as-we-head-into-2027-activity-7541147040433754112--vqi
 - Patrick Salyer (Mayfield partner): "6. Open Source Gets Good Enough" https://www.linkedin.com/posts/patricksalyer_2027-predictions-ai-app-technology-trends-activity-7539411799675351043-glxN
@@ -204,5 +207,3 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - ʀᴀᴍ (Technology commentator): "Frontier-level AI runs locally on phones by the end of 2027." https://x.com/ramdevkar07/status/2129909227720454279
 - ʀᴀᴍ (Technology commentator): "Models collapse faster as public internet data shrinks and private business data stays hard to access." https://x.com/ramdevkar07/status/2129909227720454279
 - Ilman Shazhaev (Founder and CEO, Dizzaract): "Other Gulf governments will ask for the same terms: frontier models, hosted locally, with the state keeping the intellectual property. Each of them will need enough inference capacity at home to serve those agents." https://x.com/shzhv13/status/2127770148756971683
-- Lincoln (Retired bank engineer): "Google will leverage as much of their assets to harm the other models, not directly, like blocking Gmail access, but they will make scraping harder." https://x.com/Presidentlin/status/2132928103341285465
-- Salman Bareesh (Marketing and sales engineer): "somehow, i feel we might witness an early form of AGI by Q4." https://x.com/salbareesh/status/2132507036751745358

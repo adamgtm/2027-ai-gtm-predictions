@@ -1,6 +1,20 @@
 # Who replied to whom, part 3 of 3
 
-313 replies, quote posts and shares, grouped by the source they answer. These people really answered each other, or shared the other's post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+319 replies, quote posts and shares, grouped by the source they answer. These people really answered each other, or shared the other's post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+## To Steven Wolfe Pereira (Alpha founder and CEO)
+
+Steven Wolfe Pereira said: "A major payments platform processes more than $1 billion in purchases initiated by AI agents." https://www.linkedin.com/posts/wolfepereira_predictions-aigovernance-activity-7539448067218112512-3-hZ
+
+- Jean Gerard de Rubens (Founder, CEO/CTO at CogNEXUS Labs): "Cyber insurers reshaped how companies adopted MFA and endpoint controls far quicker than voluntary guidance ever did." https://www.linkedin.com/feed/update/urn:li:ugcPost:7539448066677059585?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7539448066677059585%2C7540172002431758336%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540172002431758336%2Curn%3Ali%3AugcPost%3A7539448066677059585%29
+- Joe Kennedy (Fractional CEO and CIO): "Most governance I've seen is a checklist so the audit looks clean and it never asks if the inputs are any good" https://www.linkedin.com/feed/update/urn:li:ugcPost:7539448066677059585?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7539448066677059585%2C7539785330321960960%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539785330321960960%2Curn%3Ali%3AugcPost%3A7539448066677059585%29
+
+## To Nick Velkovski (HeyReach cofounder and CEO)
+
+Nick Velkovski said: "Agencies win SMB GTM. One good agency beats 5 in-house juniors" https://x.com/nickvelkovski/status/2132534228269322735
+
+- Jason Lemkin (SaaStr): "It's what the agents "think" and recommend They may not be "right" but this is about what they pick Vs humans" https://x.com/jasonlk/status/2135021075255930985
+- Hlib Storchak (disagrees): "I think that signal based outbound will die in 2027" https://x.com/hlibdoesgtm/status/2127413861196124215
 
 ## To Emily Kramer (MKT1 cofounder)
 

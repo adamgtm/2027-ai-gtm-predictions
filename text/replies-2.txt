@@ -1,6 +1,6 @@
 # Who replied to whom, part 2 of 3
 
-313 replies, quote posts and shares, grouped by the source they answer. These people really answered each other, or shared the other's post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies-3.txt
+319 replies, quote posts and shares, grouped by the source they answer. These people really answered each other, or shared the other's post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies-3.txt
 
 ## To Sam Jacobs (Pavilion)
 
@@ -74,6 +74,17 @@ Forrester said: "Agentic buying will play a role in 75% of B2B purchases." https
 - Clay’s 33 voices (33 GTM operators, one prediction each): "Forrester found in November that only about a fifth of US enterprises using AI are building new workflows around it" https://www.clay.com/gtm-engineering/gtm-predictions-2027
 - Tom Fishburne: "Companies often overestimate what autonomous agents can do and underestimate the work it takes to manage them." https://www.linkedin.com/posts/tomfishburne_marketing-cartoon-marketoonist-activity-7538256601304965120-pubI
 - Ankit Kedia (Fractional CRO): "The buyer will walk in with AI already: Forrester expects AI agents to play a role in about 75% of B2B purchases next year." https://www.linkedin.com/posts/kedia-ankit_my-predictions-for-sales-in-2027-after-two-activity-7540630352072065024-wRg3
+
+## To Dustin Pulver (Mixture of Experts cofounder)
+
+Dustin Pulver said: "Enterprise software will stop being something organizations buy and increasingly become something they generate." https://x.com/PulverDustin/status/2137224081921417607
+
+- Bret Johnson (Forwardreach founder, disagrees): "The apples to apples comparison is AI native SaaS, that's 10x the functionality, at 1/10th the price, updated daily." https://x.com/bretajohnson/status/2137462169684046195
+- jihyun (Zomma Labs cofounder, agrees): "I’ve been talking to enterprises who want to rip out all SaaS by next year because everyone in the tech team is coding agent pilled." https://x.com/jihprobs/status/2137446749274779850
+- Yannes Wehebrink (SAP machine learning engineer, agrees): "From my experience the model is rarely what stalls a rollout" https://x.com/yanneswehebrink/status/2137410589219533016
+- Mo (disagrees): "not sold on ai mastering taste in a year" https://x.com/Mohadiz/status/2137508642136145951
+- Jesse Williams (Jozu cofounder, disagrees): "a lot of open source/weights models and harnesses will be the answer for companies that can afford the engineering burden." https://x.com/FriendsCallMeJW/status/2137491153926688866
+- Sujayath (Silq cofounder): "Domain expertise will not matter anymore. AI will take that over, just like it did coding." https://x.com/sujayath/status/2137500849047756896
 
 ## To Scott Wu (Cognition CEO)
 
@@ -386,18 +397,4 @@ Om Dubey said: "Nobody opens the CRM anymore. Agents write to it." https://www.l
 
 - Sripathi Chakkravarthi (SaaS Sales simplified, disagrees): "hmm 'GTM engineer' has already peaked and its a RevOps skill" https://www.linkedin.com/feed/update/urn:li:activity:7537743130524180480?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7537743130524180480%2C7537902964825300992%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287537902964825300992%2Curn%3Ali%3Aactivity%3A7537743130524180480%29
 - Chris Muldoon (CEO at Punch!, joking): "Cold calls coming back I'll happily take." https://www.linkedin.com/feed/update/urn:li:activity:7537743130524180480?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7537743130524180480%2C7537894029519364096%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287537894029519364096%2Curn%3Ali%3Aactivity%3A7537743130524180480%29
-
-## To Steven Wolfe Pereira (Alpha founder and CEO)
-
-Steven Wolfe Pereira said: "A major payments platform processes more than $1 billion in purchases initiated by AI agents." https://www.linkedin.com/posts/wolfepereira_predictions-aigovernance-activity-7539448067218112512-3-hZ
-
-- Jean Gerard de Rubens (Founder, CEO/CTO at CogNEXUS Labs): "Cyber insurers reshaped how companies adopted MFA and endpoint controls far quicker than voluntary guidance ever did." https://www.linkedin.com/feed/update/urn:li:ugcPost:7539448066677059585?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7539448066677059585%2C7540172002431758336%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540172002431758336%2Curn%3Ali%3AugcPost%3A7539448066677059585%29
-- Joe Kennedy (Fractional CEO and CIO): "Most governance I've seen is a checklist so the audit looks clean and it never asks if the inputs are any good" https://www.linkedin.com/feed/update/urn:li:ugcPost:7539448066677059585?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7539448066677059585%2C7539785330321960960%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539785330321960960%2Curn%3Ali%3AugcPost%3A7539448066677059585%29
-
-## To Nick Velkovski (HeyReach cofounder and CEO)
-
-Nick Velkovski said: "Agencies win SMB GTM. One good agency beats 5 in-house juniors" https://x.com/nickvelkovski/status/2132534228269322735
-
-- Jason Lemkin (SaaStr): "It's what the agents "think" and recommend They may not be "right" but this is about what they pick Vs humans" https://x.com/jasonlk/status/2135021075255930985
-- Hlib Storchak (disagrees): "I think that signal based outbound will die in 2027" https://x.com/hlibdoesgtm/status/2127413861196124215
 

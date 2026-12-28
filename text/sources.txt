@@ -1,4 +1,4 @@
-# What the 160 sources on the map said, part 1 of 2
+# What the 161 sources on the map said, part 1 of 2
 
 By shared prediction. Exact quotes, with links. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources-2.txt
 
@@ -211,7 +211,7 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 - Kyle Poyar (Growth Unhinged, 283 LinkedIn likes): "Companies (presumably) will need fewer seat licenses and more agent licenses." https://www.linkedin.com/posts/kyle-poyar_its-early-for-2027-predictions-but-ill-activity-7534617651034234883-Q3gZ
 - Forrester: "As agents become the primary interface to marketing technology, companies will reevaluate the applications that they truly need" https://www.forrester.com/blogs/predictions-2027-cmos-reckon-with-an-ai-reality-check/
 
-## Fewer seats and logins: agree (21)
+## Fewer seats and logins: agree (22)
 
 - Alex Lindahl (Clay, 647 LinkedIn likes): "In 2027 - I want the traditional rep UIs to die." https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV
 - Charles Tenot (lemlist, 629 LinkedIn likes): "When agents do the work, charging per human stops making sense." https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
@@ -222,6 +222,7 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 - Elena Verna (Lovable, 5K X views): "Companies will wake up to discover that a good chunk of their user base is no longer human" https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
 - PwC (2K X views): "Employees access them, often without even knowing it, through agents." https://www.pwc.com/us/en/services/ai/ai-predictions.html
 - Insight Partners (13 investors and operators, 893 X views): "Customers increasingly expect to pay for the finished work." https://www.insightpartners.com/ideas/predictions-2027/
+- Dustin Pulver (Mixture of Experts cofounder): "Seat-based pricing will begin to die. Charging per human in an economy increasingly powered by non-human workers makes little sense." https://x.com/PulverDustin/status/2137224081921417607
 - Pierre Herubel (Content Path cofounder): "Operate software without interfaces, directly inside their AI chat." https://www.linkedin.com/posts/pierre-herubel-540b3949_in-2024-the-best-marketers-were-t-shaped-activity-7533078038385831936-GgGf
 - Shimmy Savitsky (Camber sales leader): "Per seat pricing starts breaking down because, frankly, you can do the work of several seats with one agent, so the math does itself." https://x.com/shimster96/status/2130499401181188310
 - Jake Ward (Byword founder): "AI becomes the primary interface for doing SEO" https://www.linkedin.com/posts/jakezward_21-seo-predictions-for-2027-1-ai-mode-activity-7536413595790888960-X31s
@@ -235,13 +236,14 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 - EY (Professional services firm): "Agents will break the seat as the unit of software value" https://www.ey.com/en_gl/insights/tech-sector/top-10-predictions-for-technology-companies-in-2027
 - Patrick Salyer (Mayfield partner): "Customers will pay for work completed, not seats." https://x.com/patricksalyer/status/2133025937952514453
 
-## Buying over building: disagree (6)
+## Buying over building: disagree (7)
 
 - Jacob Eiting (RevenueCat, 631K X views): "Software is going to zero." https://x.com/jeiting/status/2135076783011815555
 - Nicolas Bustamante (AI at Microsoft, founded Fintool, 104K X views): "These same fleets of agents will be able to build and maintain custom software not just per company but per employee, with only the features they actually care about." https://x.com/nicbstme/status/2135795368076202304
 - Mike Yerke (Ex-Confluent, 210 LinkedIn likes): "The companies that win with AI will fund an internal GTM Systems & AI team and actually let them build." https://x.com/mikeyerke/status/2133588538515947792
 - Isabelle Bensimon, Lovable, Clay’s 33 voices (33 GTM operators, one prediction each, 4K X views): "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process now costs less than renewing the generic one." https://www.clay.com/gtm-engineering/gtm-predictions-2027
 - Sangram Vajre (GTM Partners): "Companies will build their own go-to-market tech stack, with agents that run it." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
+- Dustin Pulver (Mixture of Experts cofounder): "The build vs. buy debate will invert. Buying generic software will require more justification than building bespoke software." https://x.com/PulverDustin/status/2137224081921417607
 - James May (Risk Ledger AI operations lead): "'Build yourself' is the the most attractive and viable route." https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
 
 ## Buying over building: partly agree (2)

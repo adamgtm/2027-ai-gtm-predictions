@@ -1,4 +1,4 @@
-# Roles and teams: 465 predictions for 2027, part 1 of 3
+# Roles and teams: 466 predictions for 2027, part 1 of 3
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/roles-and-teams-2.txt
 
@@ -62,6 +62,7 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Forrester: "In 2027, the tech executive’s job looks a little different." https://www.forrester.com/report/predictions-2027-tech-leadership/RES202322
 - Forrester: "In 2027, leaders will hold themselves accountable for bringing people and tech together to achieve the benefits of AI-powered work." https://www.forrester.com/report/predictions-2027-the-future-of-work/RES202325
 - Gartner: "In October 2026, Gartner predicted that organizations that fail to overhaul workforce planning will rehire 30% of the employees they replaced with AI by 2029." https://www.hcltech.com/ja-jp/trends-and-insights/enterprise-ai-trends-and-predictions
+- Dustin Pulver (Mixture of Experts cofounder): "The most valuable engineers will be those who understand businesses, not code. The distinction between an engineer and an operator will begin to disappear." https://x.com/PulverDustin/status/2137224081921417607
 - Xiaoyin Qu (AgentSky founder): "2027 will be the year of massive layoffs and also the beginning of agent-first organizations." https://x.com/quxiaoyin/status/2127999707112943990
 - Xiaoyin Qu (AgentSky founder): "2027 will be the year a company with <10 employees burning 100B tokens a month beat corporations with 1000 employees in productivity, agility and innovation. Dinosaur corporations will start sinking for the first time." https://x.com/quxiaoyin/status/2127999707112943990
 - Michael Truell (Cursor cofounder): "2027 will be the year of the AI employee." https://x.com/mntruell/status/2135516175555776752

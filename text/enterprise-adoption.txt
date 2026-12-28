@@ -1,4 +1,4 @@
-# Enterprise adoption: 364 predictions for 2027, part 1 of 2
+# Enterprise adoption: 367 predictions for 2027, part 1 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/enterprise-adoption-2.txt
 
@@ -49,6 +49,9 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Gartner: "Gartner expects worldwide IT spending to reach $7.35 trillion in 2027, up 15%, the first year above $7 trillion. Software alone should grow 14.6% to $1.68 trillion." (reported by someone else) https://strategyexecution.ai/learn/saas-trends-2027/
 - Gartner: "A separate Gartner estimate says only about 130 of the thousands of companies marketing “agentic” products are real, and that more than 40 percent of agentic projects will be canceled by the end of 2027 for cost, unclear value, or weak risk controls." https://uxmag.com/articles/in-2027-ai-starts-keeping-its-promises
 - Gartner: "Gartner projecting worldwide spending on agents and AI assistants to more than double from $30 billion in 2026 to $67 billion." (reported by someone else) https://www.cio.com/article/4258856/ai-agents-in-2027-major-growth-scrutiny-and-outages-ahead.html
+- Dustin Pulver (Mixture of Experts cofounder): "Organizational politics will kill more AI initiatives than technical limitations." https://x.com/PulverDustin/status/2137224081921417607
+- Dustin Pulver (Mixture of Experts cofounder): "The best enterprise AI deployments will make existing software invisible rather than replace it." https://x.com/PulverDustin/status/2137224081921417607
+- Dustin Pulver (Mixture of Experts cofounder): "The cost of failing to deploy intelligence will dwarf the cost of consuming it." https://x.com/PulverDustin/status/2137224081921417607
 - Mark Ajzenstadt (Limestone founder): "15. Data location will decide deals in regulated industries." https://x.com/mardehaym/status/2132037610868785331
 - Mark Ajzenstadt (Limestone founder): "1. The AI strategy deck will lose its budget line." https://x.com/mardehaym/status/2132037610868785331
 - Mark Ajzenstadt (Limestone founder): "2. Pilots will need a go-live date before they get approved." https://x.com/mardehaym/status/2132037610868785331
@@ -185,5 +188,3 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Beth Weeks (Executive vice president, development, Planview): "One more prediction I feel confident in is that none of this will resolve in 2027—at least not completely. What will change, though, is that leaders will begin recognizing the impact of the disconnect in their budgets. That’s powerful motivation to admit where tension still sits and put in the work to resolve it." https://vmblog.com/bylines/2027-predictions-the-cio-cfo-divide-becomes-enterprise-its-most-expensive-problem/
 - Dr. Rebecca Hinds (Head of the Work AI Institute, Glean): "The productivity obsession will become AI’s biggest liability." (reported by someone else) https://solutionsreview.com/enterprise-resource-planning/worktech-predictions-from-industry-experts-for-2027/
 - Owen (a16z) (AI security investor): "My prediction is that more companies, as they build their own AI systems, post-train their own open source models, these problems that the AI labs have been facing are going to become problems that pretty much every company faces." (reported by someone else) https://podcasts.whipscribe.com/the-a16z-show/the-big-ideas-shaping-2027
-- Shobha Srinivasa; Yoav Abrahami; Oleg Koverznev; Paddy Byers (panel) (Panel from Salesforce, Wix Enterprise, JetBrains, Ably): "Automating a broken process with AI agents makes it fail faster, so the panel expects 2027's gains to go to companies that redesign their processes around agents." (reported by someone else) https://ably.com/blog/ai-engineering-challenges
-- Tom Shea (Chief executive officer, OneStream): "CFOs will start measuring AI in margin and cash." (reported by someone else) https://solutionsreview.com/enterprise-resource-planning/worktech-predictions-from-industry-experts-for-2027/

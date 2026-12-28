@@ -1,4 +1,4 @@
-# A page for each of the 160 sources on the map
+# A page for each of the 161 sources on the map
 
 Everything one source said, and who answered them. Biggest reach first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
@@ -52,6 +52,7 @@ Everything one source said, and who answered them. Biggest reach first. Part of 
 - Sangram Vajre (GTM Partners) (5 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sangram-vajre.txt
 - Forrester (121 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/forrester.txt
 - BCG (Survey of 398 revenue leaders) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/bcg.txt
+- Dustin Pulver (Mixture of Experts cofounder) (20 predictions, 6 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dustin-pulver.txt
 - Scott Wu (Cognition CEO): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/scott-wu.txt
 - Thorsten Ball (Amp developer): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/thorsten-ball.txt
 - Gavin Baker (Atreides managing partner) (3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/gavin-baker.txt

@@ -1,7 +1,8 @@
-# Agents: 374 predictions for 2027, part 2 of 2
+# Agents: 375 predictions for 2027, part 2 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- Walden (Works on code at Cognition): "I don’t think its even crazy to think that by the end of 2027, a Devin Bot can be tasked with a task as broad as “make as much money as possible for my business given $X to start”." https://x.com/walden_yan/status/2132544255285723591
 - Mickey from Arcadia (Chief executive, influencer marketing): "Entire corporate departments could become autonomous." https://x.com/mickeyhardy/status/2127400054432416242
 - Zephyr (AI and chips commentator): "Automating more parts of knowledge work and coding will continue (persistent agents available to customers will run for weeks)" https://x.com/zephyr_z9/status/2108166816099098943
 - Erik Lidman (Chief executive officer, Aimplan): "4/ The person who signs the numbers takes the blame for AI mistakes." https://www.linkedin.com/posts/eriklidman_my-predictions-for-fpa-in-2027-1-nobody-activity-7539314154021556224-peCz

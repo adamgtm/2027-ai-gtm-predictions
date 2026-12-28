@@ -1,4 +1,4 @@
-# Data and context: 154 predictions for 2027
+# Data and context: 157 predictions for 2027
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
@@ -24,6 +24,9 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Forrester: "A major enterprise will publicly walk away from an acquisition because of data debt." https://www.forrester.com/blogs/predictions-2027-the-seat-at-the-table-comes-with-a-few-surprises/
 - Forrester: "The organizations that outperform won’t be those that spend the most on AI. They’ll be the ones that invest in the foundations that make AI effective." https://www.linkedin.com/posts/forrester-research_forresters-2027-predictions-are-live-for-activity-7518657575316529152-IjdY
 - Gartner: "In September 2026, Gartner predicted that 60% of organizations that ignore data governance culture challenges will fail to govern AI successfully by 2027." https://www.hcltech.com/ja-jp/trends-and-insights/enterprise-ai-trends-and-predictions
+- Dustin Pulver (Mixture of Experts cofounder): "Organizational context will become a stronger competitive moat than proprietary software." https://x.com/PulverDustin/status/2137224081921417607
+- Dustin Pulver (Mixture of Experts cofounder): "Companies will spend more time making themselves understandable to AI than making AI understandable to humans." https://x.com/PulverDustin/status/2137224081921417607
+- Dustin Pulver (Mixture of Experts cofounder): "Decades of institutional knowledge remain trapped inside people’s heads. Extracting that knowledge, breaking down organizational gatekeeping, and getting domain experts to actively participate in feedback and evaluation loops will be some of the hardest problems of 2027." https://x.com/PulverDustin/status/2137224081921417607
 - Alex Campos (Cloudera field CTO): "Ontology moves from theory to architecture Agents need to know what "customer", "asset" or "incident" mean across systems. A shared semantic layer turns raw data into context they can reason over." https://www.linkedin.com/posts/campossalex_ai-agenticai-dataarchitecture-activity-7539223030804357120-Em1r
 - Alex Campos (Cloudera field CTO): "Streamhouse becomes the data layer for agents Agents act in real time, so they can't reason on yesterday's batch. Streaming and lakehouse merge into one architecture: fresh events, open table formats, and history in one place." https://www.linkedin.com/posts/campossalex_ai-agenticai-dataarchitecture-activity-7539223030804357120-Em1r
 - Alex Campos (Cloudera field CTO): "Private AI wins Models and agents move to where the data lives, under the company's own control, not the other way around." https://www.linkedin.com/posts/campossalex_ai-agenticai-dataarchitecture-activity-7539223030804357120-Em1r

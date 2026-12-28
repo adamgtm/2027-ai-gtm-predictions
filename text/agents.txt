@@ -1,4 +1,4 @@
-# Agents: 374 predictions for 2027, part 1 of 2
+# Agents: 375 predictions for 2027, part 1 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/agents-2.txt
 
@@ -50,6 +50,7 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Gartner: "Gartner predicts that by 2027, 40% of enterprises will demote or decommission autonomous AI agents due to governance gaps identified only after production incidents occur." https://www.ataccama.com/whitepaper/beyond-predictions-designing-the-human-agent-data-team-for-2027
 - Gartner: "Gartner projects that, by 2027, half of business decisions will be augmented or automated by AI agents." https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/14/leadership-trends-for-2027-from-adopting-ai-to-collaborating-with-it/
 - Gartner: "Gartner predicts that more than 40% of agentic AI projects could be canceled by the end of 2027 because of escalating costs, unclear business value or inadequate risk controls." https://www.forbes.com/councils/forbestechcouncil/2026/10/05/the-great-ai-reset-2027-isnt-a-spending-story-its-a-recalibration-story/
+- Dustin Pulver (Mixture of Experts cofounder): "AI UX will converge towards multiplayer environments. Projects will feel like group chats where humans and agents work alongside one another." https://x.com/PulverDustin/status/2137224081921417607
 - Guillermo Rauch (Vercel CEO): "2027 will show us the rise of agentic organizations. When you hear about “agent ensembles,” it’s not science fiction. The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses and scientific pursuits." https://x.com/rauchg/status/2135878253055508813
 - Mark Ajzenstadt (Limestone founder): "16. Payments and customer emails will keep a person in the loop." https://x.com/mardehaym/status/2132037610868785331
 - Mark Ajzenstadt (Limestone founder): "10. Spend limits will be set before go-live." https://x.com/mardehaym/status/2132037610868785331
@@ -183,4 +184,3 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Yoav Abrahami (CTO, Wix Enterprise): "Yoav Abrahami predicts the hardest problem of 2027 sits in the interface between an AI agent and the person using it." (reported by someone else) https://ably.com/blog/ai-engineering-challenges
 - Suraj Sharma (Startup and AI educator, eToro Builders): "ai agents will start paying other ai agents for work" https://x.com/suraj_sharma14/status/2129463349750444239
 - Abhishek Barla (Builds AI agents, Snapchat): "7. Agents get onboarded like employees: their own identity, a human owner, scoped permissions and an off switch. Agent access reviews become routine." https://x.com/beingbarla/status/2132921904982073449
-- Walden (Works on code at Cognition): "I don’t think its even crazy to think that by the end of 2027, a Devin Bot can be tasked with a task as broad as “make as much money as possible for my business given $X to start”." https://x.com/walden_yan/status/2132544255285723591

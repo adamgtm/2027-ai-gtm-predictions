@@ -1,7 +1,10 @@
-# AI money: 393 predictions for 2027, part 3 of 3
+# AI money: 396 predictions for 2027, part 3 of 3
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- Salim Ismail (General partner, Exponential Venture Capital): "Salim predicted that Google and Anthropic could merge, arguing that they are aligned and that a combination could create substantial synergies." (reported by someone else) https://www.kazuha.ai/sources/moonshots-with-peter-diamandis/posts/2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bitcoin-hits
+- Simon Thorne (Senior computing lecturer, Cardiff Metropolitan University): "I expect investors to become more selective about which AI projects they support." https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616
+- Nate (Newsletter author, Nate's Newsletter): "2. The business of selling intelligence splits more sharply Some of the most important AI next year may never be something you can subscribe to. Some of the intelligence you already pay for may become a commodity." https://natesnewsletter.substack.com/p/future-of-ai-predictions
 - Nate (Newsletter author, Nate's Newsletter): "I expect tighter financing for some specialized AI cloud companies in 2027. I also expect continued scrutiny of large commitments at Oracle and SoftBank." https://natesnewsletter.substack.com/p/future-of-ai-predictions
 - Charles Towers-Clark (Forbes contributor): "I would expect another correction (or two) in 2027, especially if market concerns continue about the level of circular earnings." https://finance.yahoo.com/technology/ai/articles/ai-2027-5-predictions-automation-102821520.html
 - Charles Towers-Clark (Forbes contributor): "While I do expect valuation corrections, I do not expect a long term loss of confidence in AI stocks in 2027." https://finance.yahoo.com/technology/ai/articles/ai-2027-5-predictions-automation-102821520.html

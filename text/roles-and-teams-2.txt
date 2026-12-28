@@ -1,4 +1,4 @@
-# Roles and teams: 465 predictions for 2027, part 2 of 3
+# Roles and teams: 466 predictions for 2027, part 2 of 3
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/roles-and-teams-3.txt
 

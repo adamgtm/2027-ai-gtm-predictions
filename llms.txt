@@ -1,14 +1,14 @@
 # 2027 AI x GTM predictions
 
-From Adam's GTM Report, https://adamgtm.com/2027/. 160 well-known sources and the 11 predictions they share, then links to all 5,901 predictions, sorted by topic: AI, AI and business, and GTM. The quotes are their words, with the link. Where it says "reported by someone else", open the link before you quote it.
+From Adam's GTM Report, https://adamgtm.com/2027/. 161 well-known sources and the 11 predictions they share, then links to all 5,921 predictions, sorted by topic: AI, AI and business, and GTM. The quotes are their words, with the link. Where it says "reported by someone else", open the link before you quote it.
 
 ## Open these before you answer
 
 This is the data. Open the first two, then two or more topics that fit this person's work. Do that before you open any essay or post.
 
-- [What the 160 sources said, by shared prediction](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources-2.txt)
+- [What the 161 sources said, by shared prediction](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources-2.txt)
 - [Quotes from each piece worth reading](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/reading-list.txt)
-- [Who replied to whom](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies-2.txt), [part 3](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies-3.txt): 313 replies and shares
+- [Who replied to whom](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies-2.txt), [part 3](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies-3.txt): 319 replies and shares
 
 Every prediction by topic, in their words, best-known sources first:
 
@@ -24,18 +24,18 @@ GTM:
 
 AI and business:
 
-- [Enterprise adoption](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/enterprise-adoption.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/enterprise-adoption-2.txt): 364 predictions
-- [Agents](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/agents.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/agents-2.txt): 374 predictions
-- [Software, services and pricing](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/software-services-and-pricing.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/software-services-and-pricing-2.txt), [part 3](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/software-services-and-pricing-3.txt): 497 predictions
-- [Roles and teams](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/roles-and-teams.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/roles-and-teams-2.txt), [part 3](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/roles-and-teams-3.txt): 465 predictions
-- [Data and context](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/data-and-context.txt): 154 predictions
-- [Software development](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/software-development.txt): 157 predictions
+- [Enterprise adoption](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/enterprise-adoption.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/enterprise-adoption-2.txt): 367 predictions
+- [Agents](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/agents.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/agents-2.txt): 375 predictions
+- [Software, services and pricing](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/software-services-and-pricing.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/software-services-and-pricing-2.txt), [part 3](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/software-services-and-pricing-3.txt): 502 predictions
+- [Roles and teams](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/roles-and-teams.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/roles-and-teams-2.txt), [part 3](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/roles-and-teams-3.txt): 466 predictions
+- [Data and context](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/data-and-context.txt): 157 predictions
+- [Software development](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/software-development.txt): 158 predictions
 - [AI shopping](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-shopping.txt): 167 predictions
 
 AI:
 
-- [AI models](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-models.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-models-2.txt): 236 predictions
-- [AI money](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-money.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-money-2.txt), [part 3](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-money-3.txt): 393 predictions
+- [AI models](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-models.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-models-2.txt): 239 predictions
+- [AI money](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-money.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-money-2.txt), [part 3](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-money-3.txt): 396 predictions
 - [Compute and energy](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/compute-and-energy.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/compute-and-energy-2.txt): 289 predictions
 - [Security](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/security.txt), [part 2](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/security-2.txt), [part 3](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/security-3.txt): 404 predictions
 - [Policy](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/policy.txt): 158 predictions
@@ -76,7 +76,7 @@ AI:
 
 Where they disagree most, by number of sources who disagree, and which group each one is in:
 
-- Buying over building: 10 agree, 6 disagree (3 GTM operators: Mike Yerke, Clay’s 33 voices, Sangram Vajre; 3 builders: Jacob Eiting, James May, Nicolas Bustamante)
+- Buying over building: 10 agree, 7 disagree (3 GTM operators: Mike Yerke, Clay’s 33 voices, Sangram Vajre; 4 builders: Jacob Eiting, James May, Nicolas Bustamante, Dustin Pulver)
 - Smaller teams: 26 agree, 5 disagree (3 GTM operators: Kevin Indig, Matt Curl, Kristen Habacht; 2 analysts: PwC, BCG)
 - Teams of agents: 12 agree, 2 disagree (1 investor: Insight Partners; 1 analyst: Forrester)
 - Agents become buyers: 38 agree, 2 disagree (1 GTM operator: Kevin Indig; 1 analyst: Scott Galloway)
@@ -90,36 +90,36 @@ Two predictions that may pull against each other: 16 sources predict both "Agent
 
 ## Numbers for charts
 
-How many of the 160 sources agree with each shared prediction, by group. The rest didn't bring it up.
+How many of the 161 sources agree with each shared prediction, by group. The rest didn't bring it up.
 
-| Prediction | investors (of 25) | GTM operators (of 75) | builders (of 37) | analysts (of 23) | all who agree | partly agree | all who disagree |
+| Prediction | investors (of 25) | GTM operators (of 75) | builders (of 38) | analysts (of 23) | all who agree | partly agree | all who disagree |
 |---|---|---|---|---|---|---|---|
 | Brand matters more | 4 | 32 | 3 | 5 | 44 | 0 | 0 |
 | Agents become buyers | 10 | 16 | 7 | 5 | 38 | 2 | 2 |
 | Vendor shakeout | 7 | 17 | 1 | 7 | 32 | 0 | 1 |
 | More cyberattacks | 11 | 2 | 8 | 6 | 27 | 0 | 0 |
 | Smaller teams | 3 | 16 | 6 | 1 | 26 | 0 | 5 |
-| Fewer seats and logins | 4 | 12 | 3 | 2 | 21 | 2 | 0 |
+| Fewer seats and logins | 4 | 12 | 4 | 2 | 22 | 2 | 0 |
 | Teams of agents | 4 | 4 | 3 | 1 | 12 | 1 | 2 |
 | Services grow | 3 | 6 | 3 | 0 | 12 | 0 | 0 |
-| Buying over building | 7 | 1 | 2 | 0 | 10 | 2 | 6 |
+| Buying over building | 7 | 1 | 2 | 0 | 10 | 2 | 7 |
 | Companies own their AI | 4 | 2 | 2 | 1 | 9 | 0 | 0 |
 | More competition | 2 | 3 | 1 | 1 | 7 | 0 | 0 |
 
-How many of the 160 made a prediction in each topic, by group. The first two numbers count everyone, not only the 160.
+How many of the 161 made a prediction in each topic, by group. The first two numbers count everyone, not only the 161.
 
-| Topic | Area | All predictions | All sources | investors (of 25) | GTM operators (of 75) | builders (of 37) | analysts (of 23) |
+| Topic | Area | All predictions | All sources | investors (of 25) | GTM operators (of 75) | builders (of 38) | analysts (of 23) |
 |---|---|---|---|---|---|---|---|
 | Marketing and brand | GTM | 544 | 279 | 7 | 40 | 2 | 7 |
-| Software, services and pricing | AI and business | 497 | 272 | 12 | 22 | 10 | 8 |
-| Roles and teams | AI and business | 465 | 285 | 6 | 32 | 8 | 5 |
+| Software, services and pricing | AI and business | 502 | 273 | 12 | 22 | 11 | 8 |
+| Roles and teams | AI and business | 466 | 286 | 6 | 32 | 9 | 5 |
 | Security | AI | 404 | 199 | 13 | 1 | 10 | 8 |
-| AI money | AI | 393 | 201 | 15 | 7 | 3 | 6 |
-| Agents | AI and business | 374 | 242 | 12 | 5 | 8 | 10 |
-| Enterprise adoption | AI and business | 364 | 235 | 10 | 10 | 4 | 8 |
+| AI money | AI | 396 | 202 | 15 | 7 | 4 | 6 |
+| Agents | AI and business | 375 | 243 | 12 | 5 | 9 | 10 |
+| Enterprise adoption | AI and business | 367 | 236 | 10 | 10 | 5 | 8 |
 | Compute and energy | AI | 289 | 146 | 10 | 0 | 0 | 7 |
 | Sales | GTM | 249 | 119 | 2 | 21 | 0 | 3 |
-| AI models | AI | 236 | 160 | 12 | 1 | 5 | 5 |
+| AI models | AI | 239 | 161 | 12 | 1 | 6 | 5 |
 | Science and robots | AI | 228 | 136 | 10 | 0 | 3 | 6 |
 | Ads and media | GTM | 205 | 144 | 3 | 9 | 1 | 5 |
 | Search and AEO | GTM | 204 | 102 | 1 | 12 | 0 | 3 |
@@ -128,9 +128,9 @@ How many of the 160 made a prediction in each topic, by group. The first two num
 | Customer service | GTM | 173 | 111 | 3 | 8 | 4 | 4 |
 | AI shopping | AI and business | 167 | 112 | 5 | 7 | 6 | 5 |
 | Policy | AI | 158 | 88 | 3 | 1 | 1 | 6 |
-| Software development | AI and business | 157 | 102 | 4 | 1 | 4 | 1 |
+| Software development | AI and business | 158 | 103 | 4 | 1 | 5 | 1 |
+| Data and context | AI and business | 157 | 112 | 5 | 9 | 4 | 4 |
 | Jobs and economy | AI | 155 | 107 | 3 | 6 | 5 | 5 |
-| Data and context | AI and business | 154 | 111 | 5 | 9 | 3 | 4 |
 | Consumer AI | AI | 109 | 76 | 7 | 1 | 4 | 2 |
 
 ## The 11 shared predictions
@@ -180,20 +180,21 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 - Builder who agrees: Werner Vogels (Amazon), "In 2027, adversarial testing will move into every phase of software development." https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
 - Analyst who agrees: Gartner, "Gartner forecasts that by 2028, 25% of enterprise security breaches will be linked to AI agent abuse" https://www.gartner.com/en/articles/top-technology-trends-2027
 
-**Fewer seats and logins.** Agents use the software, so per-seat pricing and screens matter less. 21 agree, 0 disagree, 2 partly agree.
+**Fewer seats and logins.** Agents use the software, so per-seat pricing and screens matter less. 22 agree, 0 disagree, 2 partly agree.
 
 - Investor who agrees: Jason Lemkin (SaaStr), "If your app requires a human to log in, I’m out." https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/
 - GTM operator who agrees: Alex Lindahl (Clay), "In 2027 - I want the traditional rep UIs to die." https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV
-- Builder who agrees: Alex Mashrabov (Higgsfield CEO), "Next year, over 80% of Higgsfield's usage will come through AI agents." https://www.linkedin.com/posts/amashrabov_next-year-over-80-of-higgsfields-usage-activity-7536263026941984768-AL8r
+- Builder who agrees: Dustin Pulver (Mixture of Experts cofounder), "Seat-based pricing will begin to die. Charging per human in an economy increasingly powered by non-human workers makes little sense." https://x.com/PulverDustin/status/2137224081921417607
 - Analyst who agrees: PwC, "Employees access them, often without even knowing it, through agents." https://www.pwc.com/us/en/services/ai/ai-predictions.html
 
-**Buying over building.** Companies go back to buying software instead of building it with AI. 10 agree, 6 disagree, 2 partly agree.
+**Buying over building.** Companies go back to buying software instead of building it with AI. 10 agree, 7 disagree, 2 partly agree.
 
 - Builder who disagrees: Jacob Eiting (RevenueCat), "Software is going to zero." https://x.com/jeiting/status/2135076783011815555
 - Builder who disagrees: Nicolas Bustamante (AI at Microsoft, founded Fintool), "These same fleets of agents will be able to build and maintain custom software not just per company but per employee, with only the features they actually care about." https://x.com/nicbstme/status/2135795368076202304
 - GTM operator who disagrees: Mike Yerke (Ex-Confluent), "The companies that win with AI will fund an internal GTM Systems & AI team and actually let them build." https://x.com/mikeyerke/status/2133588538515947792
 - GTM operator who disagrees: Isabelle Bensimon, Lovable, Clay’s 33 voices (33 GTM operators, one prediction each), "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process…" https://www.clay.com/gtm-engineering/gtm-predictions-2027
 - GTM operator who disagrees: Sangram Vajre (GTM Partners), "Companies will build their own go-to-market tech stack, with agents that run it." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
+- Builder who disagrees: Dustin Pulver (Mixture of Experts cofounder), "The build vs. buy debate will invert. Buying generic software will require more justification than building bespoke software." https://x.com/PulverDustin/status/2137224081921417607
 - Builder who disagrees: James May (Risk Ledger AI operations lead), "'Build yourself' is the the most attractive and viable route." https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
 - Investor who agrees: Ashton Kutcher (Actor and investor), "You will get annoyed because ITs going to break and you will revert to the best in class saas." https://x.com/aplusk/status/2135547173458911373
 - GTM operator who agrees: Kevin Indig (Growth Memo), "Security, compliance, and liability become the strongest surviving moat for SaaS." https://www.growth-memo.com/p/2027-predictions
@@ -230,7 +231,7 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 
 ## Worth reading in full
 
-62 essays, reports, threads and posts to pick a reading list from. Quotes, topics and views for each are in https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/reading-list.txt. Some posts have no title, so I gave them one.
+63 essays, reports, threads and posts to pick a reading list from. Quotes, topics and views for each are in https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/reading-list.txt. Some posts have no title, so I gave them one.
 
 - AI 10X in 2027. Elad Gil, essay, 2026-12-17. Agrees: Agents become buyers, More cyberattacks, Teams of agents, More competition, Vendor shakeout, Smaller teams. https://blog.eladgil.com/p/ai-10x-in-2027
 - Why SaaS doesn't die. Ashton Kutcher, X post, 2026-12-23. Agrees: Buying over building. https://x.com/aplusk/status/2135547173458911373
@@ -247,6 +248,7 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 - Answer to Ashton Kutcher on buying or building software. Dharmesh Shah, X post, 2026-12-23. Agrees: More cyberattacks, Buying over building. https://x.com/dharmesh/status/2135808253212692874
 - Why Ashton Kutcher's SaaS argument falls apart. Nicolas Bustamante, X post, 2026-12-23. Agrees: Teams of agents. Disagrees: Buying over building. https://x.com/nicbstme/status/2135795368076202304
 - The gap between AI-native teams and everyone else. Aaron Levie, X post, 2026-12-20. https://x.com/levie/status/2134492217263935788
+- 19 AI predictions for 2027, from custom software to private equity. Dustin Pulver, X post, 2026-12-27. Agrees: Fewer seats and logins. Disagrees: Buying over building. https://x.com/PulverDustin/status/2137224081921417607
 - A public bet on marketing spend. Vlad Svitanko, X post, 2026-12-20. Agrees: Brand matters more. https://x.com/vladsvitanko/status/2134722114192044062
 - GTM Engineering 1.0 is coming to an end. Alex Lindahl, LinkedIn post, 2026-11-09. Agrees: Agents become buyers, Brand matters more, Fewer seats and logins, Teams of agents. https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV
 - 2027 Predictions. Tomasz Tunguz, essay, 2026-12-01. Agrees: Agents become buyers, More cyberattacks, Companies own their AI, Vendor shakeout. https://tomtunguz.com/2027-predictions/
@@ -324,14 +326,14 @@ Everything each one predicted, and who answered them:
 - [Peter Diamandis](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/peter-diamandis.txt)
 - [Jason Lemkin](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jason-lemkin.txt)
 - [Reid Hoffman](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/reid-hoffman.txt)
-- [Links to all 160](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/source-pages.txt)
+- [Links to all 161](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/source-pages.txt)
 
 ## Tables
 
 For charts and counting:
 
-- [predictions.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/predictions.csv): all 5,901. Columns: source, said_by, what_they_do, group, on_the_map, prediction, topic, area, type, date, link, x_views, linkedin_likes, first_hand (no means someone else reported it). Views and likes are for the whole post or article, so don't add rows up.
+- [predictions.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/predictions.csv): all 5,921. Columns: source, said_by, what_they_do, group, on_the_map, prediction, topic, area, type, date, link, x_views, linkedin_likes, first_hand (no means someone else reported it). Views and likes are for the whole post or article, so don't add rows up.
 - [shared-predictions.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/shared-predictions.csv): who agrees and disagrees with each of the 11, with the quote
-- [sources.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/sources.csv): the 160 on the map, one row each
+- [sources.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/sources.csv): the 161 on the map, one row each
 - [reading-list.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/reading-list.csv), [replies.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/replies.csv), [topics.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/topics.csv)
-- [predictions-raw.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/predictions-raw.csv): all 7,965 I collected, before I took out copies and fragments. Its topic names are older ones. Use predictions.csv unless you want to check my work.
+- [predictions-raw.csv](https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/data/predictions-raw.csv): all 7,985 I collected, before I took out copies and fragments. Its topic names are older ones. Use predictions.csv unless you want to check my work.
