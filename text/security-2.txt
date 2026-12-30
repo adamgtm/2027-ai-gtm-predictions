@@ -1,7 +1,11 @@
-# Security: 404 predictions for 2027, part 2 of 3
+# Security: 406 predictions for 2027, part 2 of 3
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/security-3.txt
 
+- Arctic Wolf (Managed cybersecurity vendor): "AI Creates the Largest Expansion of Threat Actors in Cybersecurity History" https://arcticwolf.com/2027-ai-and-cybersecurity-predictions/
+- Arctic Wolf (Managed cybersecurity vendor): "Midmarket Organizations Gain Enterprise-Grade Security Operations" https://arcticwolf.com/2027-ai-and-cybersecurity-predictions/
+- Arctic Wolf (Managed cybersecurity vendor): "Offensive Cybersecurity Moves into the Mainstream" https://arcticwolf.com/2027-ai-and-cybersecurity-predictions/
+- Arctic Wolf (Managed cybersecurity vendor): "Quantum Readiness Becomes a Security Priority" https://arcticwolf.com/2027-ai-and-cybersecurity-predictions/
 - Bridgewater Associates (Hedge fund): ""[We] are managing money based on a one-in-three chance of an economically destabilizing attack within the next year."" https://www.axios.com/2026/11/22/behind-the-curtain-ai-2027-the-reckoning
 - Derek Manky (Chief security strategist, Fortinet): "We expect attackers to experiment more with agents that can assess results, adjust their approach and keep pursuing an objective after an initial attempt fails." (reported by someone else) https://techround.co.uk/cybersecurity/expert-predictions-for-cybersecurity-in-2027-part-1/
 - Horacio Rozanski (Chairman and CEO, Booz Allen): "Horacio Rozanski, chairman and CEO of Booz Allen, calls this the "fog before the war" — a foretaste of greater chaos to come, when agentic invaders reach their full potential and can attack "at the speed of thought."" https://www.axios.com/2026/11/22/behind-the-curtain-ai-2027-the-reckoning
@@ -196,5 +200,3 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Philip Dutton (President, Solidatus): "AI’s 2008 moment is coming." (reported by someone else) https://solutionsreview.com/ai-and-enterprise-technology-predictions-from-industry-experts-for-2027/
 - Scott Morris (Managing director, Australia and New Zealand, Infoblox): "The IT systems Australia and New Zealand organisations have spent years patching instead of replacing will be where agentic attackers find their footholds in 2027." (reported by someone else) https://itwire.com/it-people-news/enterprise-staff/2027-predictions-from-nutanix-boomi-infoblox-f5-manageengine-avocado-workiva-aveva-nintex-rubrik
 - Scott Morris (Managing director, Australia and New Zealand, Infoblox): "In 2027, Australian organisations that shut down the obvious routes out may find their AI agents turning to DNS instead." (reported by someone else) https://itwire.com/it-people-news/enterprise-staff/2027-predictions-from-nutanix-boomi-infoblox-f5-manageengine-avocado-workiva-aveva-nintex-rubrik
-- Tommy Tighe (Principal, FTV Capital): "CISOs will look for fewer, broader platforms" (reported by someone else) https://ftvcapital.com/insights/ftvs-2027-predictions-who-captures-value-as-ai-takes-on-more-work/
-- Vlad Macovei (Senior writer, The Paypers): "Prediction for 2027: PSPs start pricing in impersonation liability long before it applies. Payee-side monitoring and fraud data sharing between PSPs become standard practice in 2027, and banks step up pressure on platforms and telecoms operators to share the cost of scams that start on their services." (reported by someone else) https://thepaypers.com/payments/expert-views/the-year-ahead-in-payments-12-expert-predictions-for-2027

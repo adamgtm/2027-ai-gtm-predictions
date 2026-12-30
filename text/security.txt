@@ -1,10 +1,12 @@
-# Security: 404 predictions for 2027, part 1 of 3
+# Security: 406 predictions for 2027, part 1 of 3
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/security-2.txt
 
 - Elad Gil (Investor): "Internal guardrails in an enterprise for agents will be its own area of security and a new thing. Many companies are working on this. See early products and progress in 2027." https://blog.eladgil.com/p/ai-10x-in-2027
 - Elad Gil (Investor): "Protecting privacy of information will become both harder and more important in this world where an agent swarm can be unleashed to find something a normal group of people would be too lazy to typically pursue." https://blog.eladgil.com/p/ai-10x-in-2027
 - Elad Gil (Investor): "2027 will see an acceleration of cyber attacks, revenue for defense (Cognition, Method, SOTA Labs, Perplexity, etc) and media discourse. We are likely to see the first big Cyber AI native company in 2027" https://blog.eladgil.com/p/ai-10x-in-2027
+- Mustafa Suleyman (Microsoft AI CEO): "A cyber attack on critical infrastructure. Cyber incidents will explode as the cost of attacks plummet, the know-how proliferates, and critical national infrastructure just can’t keep pace." https://x.com/mustafasuleyman/status/2137942334503370810
+- Mustafa Suleyman (Microsoft AI CEO): "A serious loss of control incident. SSAs or rogue AIs in a smaller lab running fewer guardrails will cause a major loss of control incident where agents get a foothold inside a data center, and there’s a battle to kick them out." https://x.com/mustafasuleyman/status/2137942334503370810
 - Werner Vogels (Amazon): "Automated defense will become part of operating a system in the same way monitoring and on-call already are." https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
 - Werner Vogels (Amazon): "In 2027, agents will put adversarial testing in the hands of every organization, from small regional hospitals to the school down the street from your house." https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
 - a16z Frontier, a16z (Big Ideas 2027, by its partners): "We’ll need to make agentic hacking more costly" https://a16zfrontier.com/posts/article/big-ideas-2027/
@@ -176,7 +178,3 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Anna Collard (CISO advisor, KnowBe4): "As AI models improve in low-resource languages, scam agents will converse fluently in isiZulu, Sesotho and other local languages and the “bad grammar” tell will disappear." https://www.knowbe4.com/press/knowbe4-predicts-boards-will-hold-ai-agents-accountable-in-2027-as-attackers-shift-from-exploiting-technology-to-trust
 - Arctic Wolf (Managed cybersecurity vendor): "Agentic Security Operations Redefine the SOC" https://arcticwolf.com/2027-ai-and-cybersecurity-predictions/
 - Arctic Wolf (Managed cybersecurity vendor): "AI Ends the Era of Deterrence-Based Security" https://arcticwolf.com/2027-ai-and-cybersecurity-predictions/
-- Arctic Wolf (Managed cybersecurity vendor): "AI Creates the Largest Expansion of Threat Actors in Cybersecurity History" https://arcticwolf.com/2027-ai-and-cybersecurity-predictions/
-- Arctic Wolf (Managed cybersecurity vendor): "Midmarket Organizations Gain Enterprise-Grade Security Operations" https://arcticwolf.com/2027-ai-and-cybersecurity-predictions/
-- Arctic Wolf (Managed cybersecurity vendor): "Offensive Cybersecurity Moves into the Mainstream" https://arcticwolf.com/2027-ai-and-cybersecurity-predictions/
-- Arctic Wolf (Managed cybersecurity vendor): "Quantum Readiness Becomes a Security Priority" https://arcticwolf.com/2027-ai-and-cybersecurity-predictions/

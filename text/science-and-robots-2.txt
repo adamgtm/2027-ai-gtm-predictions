@@ -1,7 +1,22 @@
-# Science and robots: 228 predictions for 2027, part 2 of 2
+# Science and robots: 239 predictions for 2027, part 2 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- Sanjil Jain /acc (Co-founder, robotics startup, Drift): "B2B scales first and then consumer robots piggyback on what it learns" https://x.com/Sanjil/status/2131818743093453036
+- Sanjil Jain /acc (Co-founder, robotics startup, Drift): "At least one factory runs almost entirely on robots" https://x.com/Sanjil/status/2131818743093453036
+- Sanjil Jain /acc (Co-founder, robotics startup, Drift): "Benchmaxxing doesn’t solve robotics like it did for AI" https://x.com/Sanjil/status/2131818743093453036
+- Sanjil Jain /acc (Co-founder, robotics startup, Drift): "Wheels beat legs on most factory floors" https://x.com/Sanjil/status/2131818743093453036
+- Sanjil Jain /acc (Co-founder, robotics startup, Drift): "Chip companies keep buying simulation teams" https://x.com/Sanjil/status/2131818743093453036
+- Sanjil Jain /acc (Co-founder, robotics startup, Drift): "The winners won't be the smartest robots but the most reliable ones" https://x.com/Sanjil/status/2131818743093453036
+- Ejaaz (AI commentator and podcast host, Limitless): "2027 will be the year AI solves major disease." https://x.com/cryptopunk7213/status/2132927338111475892
+- Dr. Ivan Del Valle (Enterprise AI architect): "5- Physical AI moves from the innovation lab to the operating budget." https://www.linkedin.com/posts/enterprise-solutions_appliedai-returnonvalue-airoi-activity-7535547004517781504-YjaC
+- SciTech Era (SciTech news poster): "by the end of 2028, I think we'll probably have some extraordinary agentic-powered robotics capabilities for performing human-like physical tasks." https://x.com/SciTechera/status/2117600768618635716
+- Mark Kretschmann (Software engineer): "7. AI will solve the twin prime conjecture, proving that there are infinitely many pairs of prime numbers separated by exactly two, such as 11 and 13 or 17 and 19. The proof will be independently verifiable by a computer." https://x.com/mark_k/status/2133549615542624301
+- Mike Kalil (AI and robotics journalist): "2027 will be the year that an AI-powered humanoid robot will have its first confirmed kill." https://x.com/mikekalilmfg/status/2132608264357490736
+- goldilocked: "Robotics - not a 2027 story." https://x.com/goldilock3din/status/2126810397990703227
+- Robert Lukoszko (Deploys robots): "car manufacturers will pivot to humanoid manufacturing" https://x.com/Karmedge/status/2133235627315576952
+- Michelle Sun (Physical AI and robotics commentator): "By December 2027, at least 1 US humanoid maker becomes majority-owned by a strategic." https://x.com/michellelsun/status/2131026160754872529
+- Michelle Sun (Physical AI and robotics commentator): "A paid deployment at a named customer runs on a general-purpose LLM that controls the robot directly, with no separate robot model." https://x.com/michellelsun/status/2131026160754872529
 - Michelle Sun (Physical AI and robotics commentator): "At least 3 robot companies publish operating hours and mean time between interventions for a paid deployment." https://x.com/michellelsun/status/2131026160754872529
 - Michelle Sun (Physical AI and robotics commentator): "At least 2 robot data suppliers report a paid deployment with a named customer." https://x.com/michellelsun/status/2131026160754872529
 - Mahin AI World (AI tools commentator): "Robots move beyond demos and start doing real jobs in warehouses at scale." https://x.com/rm61622/status/2129807558475133107

@@ -1,6 +1,6 @@
 # Dustin Pulver
 
-Mixture of Experts cofounder. Builder. 469K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+Mixture of Experts cofounder. Builder. 932K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
 Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
 
@@ -15,7 +15,7 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 
 ## Every prediction I collected (20)
 
-From https://x.com/PulverDustin/status/2137224081921417607 (2026-12-27, 469K X views):
+From https://x.com/PulverDustin/status/2137224081921417607 (2026-12-27, 932K X views):
 
 - Software, services and pricing: "AI isn’t the bubble. The trillion-dollar SaaS ecosystem built on the scarcity of software engineering is."
 - Software, services and pricing: "The VC-backed SaaS pyramid scheme will begin to unravel. Raising increasingly large rounds on the back of increasingly little value is not sustainable when execution is a commodity."
@@ -40,9 +40,9 @@ From https://x.com/PulverDustin/status/2137224081921417607 (2026-12-27, 469K X v
 
 ## Who replied to or shared Dustin Pulver (6)
 
+- Sujayath (Silq cofounder), replied: "Domain expertise will not matter anymore. AI will take that over, just like it did coding." https://x.com/sujayath/status/2137500849047756896
 - Bret Johnson (Forwardreach founder), disagrees: "The apples to apples comparison is AI native SaaS, that's 10x the functionality, at 1/10th the price, updated daily." https://x.com/bretajohnson/status/2137462169684046195
 - jihyun (Zomma Labs cofounder), agrees: "I’ve been talking to enterprises who want to rip out all SaaS by next year because everyone in the tech team is coding agent pilled." https://x.com/jihprobs/status/2137446749274779850
 - Yannes Wehebrink (SAP machine learning engineer), agrees: "From my experience the model is rarely what stalls a rollout" https://x.com/yanneswehebrink/status/2137410589219533016
 - Mo, disagrees: "not sold on ai mastering taste in a year" https://x.com/Mohadiz/status/2137508642136145951
 - Jesse Williams (Jozu cofounder), disagrees: "a lot of open source/weights models and harnesses will be the answer for companies that can afford the engineering burden." https://x.com/FriendsCallMeJW/status/2137491153926688866
-- Sujayath (Silq cofounder), replied: "Domain expertise will not matter anymore. AI will take that over, just like it did coding." https://x.com/sujayath/status/2137500849047756896

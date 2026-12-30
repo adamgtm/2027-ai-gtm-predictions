@@ -1,8 +1,9 @@
-# A page for each of the 161 sources on the map
+# A page for each of the 164 sources on the map
 
 Everything one source said, and who answered them. Biggest reach first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
 - Elad Gil (Investor) (22 predictions, 20 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/elad-gil.txt
+- Mustafa Suleyman (Microsoft AI CEO) (18 predictions, 6 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/mustafa-suleyman.txt
 - Ashton Kutcher (Actor and investor) (2 predictions, 8 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ashton-kutcher.txt
 - Werner Vogels (Amazon) (12 predictions, 4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/werner-vogels.txt
 - a16z (Big Ideas 2027, by its partners) (67 predictions, 10 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/a16z.txt
@@ -13,7 +14,6 @@ Everything one source said, and who answered them. Biggest reach first. Part of 
 - Leopold Aschenbrenner (Situational Awareness founder) (16 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/leopold-aschenbrenner.txt
 - Vlad Svitanko (Startup growth adviser) (5 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/vlad-svitanko.txt
 - Jason Calacanis (This Week in Startups host) (3 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jason-calacanis.txt
-- Mustafa Suleyman (Microsoft AI CEO) (3 predictions, 2 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/mustafa-suleyman.txt
 - Greg Isenberg (Late Checkout) (4 predictions, 6 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/greg-isenberg.txt
 - Tom Blomfield (Monzo co-founder) (3 predictions, 6 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/tom-blomfield.txt
 - Dharmesh Shah (HubSpot cofounder and CTO) (4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dharmesh-shah.txt
@@ -53,6 +53,9 @@ Everything one source said, and who answered them. Biggest reach first. Part of 
 - Forrester (121 predictions, 3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/forrester.txt
 - BCG (Survey of 398 revenue leaders) (3 predictions): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/bcg.txt
 - Dustin Pulver (Mixture of Experts cofounder) (20 predictions, 6 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dustin-pulver.txt
+- Matt McDonagh (Agentic engineer and seed investor) (16 predictions, 4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/matt-mcdonagh.txt
+- Sujayath (Silq cofounder) (17 predictions, 5 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sujayath.txt
+- Maor Shlomo (Base44 founder) (8 predictions, 4 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/maor-shlomo.txt
 - Scott Wu (Cognition CEO): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/scott-wu.txt
 - Thorsten Ball (Amp developer): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/thorsten-ball.txt
 - Gavin Baker (Atreides managing partner) (3 replies): https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/gavin-baker.txt

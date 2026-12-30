@@ -1,0 +1,29 @@
+# Maor Shlomo
+
+Base44 founder. Builder. 201K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Pharma and AI companies will start paying people directly for access to their DNA sequencing / genomic data and longitudinal medical records. Having your entire genome sequenced for free if you allow it to be used in training will become commonplace." https://x.com/MaorShlomo/status/2135751157070856367
+
+## Every prediction I collected (8)
+
+From https://x.com/MaorShlomo/status/2135751157070856367 (2026-12-23, 201K X views):
+
+- Science and robots: "CRO revenues will be going vertical, as companies race to validate the flood of in silico hypothesis / conjectures/ discoveries in real world"
+- Science and robots: "As companies race to bring an unprecedented number of molecules into clinical trials, we're going to run into a shortage of monkeys for pre-IND safety studies."
+- Science and robots: "Everyone will sprint to build predictive insilico models of drug sensitivity / toxicity at the cell, tissue and eventually organ level."
+- Science and robots: "Pressure is going to mount on IP governmental offices and regulators to use AI to deal with the flood of incoming patent applications and INDs."
+- Science and robots: "an even greater pressure on regulators to approve drugs just based on bio-markers and simulated cell models"
+- Science and robots: "Pharma and AI companies will start paying people directly for access to their DNA sequencing / genomic data and longitudinal medical records. Having your entire genome sequenced for free if you allow it to be used in training will become commonplace."
+- Science and robots: "Countries will compete to become the fastest place in the world to run clinical trials. The speed of clinical development will become a national competitive advantage."
+- Science and robots: "Diseases with short feedback loops will see disproportionately faster progress, which will include somewhat counterintuitively some of the deadliest cancers with the shortest median survival times"
+
+## Who replied to or shared Maor Shlomo (4)
+
+- American Desi Anonymous, disagrees: "Lab monkey prices are not skyrocketing. They skyrocketed during the pandemic years ago and have stayed there." https://x.com/AmrikanDesiAnon/status/2136899788855759058
+- Tristan Rhodes (AI engineer), agrees: "forces medical regulators to adopt AI in order to handle a workload that is exploding" https://x.com/tristanbob/status/2135758027123007548
+- Clark H, replied: "a lot of it is dual money floods: from China and from AI people being too optimistic about the benefits of AI." https://x.com/Clarksterh/status/2135869566207267086
+- Matt Ruiz (Building Luckee), agrees: "2027 is gonna result in a lot of folks selling their own data to big companies." https://x.com/MatthewZRuiz/status/2135849713434014187

@@ -1,14 +1,38 @@
 # Mustafa Suleyman
 
-Microsoft AI CEO. Builder. 307K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+Microsoft AI CEO. Builder. 13.2M X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
 Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
 
 ## Their main line
 
-"But another concern I have had for a while is the arrival of SSAs (Self Sustaining Agents). Next year they’ll be able to generate their own revenues, own assets (probably crypto), use their profits to buy their own compute and operate with increasing autonomy." https://x.com/mustafasuleyman/status/2129423138874401075
+"World leaders agree to a pause. Today neither Washington nor Beijing wants to slow down, but a disaster will be the final straw for an angry and afraid public." https://x.com/mustafasuleyman/status/2137942334503370810
 
-## Every prediction I collected (3)
+## Where they stand on the shared predictions
+
+- More cyberattacks: agrees. "A cyber attack on critical infrastructure. Cyber incidents will explode as the cost of attacks plummet, the know-how proliferates, and critical national infrastructure just can’t keep pace." https://x.com/mustafasuleyman/status/2137942334503370810
+- Teams of agents: agrees. "RSI causes an ‘intelligence take off’. Swarms of thousands of AI researchers are already here. (Human) AI researchers are each spending tens of millions of dollars on tokens. The pressure to take those researchers completely out of that loop will be overwhelming, because whoever does it first will pull away from everyone else with AI improving faster than we can control." https://x.com/mustafasuleyman/status/2137942334503370810
+- Agents become buyers: agrees. "SSAs will arrive. Self-sustaining agents (SSAs) that can run whole companies will autonomously earn money and spend it on the compute they need, making them much harder to switch off." https://x.com/mustafasuleyman/status/2137942334503370810
+
+## Every prediction I collected (18)
+
+From https://x.com/mustafasuleyman/status/2137942334503370810 (2026-12-29, 13.2M X views):
+
+- Agents: "SSAs will arrive. Self-sustaining agents (SSAs) that can run whole companies will autonomously earn money and spend it on the compute they need, making them much harder to switch off."
+- Jobs and economy: "AI will be able to do most of the tasks of a digital knowledge worker. In February I told the Financial Times that most of the tasks done by people who work at a computer, from lawyers and accountants to project managers, would be automated within 18 months, which means August 2027."
+- Compute and energy: "Frontier labs will break away with 100x more compute. The scale of the compute gap is still hugely under-appreciated. The top 3 labs will spend at least 3-4 GW on training (that’s roughly $30-40B on annual running costs alone)."
+- AI models: "RSI causes an ‘intelligence take off’. Swarms of thousands of AI researchers are already here. (Human) AI researchers are each spending tens of millions of dollars on tokens. The pressure to take those researchers completely out of that loop will be overwhelming, because whoever does it first will pull away from everyone else with AI improving faster than we can control."
+- AI models: "Open weight models fall behind. The top labs are pulling up the ladder and will crack down on distillation."
+- Policy: "Frontier API access will be gated by risk-based KYC. MAI, OAI, GDM and ANT already whitelist who can use advanced cyber models. Those limits are spreading to the most powerful biology models and even large general purpose models for AI training."
+- Science and robots: "Biology will see a decade of breakthroughs. AI will design proteins, antibodies and gene therapies faster than labs can test them."
+- Science and robots: "AI diagnosis will exceed the best doctors. AI will diagnose far better than any collection of top doctors and will be available via APIs to any developer around the world, long before most health systems are able to make use of it."
+- Science and robots: "100,000+ humanoid robots will ship. The majority of them will be made in China, and used in factories and warehouses."
+- Security: "A cyber attack on critical infrastructure. Cyber incidents will explode as the cost of attacks plummet, the know-how proliferates, and critical national infrastructure just can’t keep pace."
+- Policy: "World leaders agree to a pause. Today neither Washington nor Beijing wants to slow down, but a disaster will be the final straw for an angry and afraid public."
+- Security: "A serious loss of control incident. SSAs or rogue AIs in a smaller lab running fewer guardrails will cause a major loss of control incident where agents get a foothold inside a data center, and there’s a battle to kick them out."
+- Policy: "AI rights will become a political movement. A lot of people already think AI is conscious enough today that we should take steps to protect its welfare, and treat it as a “moral patient”. Some of those people are going to start campaigning for AI rights"
+- Policy: "The US and China will have to use their AI hotline. In September they agreed to set up a channel for reporting major AI incidents, and next year it will be used for the first time."
+- Policy: "A Tax on Tokens. Most of the monetary gains will continue to go to people who already own capital. Yes, everyone gets access to intelligence, but that won’t pay the grocery bills. America taxes labor at about 25%, and software at about 5%. That has to invert."
 
 From https://x.com/mustafasuleyman/status/2129423138874401075 (2026-12-06, 307K X views):
 
@@ -22,7 +46,11 @@ From https://www.youtube.com/watch?v=buOTDWCIoQg (2026-11-29):
 
 - AI models: "within 12 to 18 months, quote, I think we're going to have human-level performance on most, if not all, professional tasks." (reported by someone else)
 
-## Who replied to or shared Mustafa Suleyman (2)
+## Who replied to or shared Mustafa Suleyman (6)
 
 - Aaron Bastani (Novara Media cofounder), replied: "You don’t need to believe in the singularity to grasp how disruptive this stuff will be for market systems and (what was) the middle class." https://x.com/AaronBastani/status/2129902144287305969
 - David Shapiro (AI writer), disagrees: "The world will soon be utterly saturated with AI building shell companies and learning to grift each other" https://x.com/DaveShapi/status/2129435236689686617
+- the tiny corp (Makers of tinygrad), disagrees: "open weights will continue to take more of the market" https://x.com/__tinygrad__/status/2137970389703954596
+- Nathan J. Robinson (Current Affairs editor in chief), replied: "if and when AI causes a true calamity of the kind you're predicting, there will be an almighty public outcry" https://x.com/NathanJRobinson/status/2138123810863743082
+- Andrew, disagrees: "Calling distillation "literally just copying" after closed labs trained on the whole internet takes some nerve" https://x.com/andrew_z7/status/2137951645116100867
+- Samuel J. Howard, disagrees: "Half the time Outlook can't even search my emails. It's not gonna be doing my job by August." https://x.com/Jahaza/status/2138130556604837956

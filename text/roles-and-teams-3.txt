@@ -1,7 +1,16 @@
-# Roles and teams: 466 predictions for 2027, part 3 of 3
+# Roles and teams: 474 predictions for 2027, part 3 of 3
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- Christian Oland (Cold email founder): "GTM engineers are going to own the offer. Agents will build lists." https://x.com/RevIncChristian/status/2125629837465534940
+- ʀᴀᴍ (Technology commentator): "Inference engineering will matter more than forward-deployed engineering." https://x.com/ramdevkar07/status/2129909227720454279
+- ivish (Growth team member, Split Markets): "practical human skills will matter more" https://x.com/beingivish/status/2131392468256207136
+- ivish (Growth team member, Split Markets): "small teams will run bigger businesses" https://x.com/beingivish/status/2131392468256207136
+- Paul Mills (Fractional marketing chief): "The traditional CMO role will become increasingly fragmented." https://www.linkedin.com/posts/paulmills-fractionalcmo_2027predictions-marketingleadership-fractionalleadership-activity-7538883175083806720-NMmh
+- Paul Mills (Fractional marketing chief): "Traditional junior marketing roles will undergo fundamental change, raising questions about how we develop tomorrow's marketing leaders." https://www.linkedin.com/posts/paulmills-fractionalcmo_2027predictions-marketingleadership-fractionalleadership-activity-7538883175083806720-NMmh
+- Paul Mills (Fractional marketing chief): "Economic uncertainty will accelerate demand for fractional leadership." https://www.linkedin.com/posts/paulmills-fractionalcmo_2027predictions-marketingleadership-fractionalleadership-activity-7538883175083806720-NMmh
+- Henry H. Ngan, MBA, CPA (CIO, CFO and professor): "The Corporate Org Chart Gets a Makeover Companies will start redesigning themselves around human-AI teams rather than traditional departments and hierarchies. Leaner teams will accomplish what once required entire divisions." https://www.linkedin.com/posts/henryhngan_ai-ai2027-artificialintelligence-activity-7539683392695582723-WT6k
+- Devansh (GTM team member, Techolution): "6) GTM as a role will finally get some definition. We'll see multiple specialized roles emerge instead of expecting one GTM hire to do everything." https://x.com/DevanshAr05/status/2132407753872457776
 - Aabha Tiwari (Agency founder, Groie): "The next generation of SaaS CMOs will need to understand product economics better than marketing channels." https://www.linkedin.com/posts/aabha-tiwari-groie-productmarketing_saasmarketing-b2bmarketing-marketingtrends2027-activity-7539019532166918144-W2ZY
 - Jordan West (Agency CEO and ecommerce investor): "The best ecommerce brands will start treating creator recruitment as seriously as they treat customer acquisition." https://x.com/jordantwestecom/status/2133642132552323392
 - Kosuke (Software startup founder, Noimos AI): "marketers who only repeat manual tasks will be replaced" https://x.com/kosuke_agos_en/status/2118372629249962231

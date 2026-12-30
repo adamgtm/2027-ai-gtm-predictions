@@ -1,8 +1,10 @@
-# AI models: 239 predictions for 2027, part 1 of 2
+# AI models: 241 predictions for 2027, part 1 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/ai-models-2.txt
 
 - Elad Gil (Investor): "2027 should similarly be a big (even bigger) year" https://blog.eladgil.com/p/ai-10x-in-2027
+- Mustafa Suleyman (Microsoft AI CEO): "RSI causes an ‘intelligence take off’. Swarms of thousands of AI researchers are already here. (Human) AI researchers are each spending tens of millions of dollars on tokens. The pressure to take those researchers completely out of that loop will be overwhelming, because whoever does it first will pull away from everyone else with AI improving faster than we can control." https://x.com/mustafasuleyman/status/2137942334503370810
+- Mustafa Suleyman (Microsoft AI CEO): "Open weight models fall behind. The top labs are pulling up the ladder and will crack down on distillation." https://x.com/mustafasuleyman/status/2137942334503370810
 - Werner Vogels (Amazon): "Vogels predicts neuroscience will increasingly influence how systems are designed in the years to come." (reported by someone else) https://www.aboutamazon.com/news/aws/werner-vogels-tech-predictions-2027
 - Werner Vogels (Amazon): "In 2027 and beyond, builders will design for sovereignty the way they design for security and cost." https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
 - Werner Vogels (Amazon): "Increasingly, computer scientists are looking to the brain as a source of ideas, and neuroscience will increasingly influence how we design systems in the years to come." https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
@@ -204,6 +206,3 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Gigi de Vries (Tracks payments and MENA markets): "2027 prediction: Google is winning the AI race." https://x.com/Gigimp1/status/2132777025140355456
 - Stepan Goncharov: "By EOY, the only coding benchmark types that would make sense would be time and cost for task completion. Number of tokens spent will go away, scores will go away too, it would be extremely hard to design a benchmark that would not be immediately saturated" https://x.com/stepango/status/2132513058627215390
 - EZ (Security and tech poster): "the shift to self-hosted open weight models for privacy reasons will continue" https://x.com/IAMERICAbooted/status/2133934450001989855
-- ʀᴀᴍ (Technology commentator): "Frontier-level AI runs locally on phones by the end of 2027." https://x.com/ramdevkar07/status/2129909227720454279
-- ʀᴀᴍ (Technology commentator): "Models collapse faster as public internet data shrinks and private business data stays hard to access." https://x.com/ramdevkar07/status/2129909227720454279
-- Ilman Shazhaev (Founder and CEO, Dizzaract): "Other Gulf governments will ask for the same terms: frontier models, hosted locally, with the state keeping the intellectual property. Each of them will need enough inference capacity at home to serve those agents." https://x.com/shzhv13/status/2127770148756971683

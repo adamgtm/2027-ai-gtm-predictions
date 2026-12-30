@@ -1,23 +1,23 @@
 topic,area,predictions,sources,investors_on_the_map,gtm_operators_on_the_map,builders_on_the_map,analysts_on_the_map
 Marketing and brand,GTM,544,279,7,40,2,7
-"Software, services and pricing",AI and business,502,273,12,22,11,8
-Roles and teams,AI and business,466,286,6,32,9,5
-Security,AI,404,199,13,1,10,8
+"Software, services and pricing",AI and business,507,275,12,22,13,8
+Roles and teams,AI and business,474,288,6,32,11,5
+Security,AI,406,200,13,1,11,8
 AI money,AI,396,202,15,7,4,6
-Agents,AI and business,375,243,12,5,9,10
+Agents,AI and business,379,244,12,5,10,10
 Enterprise adoption,AI and business,367,236,10,10,5,8
-Compute and energy,AI,289,146,10,0,0,7
+Compute and energy,AI,291,148,10,0,2,7
 Sales,GTM,249,119,2,21,0,3
-AI models,AI,239,161,12,1,6,5
-Science and robots,AI,228,136,10,0,3,6
+AI models,AI,241,161,12,1,6,5
+Science and robots,AI,239,138,10,0,5,6
 Ads and media,GTM,205,144,3,9,1,5
 Search and AEO,GTM,204,102,1,12,0,3
 Buying,GTM,200,142,6,22,3,8
 GTM tools,GTM,176,111,1,24,2,2
 Customer service,GTM,173,111,3,8,4,4
+Software development,AI and business,172,105,4,1,7,1
 AI shopping,AI and business,167,112,5,7,6,5
-Policy,AI,158,88,3,1,1,6
-Software development,AI and business,158,103,4,1,5,1
-Data and context,AI and business,157,112,5,9,4,4
-Jobs and economy,AI,155,107,3,6,5,5
+Policy,AI,164,90,3,1,3,6
+Data and context,AI and business,158,113,5,9,5,4
+Jobs and economy,AI,156,108,3,6,6,5
 Consumer AI,AI,109,76,7,1,4,2

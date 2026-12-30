@@ -1,6 +1,15 @@
 # Who replied to whom, part 2 of 3
 
-319 replies, quote posts and shares, grouped by the source they answer. These people really answered each other, or shared the other's post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies-3.txt
+336 replies, quote posts and shares, grouped by the source they answer. These people really answered each other, or shared the other's post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies-3.txt
+
+## To Maja Voje (GTM Strategist)
+
+Maja Voje said: "❌ 30-person marketing team ✅ 1 operator running 50 agents" https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
+
+- Ariel Cohen (Swan AI GTM engineer): "I'm watching GTM engineering 1.0 get replaced by 2.0" https://www.linkedin.com/posts/arielcohen-aigrowth_im-watching-gtm-engineering-10-get-replaced-activity-7532869780760866816-oK7b
+- Frank Sondors (Salesforge and Calendio CEO, disagrees): "I don't believe number 5 is a thing." https://www.linkedin.com/feed/update/urn:li:activity:7538110110741655552?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538110110741655552%2C7538119140620890112%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538119140620890112%2Curn%3Ali%3Aactivity%3A7538110110741655552%29
+- Bill Stathopoulos (SalesCaptain CEO, disagrees): "My money’s against one rep owning the whole funnel." https://www.linkedin.com/feed/update/urn:li:activity:7538110110741655552?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538110110741655552%2C7538209582624509953%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538209582624509953%2Curn%3Ali%3Aactivity%3A7538110110741655552%29
+- Ankit Modi (GTM strategist, RevPartners, agrees): "The '1 operator running 50 agents' one is already happening." https://www.linkedin.com/feed/update/urn:li:activity:7538110110741655552?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538110110741655552%2C7538117089983754240%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538117089983754240%2Curn%3Ali%3Aactivity%3A7538110110741655552%29
 
 ## To Sam Jacobs (Pavilion)
 
@@ -79,12 +88,40 @@ Forrester said: "Agentic buying will play a role in 75% of B2B purchases." https
 
 Dustin Pulver said: "Enterprise software will stop being something organizations buy and increasingly become something they generate." https://x.com/PulverDustin/status/2137224081921417607
 
+- Sujayath (Silq cofounder): "Domain expertise will not matter anymore. AI will take that over, just like it did coding." https://x.com/sujayath/status/2137500849047756896
 - Bret Johnson (Forwardreach founder, disagrees): "The apples to apples comparison is AI native SaaS, that's 10x the functionality, at 1/10th the price, updated daily." https://x.com/bretajohnson/status/2137462169684046195
 - jihyun (Zomma Labs cofounder, agrees): "I’ve been talking to enterprises who want to rip out all SaaS by next year because everyone in the tech team is coding agent pilled." https://x.com/jihprobs/status/2137446749274779850
 - Yannes Wehebrink (SAP machine learning engineer, agrees): "From my experience the model is rarely what stalls a rollout" https://x.com/yanneswehebrink/status/2137410589219533016
 - Mo (disagrees): "not sold on ai mastering taste in a year" https://x.com/Mohadiz/status/2137508642136145951
 - Jesse Williams (Jozu cofounder, disagrees): "a lot of open source/weights models and harnesses will be the answer for companies that can afford the engineering burden." https://x.com/FriendsCallMeJW/status/2137491153926688866
-- Sujayath (Silq cofounder): "Domain expertise will not matter anymore. AI will take that over, just like it did coding." https://x.com/sujayath/status/2137500849047756896
+
+## To Matt McDonagh (Agentic engineer and seed investor)
+
+Matt McDonagh said: "Persistent agents don't want your buttons, your onboarding tooltips, or your per-seat license." https://x.com/McDonaghMatthew/status/2136821054131646796
+
+- Pagalavan Arivu (Works in SaaS security, disagrees): ""Pull requests are dead" sounds great until a SOC 2 auditor asks who approved the production change." https://x.com/PagalavanArivu/status/2137299901566308827
+- Murat Can Ümit (AI solutions architect): "I ask the human far less often, but I keep that yes for whatever can't be undone." https://x.com/M_CanUmit/status/2137503262375051697
+- Pramod Agrawal (Senior tech executive, agrees): "Design of the software factory will prevail Software production itself" https://x.com/pagrawal/status/2137363763036877230
+- Manel (Engineer, disagrees): "A little optimistic for 2027... as half the industry is still stuck in 2017." https://x.com/alcoceba/status/2137626702901559782
+
+## To Sujayath (Silq cofounder)
+
+Sujayath said: "A zero-human company will cross $100M in revenue in 2027. A company run entirely by agents, with no humans in the loop." https://x.com/sujayath/status/2137448817943523421
+
+- Skshukla (disagrees): "how do you plan or debug AI hallucinations without domain expertise?" https://x.com/TheSKShukla/status/2137556053521031219
+- Benjamin Shiller (Economist, disagrees): "4 will be wrong. 1, not 0. These models will continue to have blind spots, and their mistakes will be magnified." https://x.com/BenjaminShiller/status/2137638150923305137
+- Vijayakumar (disagrees): "True for simple pipelines, false once you need context isolation, parallel execution, or real permission limits" https://x.com/Vijayakumar4057/status/2137783457216651419
+- Rohan Sharma (8i Ventures, disagrees): "I feel this will become a moat (in 2027 at least)" https://x.com/encaraRohan/status/2137814060657963258
+- Arnav Sharma (Enterpret founder, agrees): "13 is kinda here already, my agents send me videos" https://x.com/arnavshr/status/2137584504340701585
+
+## To Maor Shlomo (Base44 founder)
+
+Maor Shlomo said: "Pharma and AI companies will start paying people directly for access to their DNA sequencing / genomic data and longitudinal medical records. Having your entire genome sequenced for free if you allow it to be used in training will become…" https://x.com/MaorShlomo/status/2135751157070856367
+
+- American Desi Anonymous (disagrees): "Lab monkey prices are not skyrocketing. They skyrocketed during the pandemic years ago and have stayed there." https://x.com/AmrikanDesiAnon/status/2136899788855759058
+- Tristan Rhodes (AI engineer, agrees): "forces medical regulators to adopt AI in order to handle a workload that is exploding" https://x.com/tristanbob/status/2135758027123007548
+- Clark H: "a lot of it is dual money floods: from China and from AI people being too optimistic about the benefits of AI." https://x.com/Clarksterh/status/2135869566207267086
+- Matt Ruiz (Building Luckee, agrees): "2027 is gonna result in a lot of folks selling their own data to big companies." https://x.com/MatthewZRuiz/status/2135849713434014187
 
 ## To Scott Wu (Cognition CEO)
 
@@ -356,45 +393,4 @@ Ben Jones said: "Marketing within sales-led GTMs will be account-based by defaul
 Sara McNamara said: "Big specialist teams → smaller teams of hybrid operators who are part AI technologist, part process and GTM strategist/PMM" https://www.linkedin.com/posts/saramcnamara_something-im-not-sure-linkedin-is-ready-activity-7538708281200947201-rda7
 
 - Nick James, MBA (AI and Automation Consultant, joking): "Asking for three people is greedy. Asking for $180k in AI tools to do what three people did is visionary. Same ask, better font." https://www.linkedin.com/feed/update/urn:li:activity:7538708281200947201?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538708281200947201%2C7538987063816126465%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538987063816126465%2Curn%3Ali%3Aactivity%3A7538708281200947201%29
-
-## To Ariel Cohen (Swan AI GTM engineer)
-
-Ariel Cohen said: "SDR > AE > CS handoffs -> one person owns the account" https://www.linkedin.com/posts/arielcohen-aigrowth_my-gtm-2027-predictions-1-agents-that-activity-7539732804000063488-HFpj
-
-- Maja Voje (GTM Strategist, agrees): "People will roast you on #3 - but I totally believe it is possible too" https://www.linkedin.com/feed/update/urn:li:activity:7539732804000063488?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539732804000063488%2C7540355894069391360%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540355894069391360%2Curn%3Ali%3Aactivity%3A7539732804000063488%29
-- Jeremiah Teo (Charisma Business Coach, disagrees): "#8 is the only one I'd bet against, most buyers still won't let an agent sign a six-figure contract without a human in the loop." https://www.linkedin.com/feed/update/urn:li:activity:7539732804000063488?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539732804000063488%2C7540048080415469569%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540048080415469569%2Curn%3Ali%3Aactivity%3A7539732804000063488%29
-
-## To Nick Mehta (Led Gainsight)
-
-Nick Mehta said: "Number 1 is going to go from an emerging trend to mainstream. For decades, services/consulting/etc. was "ick" for elitist tech folks except for independent tech thinkers like Palantir." https://x.com/nrmehta/status/2133736470158422026
-
-- Jason Lemkin (SaaStr): "Everyone will begin moving more and more workflows off their systems of records." https://x.com/jasonlk/status/2131626029353718085
-
-## To Kaleigh Moore (Creator strategist and author)
-
-Kaleigh Moore said: "I think we're going to see some B2B creators with 5,000 followers become more valuable to brands than those with 500,000 in 2027." https://www.linkedin.com/posts/kaleighmoore_i-think-were-going-to-see-some-b2b-creators-activity-7539426729204023296-PvBN
-
-- Morgan J Ingram (Sales trainer): "Low key LI is the best way to feed AEO right now." https://x.com/morganjingram/status/2129795129166962888
-- Dan Albert (Co-Founder at 456 Growth Media): "5K over 500K is going to make a lot of rate cards obsolete." https://www.linkedin.com/feed/update/urn:li:ugcPost:7539095394551599104?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7539095394551599104%2C7540040078207692801%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287540040078207692801%2Curn%3Ali%3AugcPost%3A7539095394551599104%29
-
-## To Morgan J Ingram (Sales trainer)
-
-Morgan J Ingram said: "We'll see more Event SDRs who ONLY run events, in-person activations, and dinners." https://x.com/morganjingram/status/2133566637022552338
-
-- Kavish Lodha (Databar GTM lead): "in-person events and cold calling coming back as the cheat code in 2027 is honestly hilarious" https://x.com/Kavish_AI/status/2135729002438443468
-- Mike Yerke (Ex-Confluent): "There is real GTME work going on it’s just far and in between and rarely shared." https://x.com/mikeyerke/status/2133916105701740690
-- Michel Lieben (CEO at ColdIQ, agrees): "I see the #8 already happening with teams" https://www.linkedin.com/feed/update/urn:li:activity:7541506685052444672?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7541506685052444672%2C7541835715739992064%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287541835715739992064%2Curn%3Ali%3Aactivity%3A7541506685052444672%29
-
-## To Scott Brinker (Chiefmartec analyst)
-
-Scott Brinker said: "I think "coherence" will be a bigger marketing challenge than "context" next year." https://www.linkedin.com/posts/sjbrinker_sasvisionary-activity-7539321302038462464-Msj4
-
-- Tejas Manohar (Hightouch cofounder and co-CEO): "The number one thing people underestimated about AI was change management." https://www.linkedin.com/posts/tejasmanohar_the-number-one-thing-people-underestimated-activity-7533592922253049856-o09w
-
-## To Om Dubey (Lucidity founder’s office)
-
-Om Dubey said: "Nobody opens the CRM anymore. Agents write to it." https://www.linkedin.com/posts/om-dubey_my-predictions-for-gtm-in-2027-screenshot-activity-7537743130524180480-6PXH
-
-- Sripathi Chakkravarthi (SaaS Sales simplified, disagrees): "hmm 'GTM engineer' has already peaked and its a RevOps skill" https://www.linkedin.com/feed/update/urn:li:activity:7537743130524180480?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7537743130524180480%2C7537902964825300992%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287537902964825300992%2Curn%3Ali%3Aactivity%3A7537743130524180480%29
-- Chris Muldoon (CEO at Punch!, joking): "Cold calls coming back I'll happily take." https://www.linkedin.com/feed/update/urn:li:activity:7537743130524180480?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7537743130524180480%2C7537894029519364096%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287537894029519364096%2Curn%3Ali%3Aactivity%3A7537743130524180480%29
 

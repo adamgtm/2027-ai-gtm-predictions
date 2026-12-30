@@ -1,7 +1,11 @@
-# Agents: 375 predictions for 2027, part 2 of 2
+# Agents: 379 predictions for 2027, part 2 of 3
 
-Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/agents-3.txt
 
+- Tom Shea (Chief executive officer, OneStream): "Finance will work through a single agent, starting within the tools teams already use." (reported by someone else) https://solutionsreview.com/enterprise-resource-planning/worktech-predictions-from-industry-experts-for-2027/
+- Yoav Abrahami (CTO, Wix Enterprise): "Yoav Abrahami predicts the hardest problem of 2027 sits in the interface between an AI agent and the person using it." (reported by someone else) https://ably.com/blog/ai-engineering-challenges
+- Suraj Sharma (Startup and AI educator, eToro Builders): "ai agents will start paying other ai agents for work" https://x.com/suraj_sharma14/status/2129463349750444239
+- Abhishek Barla (Builds AI agents, Snapchat): "7. Agents get onboarded like employees: their own identity, a human owner, scoped permissions and an off switch. Agent access reviews become routine." https://x.com/beingbarla/status/2132921904982073449
 - Walden (Works on code at Cognition): "I don’t think its even crazy to think that by the end of 2027, a Devin Bot can be tasked with a task as broad as “make as much money as possible for my business given $X to start”." https://x.com/walden_yan/status/2132544255285723591
 - Mickey from Arcadia (Chief executive, influencer marketing): "Entire corporate departments could become autonomous." https://x.com/mickeyhardy/status/2127400054432416242
 - Zephyr (AI and chips commentator): "Automating more parts of knowledge work and coding will continue (persistent agents available to customers will run for weeks)" https://x.com/zephyr_z9/status/2108166816099098943
@@ -192,6 +196,3 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Michael Dineen (VP of data science, Brightflag): "Legal teams without trusted systems of record will get left behind on agentic AI in 2028 and beyond." (reported by someone else) https://brightflag.com/resources/2027-brightflag-staff-predictions/
 - Philip Dutton (President, Solidatus): "2027 will be the year humans stop being meaningfully in the loop." (reported by someone else) https://solutionsreview.com/ai-and-enterprise-technology-predictions-from-industry-experts-for-2027/
 - Robert Cooke (CEO, 3forge): "Prediction Three: AI Governance Will Extend Beyond the Agent" https://vmblog.com/bylines/the-changing-economics-of-ai-developed-software-four-predictions-for-2027/
-- Robert Kirk (CEO, InterGen Data): "“I expect firms to name someone accountable for agent risk before they can give that person a reliable inventory of the agents in production,”" (reported by someone else) https://www.cio.com/article/4258856/ai-agents-in-2027-major-growth-scrutiny-and-outages-ahead.html
-- Stephanie Overby (Writer at CIO): "As AI agents spread, overseeing what they are allowed to do will become a regular part of the CIO’s work. An agentic tool can write and run code, call services, and move data between systems, so the question for Cornerstone’s Little is “what it can reach, what it cannot, and how we know afterward what it did.”" (reported by someone else) https://www.cio.com/article/4258837/5-ways-the-cio-role-will-expand-in-2027-and-what-to-delegate.html
-- Yasmin Rajabi (Chief operating officer, CloudBolt): "Trust, Not Technology, Will Determine How Far Infrastructure Automation Goes" (reported by someone else) https://www.dbta.com/Editorial/Trends-and-Applications/Companies-Predict-Deeply-Embedded-AI-That-Must-Prove-Its-Value-in-2027-177846.aspx

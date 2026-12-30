@@ -1,10 +1,15 @@
-# Policy: 158 predictions for 2027
+# Policy: 164 predictions for 2027
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
 - Elad Gil (Investor): "Expect the media to sound hysterical on a subset of these purposefully (see also what was done with nuclear industry, how crime gets reported in the US media, etc)" https://blog.eladgil.com/p/ai-10x-in-2027
 - Elad Gil (Investor): "2027 continues to have regulatory risk around both OSS and data centers that could impede humanities ability to move ahead." https://blog.eladgil.com/p/ai-10x-in-2027
 - Elad Gil (Investor): "The world will be increasingly more transparent and information will be easier to find about individuals- easier to find obscure things. Press will be empowered by this, and hopefully individual citizens will too." https://blog.eladgil.com/p/ai-10x-in-2027
+- Mustafa Suleyman (Microsoft AI CEO): "Frontier API access will be gated by risk-based KYC. MAI, OAI, GDM and ANT already whitelist who can use advanced cyber models. Those limits are spreading to the most powerful biology models and even large general purpose models for AI training." https://x.com/mustafasuleyman/status/2137942334503370810
+- Mustafa Suleyman (Microsoft AI CEO): "World leaders agree to a pause. Today neither Washington nor Beijing wants to slow down, but a disaster will be the final straw for an angry and afraid public." https://x.com/mustafasuleyman/status/2137942334503370810
+- Mustafa Suleyman (Microsoft AI CEO): "AI rights will become a political movement. A lot of people already think AI is conscious enough today that we should take steps to protect its welfare, and treat it as a “moral patient”. Some of those people are going to start campaigning for AI rights" https://x.com/mustafasuleyman/status/2137942334503370810
+- Mustafa Suleyman (Microsoft AI CEO): "The US and China will have to use their AI hotline. In September they agreed to set up a channel for reporting major AI incidents, and next year it will be used for the first time." https://x.com/mustafasuleyman/status/2137942334503370810
+- Mustafa Suleyman (Microsoft AI CEO): "A Tax on Tokens. Most of the monetary gains will continue to go to people who already own capital. Yes, everyone gets access to intelligence, but that won’t pay the grocery bills. America taxes labor at about 25%, and software at about 5%. That has to invert." https://x.com/mustafasuleyman/status/2137942334503370810
 - Tomasz Tunguz (Theory Ventures): "American sentiment toward AI turns as the first breakout AI consumer applications succeed." https://tomtunguz.com/2027-predictions/
 - Scott Galloway (Prof G): "Yes, I just predicted Congress will come for Jensen and Big Tech, and I don’t think he’ll last through 2027 as CEO." https://www.profgmedia.com/p/2027-predictions
 - Leopold Aschenbrenner (Situational Awareness founder): "Labs coordinating, state rules or US-China guardrails slow progress down (he calls this near-certain)" (reported by someone else) https://x.com/nicbstme/status/2126777747385008387
@@ -12,6 +17,7 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - PwC: "AI value outweighs AI fears, even as risks grow" https://www.pwc.com/us/en/services/ai/ai-predictions.html
 - Tomasz Tunguz (Theory Ventures): "no new US data-center permits in 2027" (reported by someone else) https://www.openx.social/articles/tomasz-tunguz-makes-12-forecasts-for-2027
 - Forrester: "Forrester predicts that an AI-related negligence lawsuit will force out a CEO or prompt another leadership change." (reported by someone else) https://www.govinfosecurity.com/ai-risks-put-enterprise-resilience-to-test-in-2027-a-33124
+- Sujayath (Silq cofounder): "AI sovereignty will be a big issue. Agents running on foreign models and foreign clouds will be treated like immigrants, facing discrimination in favor of resident and citizen agents built locally." https://x.com/sujayath/status/2137448817943523421
 - Steven Wolfe Pereira (Alpha founder and CEO): "A Delaware court allows a shareholder lawsuit over AI oversight to proceed." https://www.linkedin.com/posts/wolfepereira_predictions-aigovernance-activity-7539448067218112512-3-hZ
 - Brendan Short (The Signal founder): "ai will become incredibly politicized in 2027." https://x.com/brendanjshort/status/2134750015503434073
 - EY (Professional services firm): "AI capacity will follow capital and community consent" https://www.ey.com/en_gl/insights/tech-sector/top-10-predictions-for-technology-companies-in-2027

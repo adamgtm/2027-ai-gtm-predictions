@@ -1,4 +1,4 @@
-# Software development: 158 predictions for 2027
+# Software development: 172 predictions for 2027
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
@@ -17,6 +17,20 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - a16z (Big Ideas 2027, by its partners): "Partners predict that the models which broke our software will rebuild it from formal specs, that security becomes the main moat, that fundraising turns into a function call, and that solo founders still need people with real skin in the game." (reported by someone else) https://coretakes.com/vc-view/a16z-big-ideas-2027-part-2
 - Forrester: "Next year’s seismic shift is the focus on accountability for agentic software development." https://www.forrester.com/report/predictions-2027-software-development/RES202147
 - Dustin Pulver (Mixture of Experts cofounder): "In 2026, AI killed the IDE. In 2027, the friction between thought and tangible output will approach zero." https://x.com/PulverDustin/status/2137224081921417607
+- Matt McDonagh (Agentic engineer and seed investor): "The moment agents 10x or 100x your code volume, human line-by-line review collapses into LGTM theater." https://x.com/McDonaghMatthew/status/2136821054131646796
+- Matt McDonagh (Agentic engineer and seed investor): "Version control is already under pressure to evolve past text patches into semantic, AST-aware merging and provenance graphs." https://x.com/McDonaghMatthew/status/2136821054131646796
+- Matt McDonagh (Agentic engineer and seed investor): "When production of code becomes free, verification becomes the entire game. Writing drops in value while designing ungameable verification harnesses becomes the highest-status Staff+ engineering craft in the industry." https://x.com/McDonaghMatthew/status/2136821054131646796
+- Matt McDonagh (Agentic engineer and seed investor): "adversarial, multi-model pipelines will become standard CI/CD in 2027 and beyond." https://x.com/McDonaghMatthew/status/2136821054131646796
+- Matt McDonagh (Agentic engineer and seed investor): "Power users are moving to cloud-first execution: instant, ephemeral microVMs that clone full production systems (databases, queues, headless browsers) per task. Your laptop and your phone become thin cockpits." https://x.com/McDonaghMatthew/status/2136821054131646796
+- Matt McDonagh (Agentic engineer and seed investor): "The file-tree IDE and the stateless chat window are giving way to agent-first control planes with persistent memory, asynchronous task queues, and real identity" https://x.com/McDonaghMatthew/status/2136821054131646796
+- Matt McDonagh (Agentic engineer and seed investor): "Codebases are about to reorganize themselves for machine legibility over human aesthetics." https://x.com/McDonaghMatthew/status/2136821054131646796
+- Matt McDonagh (Agentic engineer and seed investor): "agents will maintain codebase architecture better than most top engineers ever did." https://x.com/McDonaghMatthew/status/2136821054131646796
+- Matt McDonagh (Agentic engineer and seed investor): "On-call bots will patch production before you find your glasses" https://x.com/McDonaghMatthew/status/2136821054131646796
+- Matt McDonagh (Agentic engineer and seed investor): "Every time a human corrects an agent or production throws a surprise, a meta-agent distills the lesson into a new lint rule and updates AGENTS.md. Meanwhile, background agents run through off-peak compute windows pruning dead code, patching CVEs, and executing migrations continuously." https://x.com/McDonaghMatthew/status/2136821054131646796
+- Sujayath (Silq cofounder): "Your best hand coders could be your worst agent coders. And some of your weakest hand coders will turn out to be great in the agentic world." https://x.com/sujayath/status/2137448817943523421
+- Sujayath (Silq cofounder): "Coding interviews will die. Testing people on hand coding makes no sense when AI writes 99% of the code." https://x.com/sujayath/status/2137448817943523421
+- Sujayath (Silq cofounder): "Non-engineers will write more code than engineers." https://x.com/sujayath/status/2137448817943523421
+- Sujayath (Silq cofounder): "You have to scrap your entire codebase and rebuild from scratch. You can’t bolt AI onto your old platform. The longer you wait, the more it costs." https://x.com/sujayath/status/2137448817943523421
 - Scott Wu (Cognition CEO): "Over the next 12-24 months we will experience decades worth of software evolution, with all of the upsides (new product experiences, much faster modernization, and reliablility work) and downsides (security vulnerabilities and threat vectors)." https://x.com/ScottWu46/status/2128785544997900558
 - Patrick Salyer (Mayfield partner): "2. Adopt a Software Factor or Die" https://www.linkedin.com/posts/patricksalyer_2027-predictions-ai-native-company-building-activity-7538690988244967424-snsQ
 - Jonathan Martinez (GrowthPair founder): "5/ More sites will be completely built with Claude Code. This’ll give teams way more ease to make changes, run tests, etc" https://www.linkedin.com/posts/jon4growth_heres-my-predictions-for-ai-marketing-in-activity-7539326259705806848-yGlJ

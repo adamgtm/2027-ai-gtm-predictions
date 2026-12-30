@@ -1,7 +1,10 @@
-# Compute and energy: 289 predictions for 2027, part 2 of 2
+# Compute and energy: 291 predictions for 2027, part 2 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- High Cagr (Macro and tech analyst and investor): "At least one neocloud restructures or sells (neoclouds split)" https://x.com/HiCagr/status/2124269589668462645
+- High Cagr (Macro and tech analyst and investor): "Rates, negative FCF and moratoriums do not cut capex" https://x.com/HiCagr/status/2124269589668462645
+- High Cagr (Macro and tech analyst and investor): "Vertical integration is every hyper's best move, ASICs gain training share, labs co-design their own silicon, and ASICs and GPUs fight over the same CoWoS, HBM and lasers" https://x.com/HiCagr/status/2124269589668462645
 - High Cagr (Macro and tech analyst and investor): "TSMC hikes CoWoS again, spillover to Intel" https://x.com/HiCagr/status/2124269589668462645
 - High Cagr (Macro and tech analyst and investor): "Merchant GPU pool shrinks so rental rates climb" https://x.com/HiCagr/status/2124269589668462645
 - High Cagr (Macro and tech analyst and investor): "Nvidia loses pricing power and GPU owners capture it" https://x.com/HiCagr/status/2124269589668462645

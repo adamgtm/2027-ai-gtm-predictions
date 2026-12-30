@@ -1,7 +1,10 @@
-# AI models: 239 predictions for 2027, part 2 of 2
+# AI models: 241 predictions for 2027, part 2 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- ʀᴀᴍ (Technology commentator): "Frontier-level AI runs locally on phones by the end of 2027." https://x.com/ramdevkar07/status/2129909227720454279
+- ʀᴀᴍ (Technology commentator): "Models collapse faster as public internet data shrinks and private business data stays hard to access." https://x.com/ramdevkar07/status/2129909227720454279
+- Ilman Shazhaev (Founder and CEO, Dizzaract): "Other Gulf governments will ask for the same terms: frontier models, hosted locally, with the state keeping the intellectual property. Each of them will need enough inference capacity at home to serve those agents." https://x.com/shzhv13/status/2127770148756971683
 - Lincoln (Retired bank engineer): "Google will leverage as much of their assets to harm the other models, not directly, like blocking Gmail access, but they will make scraping harder." https://x.com/Presidentlin/status/2132928103341285465
 - Salman Bareesh (Marketing and sales engineer): "somehow, i feel we might witness an early form of AGI by Q4." https://x.com/salbareesh/status/2132507036751745358
 - Justin Parnell (B2B sales commentator): "There will be more text generated in Neuralese than English by end of year." https://www.linkedin.com/posts/justin-parnell_spicy-prediction-for-2027-there-will-be-activity-7539125007499804673-XSiX

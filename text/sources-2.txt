@@ -1,14 +1,11 @@
-# What the 161 sources on the map said, part 2 of 2
+# What the 164 sources on the map said, part 2 of 2
 
 By shared prediction. Exact quotes, with links. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
-## Teams of agents: partly agree (1)
-
-- Andrew Tretyakov, a16z (Big Ideas 2027, by its partners, 2.5M X views): "A swarm will be useful only at the frontier" https://a16zfrontier.com/posts/article/big-ideas-2027/
-
-## Teams of agents: agree (11)
+## Teams of agents: agree (13)
 
 - Elad Gil (Investor, 49.8M X views): "As agentic swarms come to the mainstream (and by this I mean tech companies - it will propagate slower to others) we will move from having a smart chatbot intern to having virtual agentic departments you can spin up and down." https://blog.eladgil.com/p/ai-10x-in-2027
+- Mustafa Suleyman (Microsoft AI CEO, 13.2M X views): "RSI causes an ‘intelligence take off’. Swarms of thousands of AI researchers are already here. (Human) AI researchers are each spending tens of millions of dollars on tokens. The pressure to take those researchers completely out of that loop will be overwhelming, because whoever does it first will pull away from everyone else with AI improving faster than we can control." https://x.com/mustafasuleyman/status/2137942334503370810
 - Boris Cherny (Claude Code, 1.8M X views): "We have gone from hardware, to machine code, to high level languages, to agents, to agents managing agents" https://borischerny.com/ai/2026/12/21/software-singularity.html
 - Nicolas Bustamante (AI at Microsoft, founded Fintool, 104K X views): "It’ll be maintained 24/7 by a fleet of agents looking at telemetry, fixing bugs, optimizing performance and continuously building new features." https://x.com/nicbstme/status/2135795368076202304
 - Alex Lindahl (Clay, 647 LinkedIn likes): "Reps become the CRO of their fleet of agents" https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV
@@ -16,9 +13,35 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 - Andy Berman, Runlayer, Felicis (Its founders and investors, 16K X views): "Human-in-the-loop dies in 2027." https://felicisnewsletter.substack.com/p/2027-predictions
 - Patrick Spychalski, The Kiln, Clay’s 33 voices (33 GTM operators, one prediction each, 4K X views): "Cutting-edge businesses will run essentially every technical GTM function with agents." https://www.clay.com/gtm-engineering/gtm-predictions-2027
 - Kieran Flanagan (Ex-HubSpot, 3K X views): "Agents who coordinate and execute work across the team." https://x.com/searchbrat/status/2134308720788079033
+- Matt McDonagh (Agentic engineer and seed investor): "Every time a human corrects an agent or production throws a surprise, a meta-agent distills the lesson into a new lint rule and updates AGENTS.md. Meanwhile, background agents run through off-peak compute windows pruning dead code, patching CVEs, and executing migrations continuously." https://x.com/McDonaghMatthew/status/2136821054131646796
 - Guillermo Rauch (Vercel CEO): "The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses" https://x.com/rauchg/status/2135878253055508813
 - Prosus Ventures (Venture capital firm): "Before the end of 2027, an AI agent swarm will produce a verified result in biology" https://www.prosus.com/news-insights/2026/prosus-ventures-2027-predictions
 - Capgemini (Technology consulting firm): "Multi-agent systems can coordinate complex processes, making enterprises more responsive and autonomous" https://www.capgemini.com/insights/research-library/top-tech-trends-of-2027/
+
+## Building over buying: disagree (7)
+
+- Ashton Kutcher (Actor and investor, 5M X views): "You will get annoyed because ITs going to break and you will revert to the best in class saas." https://x.com/aplusk/status/2135547173458911373
+- Dharmesh Shah (HubSpot cofounder and CTO, 140K X views): "I'm in agreement with @aplusk here, but I'd take it further. When you buy a software/SaaS product (vs. build your own), there are a number of network/community advantages you get" https://x.com/dharmesh/status/2135808253212692874
+- Tomasz Tunguz (Theory Ventures, 64K X views): "That is why applications may resurge in 2027. Packaged AI SaaS secures one codebase once & spreads the bill across 10,000 customers." https://x.com/ttunguz/status/2135037308881731806
+- Kevin Indig (Growth Memo, 210 LinkedIn likes): "I believe 2027 is the year we realize that replacing software subscriptions with vibe-coded solutions comes at a hefty security risk." https://www.growth-memo.com/p/2027-predictions
+- Insight Partners (13 investors and operators, 893 X views): "Chief Business Officer Byron Lichtenstein expects 2027 to be the year companies stop trying to build everything in-house." https://www.insightpartners.com/ideas/predictions-2027/
+- Jon Yongfook (Bannerbear founder): "In 2027 we will reinvent SaaS from first principles. 2025 to 2026: vibe code a bunch of spaghett 2027: token subsidies disappear, nobody has time to maintain internal vibe coded slop Cue: “there must be a better way”" https://x.com/yongfook/status/2133778049133084674
+- Patrick Salyer (Mayfield partner): "As code commoditizes and AI driven breaches ramp up, security, governance and compliance become core value propositions for buy vs build." https://www.linkedin.com/posts/patricksalyer_2027-predictions-ai-app-technology-trends-activity-7539411799675351043-glxN
+
+## Building over buying: partly agree (1)
+
+- Jason Lemkin (SaaStr, 39K X views): "I do think for 2027, this is going to be the death of many SaaS players and of vibe coding." https://www.tikr.com/blog/saastrs-jason-lemkin-predicts-2027-is-the-death-of-many-saas-players-salesforce-has-to-prove-him-wrong
+
+## Building over buying: agree (8)
+
+- Nicolas Bustamante (AI at Microsoft, founded Fintool, 104K X views): "These same fleets of agents will be able to build and maintain custom software not just per company but per employee, with only the features they actually care about." https://x.com/nicbstme/status/2135795368076202304
+- Mike Yerke (Ex-Confluent, 210 LinkedIn likes): "Biggest differentiator in 2027 will be how companies organize to build with AI rather than which AI tools they buy" https://x.com/mikeyerke/status/2133588538515947792
+- Isabelle Bensimon, Lovable, Clay’s 33 voices (33 GTM operators, one prediction each, 4K X views): "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process now costs less than renewing the generic one." https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- Sangram Vajre (GTM Partners): "Companies will build their own go-to-market tech stack, with agents that run it." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
+- Dustin Pulver (Mixture of Experts cofounder): "The build vs. buy debate will invert. Buying generic software will require more justification than building bespoke software." https://x.com/PulverDustin/status/2137224081921417607
+- Shimmy Savitsky (Camber sales leader): ""We'll just build it ourselves" becomes the most common objection to any type of point solution. I saw a post about one buyer who threw this at Salesforce at renewal time and was able to cut their bill in half." https://x.com/shimster96/status/2130499401181188310
+- Alex Vacca (Frontal AI cofounder): "You'll lose deals to your customer's own Claude Code" https://x.com/itsalexvacca/status/2134991132258120033
+- James May (Risk Ledger AI operations lead): "'Build yourself' is the the most attractive and viable route." https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
 
 ## Services grow: agree (11)
 
@@ -58,8 +81,8 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 
 - Dylan Field (Figma cofounder and CEO): "the risk of a temporary societal level catastrophic event (ex: financial system or power grid or internet stops working for a few days) in 2027 is high." https://x.com/zoink/status/2135655311566643666
 - Leopold Aschenbrenner (Situational Awareness founder): "We expect 2027 to bring three years of AI progress in one" https://x.com/RealNickMugalli/status/2126551695756824671
-- Mustafa Suleyman (Microsoft AI CEO): "But another concern I have had for a while is the arrival of SSAs (Self Sustaining Agents). Next year they’ll be able to generate their own revenues, own assets (probably crypto), use their profits to buy their own compute and operate with increasing autonomy." https://x.com/mustafasuleyman/status/2129423138874401075
 - Aaron Levie (Box CEO): "This is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be." https://x.com/levie/status/2134492217263935788
+- Maor Shlomo (Base44 founder): "Pharma and AI companies will start paying people directly for access to their DNA sequencing / genomic data and longitudinal medical records. Having your entire genome sequenced for free if you allow it to be used in training will become commonplace." https://x.com/MaorShlomo/status/2135751157070856367
 - Scott Wu (Cognition CEO): "Over the next 12-24 months we will experience decades worth of software evolution" https://x.com/ScottWu46/status/2128785544997900558
 - Thorsten Ball (Amp developer): "There will be an agent-native company stealing away the customers of an incumbent before they can revamp." https://x.com/thorstenball/status/2134579887985905840
 - Gavin Baker (Atreides managing partner): "Competitive intensity at the frontier going to be much higher in 2027 vs. 2026." https://x.com/GavinSBaker/status/2133183651131117806

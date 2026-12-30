@@ -1,4 +1,4 @@
-# 63 pieces worth reading in full, with what's in each
+# 67 pieces worth reading in full, with what's in each
 
 Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
@@ -12,6 +12,15 @@ Topics: Roles and teams; AI money; Security; Policy. Agrees: Agents become buyer
 - "The next two years the world will split in two groups. Most people - the 99% of AI, who will use chatGPT or Claude and Muse or Instinct. They will talk about how AI has helped them and maybe be discombobulated by media reports of cyber."
 - "Lines will blur, companies will merge, many will go under."
 - And 20 more.
+
+## 15 Predictions for AI in 2027
+
+Mustafa Suleyman (Microsoft AI CEO), X article, 2026-12-29, 13.2M X views. https://x.com/mustafasuleyman/status/2137942334503370810
+Topics: Policy; Science and robots; AI models; Security. Agrees: More cyberattacks; Teams of agents; Agents become buyers. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/mustafa-suleyman.txt
+
+- "SSAs will arrive. Self-sustaining agents (SSAs) that can run whole companies will autonomously earn money and spend it on the compute they need, making them much harder to switch off."
+- "Open weight models fall behind. The top labs are pulling up the ladder and will crack down on distillation."
+- And 13 more.
 
 ## Why SaaS doesn't die
 
@@ -136,12 +145,39 @@ Topics: Enterprise adoption. More from them: https://raw.githubusercontent.com/a
 
 ## 19 AI predictions for 2027, from custom software to private equity
 
-Dustin Pulver (Mixture of Experts cofounder), X post, 2026-12-27, 469K X views. https://x.com/PulverDustin/status/2137224081921417607
+Dustin Pulver (Mixture of Experts cofounder), X post, 2026-12-27, 932K X views. https://x.com/PulverDustin/status/2137224081921417607
 Topics: Software, services and pricing; Enterprise adoption; Data and context; AI money. Agrees: Building over buying; Fewer seats and logins. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dustin-pulver.txt
 
 - "AI isn’t the bubble. The trillion-dollar SaaS ecosystem built on the scarcity of software engineering is."
 - "The VC-backed SaaS pyramid scheme will begin to unravel. Raising increasingly large rounds on the back of increasingly little value is not sustainable when execution is a commodity."
 - And 18 more.
+
+## Software Engineering in 2027
+
+Matt McDonagh (Agentic engineer and seed investor), X article, 2026-12-26, 461K X views. https://x.com/McDonaghMatthew/status/2136821054131646796
+Topics: Software development; Software, services and pricing; Roles and teams. Agrees: Fewer seats and logins; Smaller teams; Teams of agents. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/matt-mcdonagh.txt
+
+- "When an agent can generate, verify, and run a custom UI against a typed API in two minutes, internal software becomes just-in-time and disposable."
+- "the B2B SaaS GUI moat collapses. Half of enterprise SaaS is a mediocre form wrapped around a relational database, charging per seat for humans to click buttons."
+- And 14 more.
+
+## 17 AI predictions for 2027, from domain experts to zero-human companies
+
+Sujayath (Silq cofounder), X post, 2026-12-28, 205K X views. https://x.com/sujayath/status/2137448817943523421
+Topics: Roles and teams; Software development; Agents; Data and context. Agrees: Smaller teams. Disagrees: Teams of agents. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sujayath.txt
+
+- "Domain expertise will not matter anymore. AI will take that over, just like it did coding."
+- "What happened to engineers in 2026 will happen to business people in 2027. Product and business roles will merge. You won’t need separate PMs and separate business people. If you can’t do both, you will struggle."
+- And 15 more.
+
+## 8 predictions for AI and drug discovery in 2027
+
+Maor Shlomo (Base44 founder), X post, 2026-12-23, 201K X views. https://x.com/MaorShlomo/status/2135751157070856367
+Topics: Science and robots. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/maor-shlomo.txt
+
+- "CRO revenues will be going vertical, as companies race to validate the flood of in silico hypothesis / conjectures/ discoveries in real world"
+- "As companies race to bring an unprecedented number of molecules into clinical trials, we're going to run into a shortage of monkeys for pre-IND safety studies."
+- And 6 more.
 
 ## A public bet on marketing spend
 

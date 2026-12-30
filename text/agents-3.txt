@@ -1,0 +1,7 @@
+# Agents: 379 predictions for 2027, part 3 of 3
+
+Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+- Robert Kirk (CEO, InterGen Data): "“I expect firms to name someone accountable for agent risk before they can give that person a reliable inventory of the agents in production,”" (reported by someone else) https://www.cio.com/article/4258856/ai-agents-in-2027-major-growth-scrutiny-and-outages-ahead.html
+- Stephanie Overby (Writer at CIO): "As AI agents spread, overseeing what they are allowed to do will become a regular part of the CIO’s work. An agentic tool can write and run code, call services, and move data between systems, so the question for Cornerstone’s Little is “what it can reach, what it cannot, and how we know afterward what it did.”" (reported by someone else) https://www.cio.com/article/4258837/5-ways-the-cio-role-will-expand-in-2027-and-what-to-delegate.html
+- Yasmin Rajabi (Chief operating officer, CloudBolt): "Trust, Not Technology, Will Determine How Far Infrastructure Automation Goes" (reported by someone else) https://www.dbta.com/Editorial/Trends-and-Applications/Companies-Predict-Deeply-Embedded-AI-That-Must-Prove-Its-Value-in-2027-177846.aspx

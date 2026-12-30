@@ -1,0 +1,43 @@
+# Matt McDonagh
+
+Agentic engineer and seed investor. Builder. 461K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"Persistent agents don't want your buttons, your onboarding tooltips, or your per-seat license." https://x.com/McDonaghMatthew/status/2136821054131646796
+
+## Where they stand on the shared predictions
+
+- Fewer seats and logins: agrees. "Persistent agents don't want your buttons, your onboarding tooltips, or your per-seat license." https://x.com/McDonaghMatthew/status/2136821054131646796
+- Smaller teams: agrees. "A five-person team of sharp outcome and verification engineers burning $40,000 a month on cloud sandboxes, parallel search, and adversarial compute will routinely out-ship a fifty-person legacy organization still grooming backlogs, debating story points, and waiting three days for a teammate to review a pull request." https://x.com/McDonaghMatthew/status/2136821054131646796
+- Teams of agents: agrees. "Every time a human corrects an agent or production throws a surprise, a meta-agent distills the lesson into a new lint rule and updates AGENTS.md. Meanwhile, background agents run through off-peak compute windows pruning dead code, patching CVEs, and executing migrations continuously." https://x.com/McDonaghMatthew/status/2136821054131646796
+
+## Every prediction I collected (16)
+
+From https://x.com/McDonaghMatthew/status/2136821054131646796 (2026-12-26, 461K X views):
+
+- Software, services and pricing: "When an agent can generate, verify, and run a custom UI against a typed API in two minutes, internal software becomes just-in-time and disposable."
+- Software, services and pricing: "the B2B SaaS GUI moat collapses. Half of enterprise SaaS is a mediocre form wrapped around a relational database, charging per seat for humans to click buttons."
+- Software, services and pricing: "Persistent agents don't want your buttons, your onboarding tooltips, or your per-seat license."
+- Software, services and pricing: "Any SaaS product that hides its value behind brittle click-ops will replaced wholesale eventually, and for now, will be routed around."
+- Roles and teams: "The primary scaling lever in software is no longer headcount. It is token-to-outcome economics."
+- Roles and teams: "A five-person team of sharp outcome and verification engineers burning $40,000 a month on cloud sandboxes, parallel search, and adversarial compute will routinely out-ship a fifty-person legacy organization still grooming backlogs, debating story points, and waiting three days for a teammate to review a pull request."
+- Software development: "The moment agents 10x or 100x your code volume, human line-by-line review collapses into LGTM theater."
+- Software development: "Version control is already under pressure to evolve past text patches into semantic, AST-aware merging and provenance graphs."
+- Software development: "When production of code becomes free, verification becomes the entire game. Writing drops in value while designing ungameable verification harnesses becomes the highest-status Staff+ engineering craft in the industry."
+- Software development: "adversarial, multi-model pipelines will become standard CI/CD in 2027 and beyond."
+- Software development: "Power users are moving to cloud-first execution: instant, ephemeral microVMs that clone full production systems (databases, queues, headless browsers) per task. Your laptop and your phone become thin cockpits."
+- Software development: "The file-tree IDE and the stateless chat window are giving way to agent-first control planes with persistent memory, asynchronous task queues, and real identity"
+- Software development: "Codebases are about to reorganize themselves for machine legibility over human aesthetics."
+- Software development: "agents will maintain codebase architecture better than most top engineers ever did."
+- Software development: "On-call bots will patch production before you find your glasses"
+- Software development: "Every time a human corrects an agent or production throws a surprise, a meta-agent distills the lesson into a new lint rule and updates AGENTS.md. Meanwhile, background agents run through off-peak compute windows pruning dead code, patching CVEs, and executing migrations continuously."
+
+## Who replied to or shared Matt McDonagh (4)
+
+- Pagalavan Arivu (Works in SaaS security), disagrees: ""Pull requests are dead" sounds great until a SOC 2 auditor asks who approved the production change." https://x.com/PagalavanArivu/status/2137299901566308827
+- Murat Can Ümit (AI solutions architect), replied: "I ask the human far less often, but I keep that yes for whatever can't be undone." https://x.com/M_CanUmit/status/2137503262375051697
+- Pramod Agrawal (Senior tech executive), agrees: "Design of the software factory will prevail Software production itself" https://x.com/pagrawal/status/2137363763036877230
+- Manel (Engineer), disagrees: "A little optimistic for 2027... as half the industry is still stuck in 2017." https://x.com/alcoceba/status/2137626702901559782

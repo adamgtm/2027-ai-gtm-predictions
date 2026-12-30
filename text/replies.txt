@@ -1,6 +1,6 @@
 # Who replied to whom, part 1 of 3
 
-319 replies, quote posts and shares, grouped by the source they answer. These people really answered each other, or shared the other's post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies-2.txt
+336 replies, quote posts and shares, grouped by the source they answer. These people really answered each other, or shared the other's post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/replies-2.txt
 
 ## To Elad Gil (Investor)
 
@@ -26,6 +26,17 @@ Elad Gil said: "The next two years the world will split in two groups." https://
 - Ricardo Carvalho (Chief Technology Officer at Galp, agrees): "Companies will fall behind on AI because of how they work, and I think that matters more than which model they buy." https://www.linkedin.com/posts/ricardocarvalho_ai-10x-in-2027-activity-7540931988560461825-vtv4
 - Dan Bendler (CEO at OFFROAD): "Soon you’ll open a new department the same way you open a Slack channel." https://www.linkedin.com/posts/bendlerd_soon-youll-open-a-new-department-the-same-activity-7541148837671870465-nX5O
 - Arne Tonning (Partner at Alliance VC): "If you read one article this week, make it this one" https://www.linkedin.com/posts/arnetonning_if-you-read-one-article-this-week-make-it-activity-7540680136267026432-CmUN
+
+## To Mustafa Suleyman (Microsoft AI CEO)
+
+Mustafa Suleyman said: "World leaders agree to a pause. Today neither Washington nor Beijing wants to slow down, but a disaster will be the final straw for an angry and afraid public." https://x.com/mustafasuleyman/status/2137942334503370810
+
+- Aaron Bastani (Novara Media cofounder): "You don’t need to believe in the singularity to grasp how disruptive this stuff will be for market systems and (what was) the middle class." https://x.com/AaronBastani/status/2129902144287305969
+- David Shapiro (AI writer, disagrees): "The world will soon be utterly saturated with AI building shell companies and learning to grift each other" https://x.com/DaveShapi/status/2129435236689686617
+- the tiny corp (Makers of tinygrad, disagrees): "open weights will continue to take more of the market" https://x.com/__tinygrad__/status/2137970389703954596
+- Nathan J. Robinson (Current Affairs editor in chief): "if and when AI causes a true calamity of the kind you're predicting, there will be an almighty public outcry" https://x.com/NathanJRobinson/status/2138123810863743082
+- Andrew (disagrees): "Calling distillation "literally just copying" after closed labs trained on the whole internet takes some nerve" https://x.com/andrew_z7/status/2137951645116100867
+- Samuel J. Howard (disagrees): "Half the time Outlook can't even search my emails. It's not gonna be doing my job by August." https://x.com/Jahaza/status/2138130556604837956
 
 ## To Ashton Kutcher (Actor and investor)
 
@@ -137,13 +148,6 @@ Jason Calacanis said: "2027: $ANT is going to launch email, slack and Windows/Ma
 - Robert Scoble: "On the other hand cities that turn them on will gain major benefits as “cities of the future.”" https://x.com/Scobleizer/status/2131938180635197745
 - Whole Mars Catalog (disagrees): "Companies like Uber are hoping self-driving will be banned, but it won’t." https://x.com/wholemars/status/2131903777955631542
 - Ryan Petty (Florida Board of Education chair, disagrees): "If self-driving cars are unsafe, show the crash data. If they aren't, a ban protects a business model, not people." https://x.com/rpetty/status/2132642268599189871
-
-## To Mustafa Suleyman (Microsoft AI CEO)
-
-Mustafa Suleyman said: "But another concern I have had for a while is the arrival of SSAs (Self Sustaining Agents). Next year they’ll be able to generate their own revenues, own assets (probably crypto), use their profits to buy their own compute and operate with…" https://x.com/mustafasuleyman/status/2129423138874401075
-
-- Aaron Bastani (Novara Media cofounder): "You don’t need to believe in the singularity to grasp how disruptive this stuff will be for market systems and (what was) the middle class." https://x.com/AaronBastani/status/2129902144287305969
-- David Shapiro (AI writer, disagrees): "The world will soon be utterly saturated with AI building shell companies and learning to grift each other" https://x.com/DaveShapi/status/2129435236689686617
 
 ## To Greg Isenberg (Late Checkout)
 
@@ -344,13 +348,4 @@ Kevin Indig said: "I think agentic shopping, the way it’s described today, wil
 - Jess Joyce (SEO consultant): "I hope Kevin is right. Truly." https://x.com/jessjoyce/status/2132503206869815744
 - Samar Merchant-Birwadker (Founder and growth investor, disagrees): "The gates read like an opening bid to me." https://www.linkedin.com/feed/update/urn:li:activity:7538214770467016704?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538214770467016704%2C7538407636006842368%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538407636006842368%2Curn%3Ali%3Aactivity%3A7538214770467016704%29
 - Jayson DeMers (SEO writer, EmailAnalytics founder): "The brands that show up on the sites it cites will get recommended." https://www.linkedin.com/feed/update/urn:li:activity:7538214770467016704?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538214770467016704%2C7538275459642515458%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538275459642515458%2Curn%3Ali%3Aactivity%3A7538214770467016704%29
-
-## To Maja Voje (GTM Strategist)
-
-Maja Voje said: "❌ 30-person marketing team ✅ 1 operator running 50 agents" https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
-
-- Ariel Cohen (Swan AI GTM engineer): "I'm watching GTM engineering 1.0 get replaced by 2.0" https://www.linkedin.com/posts/arielcohen-aigrowth_im-watching-gtm-engineering-10-get-replaced-activity-7532869780760866816-oK7b
-- Frank Sondors (Salesforge and Calendio CEO, disagrees): "I don't believe number 5 is a thing." https://www.linkedin.com/feed/update/urn:li:activity:7538110110741655552?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538110110741655552%2C7538119140620890112%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538119140620890112%2Curn%3Ali%3Aactivity%3A7538110110741655552%29
-- Bill Stathopoulos (SalesCaptain CEO, disagrees): "My money’s against one rep owning the whole funnel." https://www.linkedin.com/feed/update/urn:li:activity:7538110110741655552?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538110110741655552%2C7538209582624509953%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538209582624509953%2Curn%3Ali%3Aactivity%3A7538110110741655552%29
-- Ankit Modi (GTM strategist, RevPartners, agrees): "The '1 operator running 50 agents' one is already happening." https://www.linkedin.com/feed/update/urn:li:activity:7538110110741655552?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538110110741655552%2C7538117089983754240%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538117089983754240%2Curn%3Ali%3Aactivity%3A7538110110741655552%29
 

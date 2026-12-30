@@ -1,6 +1,6 @@
 # 2027 AI x GTM predictions
 
-5,921 predictions for 2027, in their words, with links. Elad Gil, Ashton Kutcher, Elena Verna, a16z, Tomasz Tunguz, Jason Lemkin, Kyle Poyar and a lot more.
+5,977 predictions for 2027, in their words, with links. Elad Gil, Ashton Kutcher, Elena Verna, a16z, Tomasz Tunguz, Jason Lemkin, Kyle Poyar and a lot more.
 
 Hi, I'm Adam. I put the best-known sources on a map at [adamgtm.com/2027](https://adamgtm.com/2027/). This is the data behind it, ready to hand to your agent.
 
@@ -27,7 +27,7 @@ The more it knows about your work, the better this gets.
 |---|---|
 | [llms.txt](llms.txt) | Start here. How to answer, numbers for charts, what's worth reading, and a link to every other file |
 | [text/reading-list.txt](text/reading-list.txt) | 62 pieces worth reading in full, with quotes from each |
-| [text/sources.txt](text/sources.txt), [part 2](text/sources-2.txt) | What the 161 sources on the map said, by shared prediction |
+| [text/sources.txt](text/sources.txt), [part 2](text/sources-2.txt) | What the 164 sources on the map said, by shared prediction |
 | [text/sources/](text/sources) | One file per source: everything they predicted, and who answered them |
 | [text/replies.txt](text/replies.txt) | Who replied to whom, in three parts |
 | [text/](text) | Every prediction, by topic |

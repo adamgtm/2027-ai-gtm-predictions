@@ -1,9 +1,10 @@
-# Jobs and economy: 155 predictions for 2027
+# Jobs and economy: 156 predictions for 2027
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
 - Elad Gil (Investor): "The next two years the world will split in two groups. Most people - the 99% of AI, who will use chatGPT or Claude and Muse or Instinct. They will talk about how AI has helped them and maybe be discombobulated by media reports of cyber." https://blog.eladgil.com/p/ai-10x-in-2027
 - Elad Gil (Investor): "At some point (2 years? 5 years?) these two groups will collapse into one as AI both generates the ideas but also it is impossible for linear institutions or individuals to compete with exponential ones." https://blog.eladgil.com/p/ai-10x-in-2027
+- Mustafa Suleyman (Microsoft AI CEO): "AI will be able to do most of the tasks of a digital knowledge worker. In February I told the Financial Times that most of the tasks done by people who work at a computer, from lawyers and accountants to project managers, would be automated within 18 months, which means August 2027." https://x.com/mustafasuleyman/status/2137942334503370810
 - Peter Diamandis (Moonshots): "I think 2027 could be one of the most consequential inflection years in human history. What's extraordinary is that you don't need to be running a trillion-dollar company to participate in the discoveries and businesses emerging from it." https://x.com/PeterDiamandis/status/2131465799999123850
 - Greg Isenberg (Late Checkout): "At the very least, you'll learn how to build with AI agents, which I think is probably the most valuable skill to have in 2027." https://x.com/gregisenberg/status/2134031580272238781
 - Jason Calacanis (This Week in Startups host): "We didn’t see white-collar jobs collapse in the first two years of actually usable AI. This was surprising. Heck, some companies started hiring more AI-first employees! The jury is still out, and my bet is on “static team size” at large companies." https://x.com/Jason/status/2131901373645988298

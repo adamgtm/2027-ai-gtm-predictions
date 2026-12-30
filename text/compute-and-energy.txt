@@ -1,9 +1,10 @@
-# Compute and energy: 289 predictions for 2027, part 1 of 2
+# Compute and energy: 291 predictions for 2027, part 1 of 2
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/compute-and-energy-2.txt
 
 - Elad Gil (Investor): "Chips will be more interchangeable with SW/firmware becoming less relevant as you can engineer a kernel in days instead of a year." https://blog.eladgil.com/p/ai-10x-in-2027
 - Elad Gil (Investor): "Hardware and software co-design will increasingly become a thing" https://blog.eladgil.com/p/ai-10x-in-2027
+- Mustafa Suleyman (Microsoft AI CEO): "Frontier labs will break away with 100x more compute. The scale of the compute gap is still hugely under-appreciated. The top 3 labs will spend at least 3-4 GW on training (that’s roughly $30-40B on annual running costs alone)." https://x.com/mustafasuleyman/status/2137942334503370810
 - Tomasz Tunguz (Theory Ventures): "GPU prices double from their 2026 average." https://tomtunguz.com/2027-predictions/
 - Tomasz Tunguz (Theory Ventures): "Nvidia’s share of new AI GPU revenue falls to 50%." https://tomtunguz.com/2027-predictions/
 - Tomasz Tunguz (Theory Ventures): "New US data-center permits fall to zero in 2027." https://tomtunguz.com/2027-predictions/
@@ -40,6 +41,7 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - Gartner: "Through 2030, AI-optimized servers will consume more power than all conventional data center hardware combined." https://www.gartner.com/en/documents/8757753
 - Gartner: "By 2030, 25% of enterprise organizations prioritizing specialized low-power AI will deploy biological computing to bypass traditional silicon limits." (reported by someone else) https://www.networkworld.com/article/4238030/gartners-top-tech-trends-for-2027-expand-and-constrain-ai-capabilities.html
 - Battery Ventures (State of AI): "Battery expects the hyperscalers to spend more than 100% of their operating cash flow on capex from 2026 through 2028." (reported by someone else) https://dealroom.co/news/181872-battery-ventures-2027-is-ai-s-applications-year-eyeing-a-40t-market/
+- Sujayath (Silq cofounder): "Compute cost won’t be the constraint. Teams still cutting token spend are solving the wrong problem." https://x.com/sujayath/status/2137448817943523421
 - Deloitte (Professional services firm): "The global memory chip shortage is expected to continue into 2027, with supply improving only gradually through 2028 and into 2029." https://www.deloitte.com/global/en/about/press-room/ai-reshapes-tmt-competition.html
 - Deloitte (Professional services firm): "Companies seeking advanced-node chips for applications ranging from PC and server markets to autonomous vehicles and smartphones may need to make significant investments or partnerships, with new manufacturing capacity taking three to five years to reach volume production." https://www.deloitte.com/global/en/about/press-room/ai-reshapes-tmt-competition.html
 - Deloitte (Professional services firm): "Telecom operators are expected to accelerate investment in edge AI infrastructure in 2027, but the path to monetization remains uncertain." https://www.deloitte.com/global/en/about/press-room/ai-reshapes-tmt-competition.html
@@ -170,6 +172,3 @@ Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027
 - High Cagr (Macro and tech analyst and investor): "2027 is a training year, game theory explains why no lab can slow down, though inference demand continues to rise" https://x.com/HiCagr/status/2124269589668462645
 - High Cagr (Macro and tech analyst and investor): "ANT commits IPO cash to a multi-GW compute deal by May and OAI and Google match within 60 days" https://x.com/HiCagr/status/2124269589668462645
 - High Cagr (Macro and tech analyst and investor): "Big 4 guide 2027 at $1T or more and none cut before August" https://x.com/HiCagr/status/2124269589668462645
-- High Cagr (Macro and tech analyst and investor): "At least one neocloud restructures or sells (neoclouds split)" https://x.com/HiCagr/status/2124269589668462645
-- High Cagr (Macro and tech analyst and investor): "Rates, negative FCF and moratoriums do not cut capex" https://x.com/HiCagr/status/2124269589668462645
-- High Cagr (Macro and tech analyst and investor): "Vertical integration is every hyper's best move, ASICs gain training share, labs co-design their own silicon, and ASICs and GPUs fight over the same CoWoS, HBM and lasers" https://x.com/HiCagr/status/2124269589668462645

@@ -1,7 +1,9 @@
-# Security: 404 predictions for 2027, part 3 of 3
+# Security: 406 predictions for 2027, part 3 of 3
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- Tommy Tighe (Principal, FTV Capital): "CISOs will look for fewer, broader platforms" (reported by someone else) https://ftvcapital.com/insights/ftvs-2027-predictions-who-captures-value-as-ai-takes-on-more-work/
+- Vlad Macovei (Senior writer, The Paypers): "Prediction for 2027: PSPs start pricing in impersonation liability long before it applies. Payee-side monitoring and fraud data sharing between PSPs become standard practice in 2027, and banks step up pressure on platforms and telecoms operators to share the cost of scams that start on their services." (reported by someone else) https://thepaypers.com/payments/expert-views/the-year-ahead-in-payments-12-expert-predictions-for-2027
 - Alex Harland (CEO and co-founder, AI Score): "2027 will be the year businesses start asking a bigger question about AI: what happens when it stops working?" (reported by someone else) https://techround.co.uk/cybersecurity/expert-predictions-for-cybersecurity-in-2027-part-1/
 - Arun Singh (Principal, FTV Capital): "AI has given attackers an asymmetric advantage in cybersecurity; defenders must catch up" (reported by someone else) https://ftvcapital.com/insights/ftvs-2027-predictions-who-captures-value-as-ai-takes-on-more-work/
 - Bradley Collis (Security solutions architect, Planet IT): "In 2027, wider use of browser tools and AI assistants could put more confidential information at risk." (reported by someone else) https://techround.co.uk/cybersecurity/expert-predictions-for-cybersecurity-in-2027-part-1/

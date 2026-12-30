@@ -1,0 +1,48 @@
+# Sujayath
+
+Silq cofounder. Builder. 205K X views on their biggest 2027 post. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
+
+Every quote is their exact words, unless it says someone else reported it. Most AI apps can't open X or LinkedIn, so read the quotes here and send people to the link.
+
+## Their main line
+
+"A zero-human company will cross $100M in revenue in 2027. A company run entirely by agents, with no humans in the loop." https://x.com/sujayath/status/2137448817943523421
+
+## Where they stand on the shared predictions
+
+- Smaller teams: agrees. "Team size will be one. I said it in 2026, and I am saying it again." https://x.com/sujayath/status/2137448817943523421
+- Teams of agents: disagrees. "You don’t need an agent swarm or one agent per role. You just need one agent. The same agent can play multiple roles." https://x.com/sujayath/status/2137448817943523421
+
+## Every prediction I collected (17)
+
+From https://x.com/sujayath/status/2137448817943523421 (2026-12-28, 205K X views):
+
+- Roles and teams: "Domain expertise will not matter anymore. AI will take that over, just like it did coding."
+- Roles and teams: "What happened to engineers in 2026 will happen to business people in 2027. Product and business roles will merge. You won’t need separate PMs and separate business people. If you can’t do both, you will struggle."
+- Roles and teams: "Team size will be one. I said it in 2026, and I am saying it again."
+- Roles and teams: "Engineers will stop being the scapegoat. AI will expose bad management faster than bad engineering."
+- Data and context: "Nobody will read your documents. Your company’s documentation will be written for agents. Human-written memos will become a status symbol, like handcrafted shoes, reserved for special occasions."
+- Software, services and pricing: "Recycling companies will emerge for perfectly working software that nobody uses anymore."
+- Roles and teams: "Discipline, planning, structured thinking, problem-solving, and creative thinking will matter more than any other skill, for engineers and product people alike."
+- Roles and teams: "Ambition will be the new productivity. When execution is cheap, the limit is how big you dare to think."
+- Agents: "A zero-human company will cross $100M in revenue in 2027. A company run entirely by agents, with no humans in the loop."
+- Agents: "You don’t need an agent swarm or one agent per role. You just need one agent. The same agent can play multiple roles."
+- Software development: "Your best hand coders could be your worst agent coders. And some of your weakest hand coders will turn out to be great in the agentic world."
+- Software development: "Coding interviews will die. Testing people on hand coding makes no sense when AI writes 99% of the code."
+- Software development: "Non-engineers will write more code than engineers."
+- Software development: "You have to scrap your entire codebase and rebuild from scratch. You can’t bolt AI onto your old platform. The longer you wait, the more it costs."
+- Agents: "HR software will emerge for agents: to hire them, track their performance, and let them go."
+- Policy: "AI sovereignty will be a big issue. Agents running on foreign models and foreign clouds will be treated like immigrants, facing discrimination in favor of resident and citizen agents built locally."
+- Compute and energy: "Compute cost won’t be the constraint. Teams still cutting token spend are solving the wrong problem."
+
+## Who replied to or shared Sujayath (5)
+
+- Skshukla, disagrees: "how do you plan or debug AI hallucinations without domain expertise?" https://x.com/TheSKShukla/status/2137556053521031219
+- Benjamin Shiller (Economist), disagrees: "4 will be wrong. 1, not 0. These models will continue to have blind spots, and their mistakes will be magnified." https://x.com/BenjaminShiller/status/2137638150923305137
+- Vijayakumar, disagrees: "True for simple pipelines, false once you need context isolation, parallel execution, or real permission limits" https://x.com/Vijayakumar4057/status/2137783457216651419
+- Rohan Sharma (8i Ventures), disagrees: "I feel this will become a moat (in 2027 at least)" https://x.com/encaraRohan/status/2137814060657963258
+- Arnav Sharma (Enterpret founder), agrees: "13 is kinda here already, my agents send me videos" https://x.com/arnavshr/status/2137584504340701585
+
+## Who Sujayath replied to or shared (1)
+
+- To Dustin Pulver, replied: "Domain expertise will not matter anymore. AI will take that over, just like it did coding." https://x.com/sujayath/status/2137500849047756896

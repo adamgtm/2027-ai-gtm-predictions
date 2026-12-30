@@ -1,7 +1,14 @@
-# Software, services and pricing: 502 predictions for 2027, part 3 of 3
+# Software, services and pricing: 507 predictions for 2027, part 3 of 3
 
 Best-known sources first. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt
 
+- Aaron (GrowthFlare) (Sales services founder): "the “cold email agencies” that’ve been scamming clients, hiding behind their lead lists and keyboards for the last few years will cease to exist." https://x.com/AaronxShepherd/status/2122348059573068146
+- Sully (AI commentator): "2027 will be the year of "outcome" factories" https://x.com/SullyOmarr/status/2131471187939397994
+- Athu (AI investment researcher): "there will be a SaaS-pocalypse at some point, and the street will wake up to how easily a bunch of $50-$100B+ company products can be literally replaced, software will become a commodity and this scare will be more intense" https://x.com/athuinvests/status/2131331055797854487
+- Athu (AI investment researcher): "since software will start looking like a commodity, investors will look at companies building processes/services with higher moats, quality/high distribution will matter a lot more going forward" https://x.com/athuinvests/status/2131331055797854487
+- Sergio G. Gómez (Brand studio founder at FLOC): "In 2027, good proposals will stop counting deliverables and start counting decisions." https://x.com/esdotge/status/2135057262611702264
+- Shaun (Chief executive): "6-figure AI roadmaps become the hardest thing to sell in consulting." https://x.com/shaundevan_/status/2133639356032201147
+- Yotpo (The Value Shift 2027 expert panel) (Ecommerce vendor expert panel): "Brands will pay for outcomes, not output." (reported by someone else) https://www.yotpo.com/the-value-shift-2027/
 - Reinhold Schilling (Pharmacovigilance head and trainer): "2. Zero-touch PV stays a myth. The per-case price model breaks anyway." https://www.linkedin.com/posts/reinhold-schilling-8b29877b_5-calls-activity-7538322283581542400-aNMJ
 - Melissa Telsrow (Growth advisor): "Specialists will be stronger together Competing in 2027 takes real technical depth in AEO, chat automation, local listings, and creative. We're seeing more agency collaboration than ever, with agencies treating each other as partners and asking how they can better support clients together. When specialists go deep in their niche and come together around a client's goals, everyone gets stronger, and so does the work. In a sea of AI-generated proposals, the experts who stand out will be those with a genuine point of view." https://www.linkedin.com/posts/melissatelsrow_2027-pr-marketing-predictions-activity-7539702416204533760-MMiQ
 - Alexander Opalic (Developer, speaker and blogger): "5. SaaS tools built for a pre-AI world stop making sense." https://www.linkedin.com/posts/alexander-opalic-55464a169_my-5-predictions-for-software-and-ai-in-2027-activity-7535777144287723521-qr4i
