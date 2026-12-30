@@ -13,7 +13,7 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 - Agents become buyers: disagrees. "I think agentic shopping, the way it’s described today, will disappoint next year because people want to stay involved in the buying process." https://www.growth-memo.com/p/2027-predictions
 - More cyberattacks: agrees. "The “SaaS is dead, just vibe code it” narrative hits a hard security wall." https://www.growth-memo.com/p/2027-predictions
 - Smaller teams: disagrees. "SWE hiring continues to grow" https://www.growth-memo.com/p/2027-predictions
-- Buying over building: agrees. "Security, compliance, and liability become the strongest surviving moat for SaaS." https://www.growth-memo.com/p/2027-predictions
+- Building over buying: disagrees. "I believe 2027 is the year we realize that replacing software subscriptions with vibe-coded solutions comes at a hefty security risk." https://www.growth-memo.com/p/2027-predictions
 
 ## Every prediction I collected (28)
 

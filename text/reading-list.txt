@@ -16,7 +16,7 @@ Topics: Roles and teams; AI money; Security; Policy. Agrees: Agents become buyer
 ## Why SaaS doesn't die
 
 Ashton Kutcher (Actor and investor), X post, 2026-12-23, 5M X views. https://x.com/aplusk/status/2135547173458911373
-Topics: Software, services and pricing. Agrees: Buying over building. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ashton-kutcher.txt
+Topics: Software, services and pricing. Disagrees: Building over buying. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/ashton-kutcher.txt
 
 - "A random argument as to Why saas doesn’t die: Yes you can build an app, yes you can build a self serve version of (x) No you will not continue to iterate on this product with care focus and collective resources."
 - And 1 more.
@@ -89,7 +89,7 @@ Topics: Roles and teams. Agrees: Services grow. More from them: https://raw.gith
 ## Stop Selling Software
 
 Jacob Eiting (RevenueCat), X article, 2026-12-21, 631K X views. https://x.com/jeiting/status/2135076783011815555
-Topics: Marketing and brand; Software, services and pricing; Customer service; Consumer AI. Agrees: Brand matters more; More competition. Disagrees: Buying over building. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jacob-eiting.txt
+Topics: Marketing and brand; Software, services and pricing; Customer service; Consumer AI. Agrees: Brand matters more. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/jacob-eiting.txt
 
 - "So, stop selling software. Sell your content, or your aggregated network, or your unique expertise on a subject. Sell your brand."
 - "Brand This one is hard to put a finger on, but I think it will be directly hedged against the slopification of the app world and our whole culture."
@@ -115,14 +115,14 @@ Topics: Customer service; Consumer AI. Agrees: Agents become buyers. More from t
 ## Answer to Ashton Kutcher on buying or building software
 
 Dharmesh Shah (HubSpot cofounder and CTO), X post, 2026-12-23, 140K X views. https://x.com/dharmesh/status/2135808253212692874
-Topics: Security. Agrees: More cyberattacks; Buying over building. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dharmesh-shah.txt
+Topics: Security. Agrees: More cyberattacks. Disagrees: Building over buying. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dharmesh-shah.txt
 
 - "(Security is going to be a really, really big deal in 2027). What AI giveth with vibe coding, it taketh away by increased risk of security attacks."
 
 ## Why Ashton Kutcher's SaaS argument falls apart
 
 Nicolas Bustamante (AI at Microsoft, founded Fintool), X post, 2026-12-23, 104K X views. https://x.com/nicbstme/status/2135795368076202304
-Topics: Software, services and pricing. Agrees: Teams of agents. Disagrees: Buying over building. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/nicolas-bustamante.txt
+Topics: Software, services and pricing. Agrees: Building over buying; Teams of agents. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/nicolas-bustamante.txt
 
 - "But I think the golden era of building one piece of software, selling it to thousands of companies and enjoying 75% gross margins is coming to an end."
 - And 1 more.
@@ -137,7 +137,7 @@ Topics: Enterprise adoption. More from them: https://raw.githubusercontent.com/a
 ## 19 AI predictions for 2027, from custom software to private equity
 
 Dustin Pulver (Mixture of Experts cofounder), X post, 2026-12-27, 469K X views. https://x.com/PulverDustin/status/2137224081921417607
-Topics: Software, services and pricing; Enterprise adoption; Data and context; AI money. Agrees: Fewer seats and logins. Disagrees: Buying over building. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dustin-pulver.txt
+Topics: Software, services and pricing; Enterprise adoption; Data and context; AI money. Agrees: Building over buying; Fewer seats and logins. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/dustin-pulver.txt
 
 - "AI isn’t the bubble. The trillion-dollar SaaS ecosystem built on the scarcity of software engineering is."
 - "The VC-backed SaaS pyramid scheme will begin to unravel. Raising increasingly large rounds on the back of increasingly little value is not sustainable when execution is a commodity."
@@ -239,7 +239,7 @@ Topics: Roles and teams; Jobs and economy. Agrees: Smaller teams. More from them
 ## Marketing becomes the most important function
 
 Kipp Bodnar (HubSpot), X post, 2026-12-20, 29K X views. https://x.com/kippbodnar/status/2134728395137368325
-Topics: Marketing and brand. Agrees: Brand matters more; More competition. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kipp-bodnar.txt
+Topics: Marketing and brand. Agrees: Brand matters more. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kipp-bodnar.txt
 
 - "Marketing becomes the most important function as distribution becomes the only way to differentiate in a sea of competition."
 - "Marketer redemption arc incoming."
@@ -286,7 +286,7 @@ Topics: Software, services and pricing. Agrees: Brand matters more; Fewer seats 
 ## My 2027 GTM predictions (enterprise, not startups)
 
 Mike Yerke (Ex-Confluent), X post, 2026-12-17, 15K X views. https://x.com/mikeyerke/status/2133588538515947792
-Topics: Roles and teams; Security; GTM tools; Software, services and pricing. Agrees: More cyberattacks; Vendor shakeout; Companies own their AI. Disagrees: Buying over building. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/mike-yerke.txt
+Topics: Roles and teams; Security; GTM tools; Software, services and pricing. Agrees: More cyberattacks; Vendor shakeout; Companies own their AI; Building over buying. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/mike-yerke.txt
 
 - "The companies that win with AI will fund an internal GTM Systems & AI team and actually let them build."
 - "InfoSec and BT become the biggest blocker. The ones willing to partner with GTM and take some calculated risk are going to pull way ahead"
@@ -297,7 +297,7 @@ Topics: Roles and teams; Security; GTM tools; Software, services and pricing. Ag
 ## 2027 predictions
 
 Kevin Indig (Growth Memo), essay, 2026-12-14, 4K X views, 210 LinkedIn likes. https://www.growth-memo.com/p/2027-predictions
-Topics: Software, services and pricing; Buying; AI shopping; Search and AEO. Agrees: More cyberattacks; Buying over building. Disagrees: Agents become buyers; Smaller teams. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kevin-indig.txt
+Topics: Software, services and pricing; Buying; AI shopping; Search and AEO. Agrees: More cyberattacks. Disagrees: Agents become buyers; Smaller teams; Building over buying. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/kevin-indig.txt
 
 - "I think agentic shopping, the way it’s described today, will disappoint next year because people want to stay involved in the buying process."
 - "In 2027, I expect the number of people who use AI, like ChatGPT or Gemini, to find and evaluate products to continue exploding."
@@ -307,7 +307,7 @@ Topics: Software, services and pricing; Buying; AI shopping; Search and AEO. Agr
 ## Bets on what we'll see more of in 2027
 
 Maja Voje (GTM Strategist), LinkedIn post, 2026-12-14, 310 X views, 179 LinkedIn likes. https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
-Topics: Roles and teams; Software, services and pricing; Buying; Search and AEO. Agrees: Agents become buyers; Brand matters more; Fewer seats and logins; Teams of agents; Smaller teams. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/maja-voje.txt
+Topics: Roles and teams; Software, services and pricing; Buying; Search and AEO. Agrees: Agents become buyers; Fewer seats and logins; Teams of agents; Smaller teams. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/maja-voje.txt
 
 - "❌ 30-person marketing team ✅ 1 operator running 50 agents"
 - "❌ Getting found by AI ✅ Getting bought by AI"
@@ -327,7 +327,7 @@ Topics: Enterprise adoption; Software, services and pricing; Roles and teams. Mo
 ## What will happen in 2027? We asked Felicis founders and investors
 
 Felicis (Its founders and investors), essay, 2026-12-08, 16K X views, 4 LinkedIn likes. https://felicisnewsletter.substack.com/p/2027-predictions
-Topics: Science and robots; Security; Software, services and pricing; Enterprise adoption. Agrees: Brand matters more; More cyberattacks; Vendor shakeout; Fewer seats and logins; Teams of agents. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/felicis.txt
+Topics: Science and robots; Security; Software, services and pricing; Enterprise adoption. Agrees: Brand matters more; More cyberattacks; Fewer seats and logins; Teams of agents. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/felicis.txt
 
 - "As of June 2026, the majority of internet usage comes from agents. In 2027, everything gets rebuilt for this reality: search, databases, the tools developers use." Tobi Coker. (reported by someone else)
 - "We’ll find out how much of the AI market is real demand and how much is subsidized consumption." Jan Oberhauser. (reported by someone else)
@@ -367,7 +367,7 @@ Topics: Security; AI models; AI shopping; Agents. Agrees: Agents become buyers; 
 ## What's Next for GTM? 2027 Predictions (33 GTM leaders)
 
 Clay, report, 2026-12-15, 4K X views. https://www.clay.com/gtm-engineering/gtm-predictions-2027
-Topics: Roles and teams; Sales; Marketing and brand; GTM tools. Agrees: Agents become buyers; Brand matters more; Vendor shakeout; Teams of agents; Smaller teams. Disagrees: Buying over building.
+Topics: Roles and teams; Sales; Marketing and brand; GTM tools. Agrees: Agents become buyers; Brand matters more; Teams of agents; Smaller teams; Building over buying.
 
 - "2027 will be the year of GTM loops — self-learning GTM systems that improve autonomously over time. GTM loops will get integrated into everything from ad campaigns and outbound prospecting to forecasting the next best plays for sales, marketing, and CX." (reported by someone else)
 - "2027 will be the year of the proactive feedback loop." Ben Broadley. (reported by someone else)
@@ -376,7 +376,7 @@ Topics: Roles and teams; Sales; Marketing and brand; GTM tools. Agrees: Agents b
 ## From Intelligence to Impact: Our 2027 Applied AI Predictions
 
 Redpoint (Applied AI predictions), essay, 2026-12-03, 2K X views. https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
-Topics: Enterprise adoption; Buying; Science and robots; Customer service. Agrees: Agents become buyers; Vendor shakeout; Teams of agents. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/redpoint.txt
+Topics: Enterprise adoption; Buying; Science and robots; Customer service. Agrees: Agents become buyers; Vendor shakeout. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/redpoint.txt
 
 - "AI agents become the new shopper of software and products." Alex Bard.
 - "As personal agents run around the clock at almost no cost, every business will get flooded with requests from software instead of people." Urvashi Barooah.
@@ -387,7 +387,7 @@ Topics: Enterprise adoption; Buying; Science and robots; Customer service. Agree
 ## Eight trends we're seeing for 2027: Insight's Investor predictions
 
 Insight Partners (13 investors and operators), essay, 2026-12-14, 893 X views. https://www.insightpartners.com/ideas/predictions-2027/
-Topics: Software, services and pricing; Roles and teams; Security; Agents. Agrees: Agents become buyers; Brand matters more; More cyberattacks; Vendor shakeout; Fewer seats and logins; Services grow; Smaller teams; Buying over building. Disagrees: Teams of agents. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/insight-partners.txt
+Topics: Software, services and pricing; Roles and teams; Security; Agents. Agrees: Agents become buyers; Brand matters more; More cyberattacks; Vendor shakeout; Fewer seats and logins; Services grow; Smaller teams. Disagrees: Teams of agents; Building over buying. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/insight-partners.txt
 
 - "AI’s next market is services, not software" (reported by someone else)
 - "Instead of having six or more roles as part of a sales process, I think it’ll whittle down to maybe two." Pablo Dominguez. (reported by someone else)
@@ -408,7 +408,7 @@ Topics: Jobs and economy; GTM tools; Customer service; Data and context. Agrees:
 ## Predictions 2027: AI Takes Over Business Buying, But Humans Retain Control
 
 Forrester, essay, 2026-10-28, 8 LinkedIn likes. https://www.forrester.com/blogs/predictions-2027-ai-takes-over-business-buying-but-humans-retain-control/
-Topics: Buying. Agrees: Agents become buyers; Brand matters more; More cyberattacks. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/forrester.txt
+Topics: Buying. Agrees: Agents become buyers; Brand matters more. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/forrester.txt
 
 - "Agentic buying will play a role in 75% of B2B purchases."
 - "Risk reviews will delay or block one-third of enterprise AI software purchases."
@@ -417,7 +417,7 @@ Topics: Buying. Agrees: Agents become buyers; Brand matters more; More cyberatta
 ## Every AI company is heading for a massive churn in 2027
 
 Sangram Vajre (GTM Partners), essay, 2026-11-09. https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
-Topics: Customer service; GTM tools; Software, services and pricing. Agrees: Vendor shakeout; Services grow. Disagrees: Buying over building. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sangram-vajre.txt
+Topics: Customer service; GTM tools; Software, services and pricing. Agrees: Vendor shakeout; Services grow; Building over buying. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/sangram-vajre.txt
 
 - "Every AI company is heading for a massive churn in 2027"
 - "My bet: 70 to 80% of tools in the market will go away. Companies will build their own go-to-market tech stack, with agents that run it."
@@ -540,7 +540,7 @@ Topics: Search and AEO; GTM tools. Agrees: Smaller teams; Vendor shakeout. More 
 ## My sales predictions for 2027
 
 Shimmy Savitsky (Camber sales leader), X post, 2026-12-09, 45K X views. https://x.com/shimster96/status/2130499401181188310
-Topics: Sales; Buying; Roles and teams; Software, services and pricing. Agrees: Vendor shakeout; Brand matters more; Fewer seats and logins. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/shimmy-savitsky.txt
+Topics: Sales; Buying; Roles and teams; Software, services and pricing. Agrees: Vendor shakeout; Brand matters more; Fewer seats and logins; Building over buying. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/shimmy-savitsky.txt
 
 - "Half of the AI SDR startups are gone or have pivoted by December. I've yet to meet an AI SDR that can truly book a meeting."
 - "Cold calling becomes the best channel again. Everyone's inbox is overrun with AI slop emails, so having true skills and a real voice will be a great help."
@@ -559,7 +559,7 @@ Topics: Sales; Roles and teams; GTM tools; Buying. Agrees: Agents become buyers;
 ## 12 GTM Predictions for 2027
 
 Alex Vacca (Frontal AI cofounder), X article, 2026-12-21, 21K X views. https://x.com/itsalexvacca/status/2134991132258120033
-Topics: Sales; Buying; Software, services and pricing. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/alex-vacca.txt
+Topics: Sales; Buying; Software, services and pricing. Agrees: Building over buying. More from them: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources/alex-vacca.txt
 
 - "I think the value of GTM execution is heading to zero."
 - "The companies selling AI agents will keep humans on outbound"

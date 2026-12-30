@@ -12,7 +12,6 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 
 - Agents become buyers: agrees. "AI agents become the new shopper of software and products." Alex Bard. https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
 - Vendor shakeout: agrees. "CIOs will control an increasing share of AI budgets, consolidating point solutions into AI-native platforms that automate work across the enterprise." Patrick Chase. https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
-- Teams of agents: agrees. "Prepare for the great personal agent swarm." Urvashi Barooah. https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
 
 ## Every prediction I collected (11)
 

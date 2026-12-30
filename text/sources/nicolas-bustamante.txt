@@ -10,7 +10,7 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 
 ## Where they stand on the shared predictions
 
-- Buying over building: disagrees. "These same fleets of agents will be able to build and maintain custom software not just per company but per employee, with only the features they actually care about." https://x.com/nicbstme/status/2135795368076202304
+- Building over buying: agrees. "These same fleets of agents will be able to build and maintain custom software not just per company but per employee, with only the features they actually care about." https://x.com/nicbstme/status/2135795368076202304
 - Teams of agents: agrees. "It’ll be maintained 24/7 by a fleet of agents looking at telemetry, fixing bugs, optimizing performance and continuously building new features." https://x.com/nicbstme/status/2135795368076202304
 
 ## Every prediction I collected (2)

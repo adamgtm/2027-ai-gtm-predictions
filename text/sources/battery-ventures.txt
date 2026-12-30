@@ -11,8 +11,6 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 ## Where they stand on the shared predictions
 
 - Companies own their AI: agrees. "Open-weight models let companies at the application layer own their intelligence, customize it with proprietary data and improve it through use." https://www.battery.com/blog/state-of-ai-2026/
-- Services grow: agrees. "That progression is coming to other major areas of knowledge work, creating opportunities to automate entire workflows and replace outsourced services." https://www.battery.com/blog/state-of-ai-2026/
-- Buying over building: agrees. "2026 was about the AI infrastructure buildout, and 2027 is shaping up to be the year of AI applications." Jason Mendel. https://www.linkedin.com/posts/jasonmendel_battery-ventures-2026-state-of-ai-report-activity-7538307587205705728-ZI3Z
 
 ## Every prediction I collected (16)
 

@@ -11,7 +11,7 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 ## Where they stand on the shared predictions
 
 - Fewer seats and logins: agrees. "every SaaS product will be expected to play better with the buyer's own agents via MCP or CLI than it's own interface." https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
-- Buying over building: disagrees. "'Build yourself' is the the most attractive and viable route." https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
+- Building over buying: agrees. "'Build yourself' is the the most attractive and viable route." https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
 
 ## Every prediction I collected (4)
 

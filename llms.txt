@@ -76,17 +76,17 @@ AI:
 
 Where they disagree most, by number of sources who disagree, and which group each one is in:
 
-- Buying over building: 10 agree, 7 disagree (3 GTM operators: Mike Yerke, Clay’s 33 voices, Sangram Vajre; 4 builders: Jacob Eiting, James May, Nicolas Bustamante, Dustin Pulver)
+- Building over buying: 8 agree, 7 disagree (4 investors: Tomasz Tunguz, Insight Partners, Patrick Salyer, Ashton Kutcher; 1 GTM operator: Kevin Indig; 2 builders: Jon Yongfook, Dharmesh Shah)
 - Smaller teams: 26 agree, 5 disagree (3 GTM operators: Kevin Indig, Matt Curl, Kristen Habacht; 2 analysts: PwC, BCG)
-- Teams of agents: 12 agree, 2 disagree (1 investor: Insight Partners; 1 analyst: Forrester)
+- Teams of agents: 11 agree, 2 disagree (1 investor: Insight Partners; 1 analyst: Forrester)
 - Agents become buyers: 38 agree, 2 disagree (1 GTM operator: Kevin Indig; 1 analyst: Scott Galloway)
 
 Where investors and GTM operators differ most:
 
 - More cyberattacks: 11 of 25 investors predict it, 2 of 75 GTM operators do
-- Brand matters more: 4 of 25 investors predict it, 32 of 75 GTM operators do
+- Brand matters more: 4 of 25 investors predict it, 31 of 75 GTM operators do
 
-Two predictions that may pull against each other: 16 sources predict both "Agents become buyers" and "Brand matters more" (Insight Partners, Kipp Bodnar, Neil Patel, Clay’s 33 voices, Maja Voje, Alex Lindahl, Kyle Poyar, Forrester, Oliver Jenkyn, Kavish Lodha, Jay Yang, Jonathan Kvarfordt, Shep Hyken, Klaviyo survey, Tomer Tagrin, Anshuman Singh). If software picks the vendor, what does brand do?
+Two predictions that may pull against each other: 15 sources predict both "Agents become buyers" and "Brand matters more" (Insight Partners, Kipp Bodnar, Neil Patel, Clay’s 33 voices, Alex Lindahl, Kyle Poyar, Forrester, Oliver Jenkyn, Kavish Lodha, Jay Yang, Jonathan Kvarfordt, Shep Hyken, Klaviyo survey, Tomer Tagrin, Anshuman Singh). If software picks the vendor, what does brand do?
 
 ## Numbers for charts
 
@@ -94,17 +94,17 @@ How many of the 161 sources agree with each shared prediction, by group. The res
 
 | Prediction | investors (of 25) | GTM operators (of 75) | builders (of 38) | analysts (of 23) | all who agree | partly agree | all who disagree |
 |---|---|---|---|---|---|---|---|
-| Brand matters more | 4 | 32 | 3 | 5 | 44 | 0 | 0 |
+| Brand matters more | 4 | 31 | 3 | 5 | 43 | 0 | 0 |
 | Agents become buyers | 10 | 16 | 7 | 5 | 38 | 2 | 2 |
-| Vendor shakeout | 7 | 17 | 1 | 7 | 32 | 0 | 1 |
+| Vendor shakeout | 6 | 16 | 1 | 7 | 30 | 0 | 1 |
 | More cyberattacks | 11 | 2 | 8 | 6 | 27 | 0 | 0 |
 | Smaller teams | 3 | 16 | 6 | 1 | 26 | 0 | 5 |
 | Fewer seats and logins | 4 | 12 | 4 | 2 | 22 | 2 | 0 |
-| Teams of agents | 4 | 4 | 3 | 1 | 12 | 1 | 2 |
-| Services grow | 3 | 6 | 3 | 0 | 12 | 0 | 0 |
-| Buying over building | 7 | 1 | 2 | 0 | 10 | 2 | 7 |
+| Teams of agents | 3 | 4 | 3 | 1 | 11 | 1 | 2 |
+| Services grow | 2 | 6 | 3 | 0 | 11 | 0 | 0 |
 | Companies own their AI | 4 | 2 | 2 | 1 | 9 | 0 | 0 |
-| More competition | 2 | 3 | 1 | 1 | 7 | 0 | 0 |
+| Building over buying | 0 | 5 | 3 | 0 | 8 | 1 | 7 |
+| More competition | 2 | 2 | 0 | 1 | 5 | 0 | 0 |
 
 How many of the 161 made a prediction in each topic, by group. The first two numbers count everyone, not only the 161.
 
@@ -137,7 +137,7 @@ How many of the 161 made a prediction in each topic, by group. The first two num
 
 A quote from each group that agrees, and everyone who disagrees. All of them, with their words, are in https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources.txt.
 
-**Brand matters more.** Brand, distribution, trust and human work matter more as AI copies the rest. 44 agree, 0 disagree.
+**Brand matters more.** Brand, distribution, trust and human work matter more as AI copies the rest. 43 agree, 0 disagree.
 
 - Investor who agrees: Viviana Faga, Felicis (Its founders and investors), "The labs can copy a feature. They can’t copy a customer relationship." https://felicisnewsletter.substack.com/p/2027-predictions
 - GTM operator who agrees: Vlad Svitanko (Startup growth adviser), "In 2027, we're going to see companies spending >80% revenues/raised money on marketing." https://x.com/vladsvitanko/status/2134722114192044062
@@ -153,14 +153,6 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 - Builder who agrees: Tom Blomfield (Monzo co-founder), "This will cause a tsunami of customer enquiries — it’s now essentially free for a customer to send hundreds of emails, texts and phonecalls to make a single purchase." https://x.com/t_blom/status/2109582965567095134
 - Analyst who agrees: PwC, "Agents are making it friction-free for them to send out a tidal wave of price and product comparisons and service questions." https://www.pwc.com/us/en/services/ai/ai-predictions.html
 
-**Vendor shakeout.** Buyers cut AI spend that isn’t working. Vendors merge or shut down. 32 agree, 1 disagree.
-
-- GTM operator who disagrees: Charles Tenot (lemlist), "M&A gets harder" https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
-- Investor who agrees: Elad Gil (Investor), "Lines will blur, companies will merge, many will go under." https://blog.eladgil.com/p/ai-10x-in-2027
-- GTM operator who agrees: Kyle Poyar (Growth Unhinged), "AI tokenmaxxing > AI token budgets, cost optimization, pressure to BYO (demand for more transparent pricing)" https://www.linkedin.com/posts/kyle-poyar_some-unsolicited-gtm-predictions-as-we-head-activity-7537882132128583680-1iEg
-- Builder who agrees: Mark Ajzenstadt (Limestone founder), "Unused AI licenses will get cut at renewal." https://x.com/mardehaym/status/2132037610868785331
-- Analyst who agrees: Gartner, "By 2029, 60% of organizations deploying AI will establish a dedicated function responsible for mapping AI total cost to value or profit." https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond
-
 **Smaller teams.** One person does the work of several. 26 agree, 5 disagree.
 
 - GTM operator who disagrees: Kevin Indig (Growth Memo), "SWE hiring continues to grow" https://www.growth-memo.com/p/2027-predictions
@@ -168,10 +160,18 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 - Analyst who disagrees: BCG (Survey of 398 revenue leaders), "Sixty-five percent of revenue leaders expect headcount to grow over the next year" https://www.bcg.com/press/19october2026-chief-revenue-officers-do-more-with-more-ai-agenda
 - GTM operator who disagrees: Matt Curl (Apollo.io CEO), "The headline you’re seeing everywhere right now is that AI means fewer people. I think that's backwards." https://www.linkedin.com/posts/curlm_ive-spent-a-lot-of-time-this-year-talking-activity-7535818352770940928-vAJn
 - GTM operator who disagrees: Kristen Habacht (Elly CEO), "Demand for great salespeople goes up, not down, because AI can't make a real connection for you." https://www.linkedin.com/posts/kristen-habacht-80288780_my-2027-predictions-for-founders-hiring-and-activity-7538614759340867586-4fO2
-- Investor who agrees: Jason Lemkin (SaaStr), "if a big company needs another $20M to $50M for security, it will cut 1,000 or 2,000 jobs to get it." https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/
+- Investor who agrees: Elad Gil (Investor), "What is right org design for AI agentic era? Smaller teams, more shards, but need ways to keep information flowing." https://blog.eladgil.com/p/ai-10x-in-2027
 - GTM operator who agrees: Chris Walker (ENCODED CEO), "As companies maintain smaller core teams, they will increasingly access specialized expertise through fractional talent, independent contractors, and external partners." https://www.linkedin.com/posts/chriswalker171_5-predictions-for-how-ai-will-reshape-the-activity-7540124180852436992-xBbq
 - Builder who agrees: Boris Cherny (Claude Code), "it is often the case that one or two engineers own products and features that previously would have required dozens or hundreds of engineers." https://borischerny.com/ai/2026/12/21/software-singularity.html
 - Analyst who agrees: OnlyCFO (Newsletter for software CFOs), "A smaller number of better-performing reps is key to that" https://www.onlycfo.io/p/your-2027-gtm-budget-is-wrong
+
+**Vendor shakeout.** Buyers cut AI spend that isn’t working. Vendors merge or shut down. 30 agree, 1 disagree.
+
+- GTM operator who disagrees: Charles Tenot (lemlist), "M&A gets harder" https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
+- Investor who agrees: Tomasz Tunguz (Theory Ventures), "Venture-backed tech M&A finishes 2027 above $400b." https://tomtunguz.com/2027-predictions/
+- GTM operator who agrees: Kyle Poyar (Growth Unhinged), "AI tokenmaxxing > AI token budgets, cost optimization, pressure to BYO (demand for more transparent pricing)" https://www.linkedin.com/posts/kyle-poyar_some-unsolicited-gtm-predictions-as-we-head-activity-7537882132128583680-1iEg
+- Builder who agrees: Mark Ajzenstadt (Limestone founder), "Unused AI licenses will get cut at renewal." https://x.com/mardehaym/status/2132037610868785331
+- Analyst who agrees: Gartner, "By 2029, 60% of organizations deploying AI will establish a dedicated function responsible for mapping AI total cost to value or profit." https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond
 
 **More cyberattacks.** AI makes attacks more common, and security teams get a say in what companies buy. 27 agree, 0 disagree.
 
@@ -187,20 +187,19 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 - Builder who agrees: Dustin Pulver (Mixture of Experts cofounder), "Seat-based pricing will begin to die. Charging per human in an economy increasingly powered by non-human workers makes little sense." https://x.com/PulverDustin/status/2137224081921417607
 - Analyst who agrees: PwC, "Employees access them, often without even knowing it, through agents." https://www.pwc.com/us/en/services/ai/ai-predictions.html
 
-**Buying over building.** Companies go back to buying software instead of building it with AI. 10 agree, 7 disagree, 2 partly agree.
+**Building over buying.** Companies build more of their own software with AI instead of buying it. 8 agree, 7 disagree, 1 partly agree.
 
-- Builder who disagrees: Jacob Eiting (RevenueCat), "Software is going to zero." https://x.com/jeiting/status/2135076783011815555
-- Builder who disagrees: Nicolas Bustamante (AI at Microsoft, founded Fintool), "These same fleets of agents will be able to build and maintain custom software not just per company but per employee, with only the features they actually care about." https://x.com/nicbstme/status/2135795368076202304
-- GTM operator who disagrees: Mike Yerke (Ex-Confluent), "The companies that win with AI will fund an internal GTM Systems & AI team and actually let them build." https://x.com/mikeyerke/status/2133588538515947792
-- GTM operator who disagrees: Isabelle Bensimon, Lovable, Clay’s 33 voices (33 GTM operators, one prediction each), "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process…" https://www.clay.com/gtm-engineering/gtm-predictions-2027
-- GTM operator who disagrees: Sangram Vajre (GTM Partners), "Companies will build their own go-to-market tech stack, with agents that run it." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
-- Builder who disagrees: Dustin Pulver (Mixture of Experts cofounder), "The build vs. buy debate will invert. Buying generic software will require more justification than building bespoke software." https://x.com/PulverDustin/status/2137224081921417607
-- Builder who disagrees: James May (Risk Ledger AI operations lead), "'Build yourself' is the the most attractive and viable route." https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
-- Investor who agrees: Ashton Kutcher (Actor and investor), "You will get annoyed because ITs going to break and you will revert to the best in class saas." https://x.com/aplusk/status/2135547173458911373
-- GTM operator who agrees: Kevin Indig (Growth Memo), "Security, compliance, and liability become the strongest surviving moat for SaaS." https://www.growth-memo.com/p/2027-predictions
-- Builder who agrees: Dharmesh Shah (HubSpot cofounder and CTO), "I'm in agreement with @aplusk here, but I'd take it further. When you buy a software/SaaS product (vs. build your own), there are a number of network/community advantages you get" https://x.com/dharmesh/status/2135808253212692874
+- Investor who disagrees: Ashton Kutcher (Actor and investor), "You will get annoyed because ITs going to break and you will revert to the best in class saas." https://x.com/aplusk/status/2135547173458911373
+- Builder who disagrees: Dharmesh Shah (HubSpot cofounder and CTO), "I'm in agreement with @aplusk here, but I'd take it further. When you buy a software/SaaS product (vs. build your own), there are a number of network/community advantages you get" https://x.com/dharmesh/status/2135808253212692874
+- Investor who disagrees: Tomasz Tunguz (Theory Ventures), "That is why applications may resurge in 2027. Packaged AI SaaS secures one codebase once & spreads the bill across 10,000 customers." https://x.com/ttunguz/status/2135037308881731806
+- GTM operator who disagrees: Kevin Indig (Growth Memo), "I believe 2027 is the year we realize that replacing software subscriptions with vibe-coded solutions comes at a hefty security risk." https://www.growth-memo.com/p/2027-predictions
+- Investor who disagrees: Insight Partners (13 investors and operators), "Chief Business Officer Byron Lichtenstein expects 2027 to be the year companies stop trying to build everything in-house." https://www.insightpartners.com/ideas/predictions-2027/
+- Builder who disagrees: Jon Yongfook (Bannerbear founder), "In 2027 we will reinvent SaaS from first principles. 2025 to 2026: vibe code a bunch of spaghett 2027: token subsidies disappear, nobody has time to maintain internal vibe coded slop Cue: “there must…" https://x.com/yongfook/status/2133778049133084674
+- Investor who disagrees: Patrick Salyer (Mayfield partner), "As code commoditizes and AI driven breaches ramp up, security, governance and compliance become core value propositions for buy vs build." https://www.linkedin.com/posts/patricksalyer_2027-predictions-ai-app-technology-trends-activity-7539411799675351043-glxN
+- GTM operator who agrees: Mike Yerke (Ex-Confluent), "Biggest differentiator in 2027 will be how companies organize to build with AI rather than which AI tools they buy" https://x.com/mikeyerke/status/2133588538515947792
+- Builder who agrees: Nicolas Bustamante (AI at Microsoft, founded Fintool), "These same fleets of agents will be able to build and maintain custom software not just per company but per employee, with only the features they actually care about." https://x.com/nicbstme/status/2135795368076202304
 
-**Teams of agents.** Groups of AI agents run whole jobs with less checking by people. 12 agree, 2 disagree, 1 partly agree.
+**Teams of agents.** Groups of AI agents run whole jobs with less checking by people. 11 agree, 2 disagree, 1 partly agree.
 
 - Investor who disagrees: Praveen Akkiraju, Insight Partners (13 investors and operators), "I don’t think we’re going to get autonomous agents working in 2027. I think we’re still going to be human in the loop." https://www.insightpartners.com/ideas/predictions-2027/
 - Analyst who disagrees: Forrester, "Fewer than 10% of enterprises will use autonomous agents across apps." https://www.forrester.com/blogs/predictions-2027-the-outcome-economy-hits-enterprise-software-and-reality-hits-back/
@@ -209,24 +208,23 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 - Builder who agrees: Boris Cherny (Claude Code), "We have gone from hardware, to machine code, to high level languages, to agents, to agents managing agents" https://borischerny.com/ai/2026/12/21/software-singularity.html
 - Analyst who agrees: Capgemini (Technology consulting firm), "Multi-agent systems can coordinate complex processes, making enterprises more responsive and autonomous" https://www.capgemini.com/insights/research-library/top-tech-trends-of-2027/
 
-**Services grow.** More money goes to people who do the work: agencies, onsite engineers, pay for results. 12 agree, 0 disagree.
+**Services grow.** More money goes to people who do the work: agencies, onsite engineers, pay for results. 11 agree, 0 disagree.
 
-- Investor who agrees: Battery Ventures (State of AI), "That progression is coming to other major areas of knowledge work, creating opportunities to automate entire workflows and replace outsourced services." https://www.battery.com/blog/state-of-ai-2026/
+- Investor who agrees: Insight Partners (13 investors and operators), "AI’s next market is services, not software" https://www.insightpartners.com/ideas/predictions-2027/
 - GTM operator who agrees: Peep Laja (Wynter), "Sell the outcome, with people attached." https://www.linkedin.com/posts/peeplaja_lots-of-companies-are-getting-disrupted-by-activity-7539298369366802432-qR4f
 - Builder who agrees: Nader Dabit (Cognition), "In 2027 the biggest opportunity will be the shift in demand from software engineering to Forward Deployed Engineering-adjacent work (Applied AI, AI enablement, etc..)" https://x.com/dabit3/status/2135083051617321399
 
 **Companies own their AI.** Companies keep control of their models, data and context. 9 agree, 0 disagree.
 
 - Investor who agrees: Angela Strange and James da Costa, a16z (Big Ideas 2027, by its partners), "In 2027, enterprises will take back ownership of their intelligence" https://a16z.com/newsletter/big-ideas-2027-part-1/
-- GTM operator who agrees: Mike Yerke (Ex-Confluent), "Fine, but they shouldn't own our intelligence" https://x.com/mikeyerke/status/2133588538515947792
+- GTM operator who agrees: Elena Verna (Lovable), "Owning the intelligence layer will become the norm" https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
 - Builder who agrees: Werner Vogels (Amazon), "In 2027 and beyond, builders will design for sovereignty the way they design for security and cost. Where data lives, who holds the keys, and which model touches it, will be requirements a system…" https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
 - Analyst who agrees: PwC, "small language models that you own, customize, and run where you choose" https://www.pwc.com/us/en/services/ai/ai-predictions.html
 
-**More competition.** Categories blur, and companies that never competed start to. 7 agree, 0 disagree.
+**More competition.** Categories blur, and companies that never competed start to. 5 agree, 0 disagree.
 
 - Investor who agrees: Jason Calacanis (This Week in Startups host), "2027: $ANT is going to launch email, slack and Windows/MacOS competitor next -- that order." https://x.com/Jason/status/2130378611630957054
 - GTM operator who agrees: Charles Tenot (lemlist), "Products converge" https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
-- Builder who agrees: Jacob Eiting (RevenueCat), "Imagine that all your competitors have your source code, it’s not far from the truth, what would you do?" https://x.com/jeiting/status/2135076783011815555
 - Analyst who agrees: Deloitte (Professional services firm), "Major SaaS incumbents putting more effort into entering each other’s territory, concentrating on account and product expansion as traditional category boundaries and point solutions disappear because…" https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-agents-in-enterprise-software.html
 
 ## Worth reading in full
@@ -234,7 +232,7 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 63 essays, reports, threads and posts to pick a reading list from. Quotes, topics and views for each are in https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/reading-list.txt. Some posts have no title, so I gave them one.
 
 - AI 10X in 2027. Elad Gil, essay, 2026-12-17. Agrees: Agents become buyers, More cyberattacks, Teams of agents, More competition, Vendor shakeout, Smaller teams. https://blog.eladgil.com/p/ai-10x-in-2027
-- Why SaaS doesn't die. Ashton Kutcher, X post, 2026-12-23. Agrees: Buying over building. https://x.com/aplusk/status/2135547173458911373
+- Why SaaS doesn't die. Ashton Kutcher, X post, 2026-12-23. Disagrees: Building over buying. https://x.com/aplusk/status/2135547173458911373
 - Tech predictions for 2027 and beyond. Werner Vogels, essay, 2026-11-24. Agrees: More cyberattacks, Companies own their AI. https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
 - A few of the things we're excited about at the frontier (2027). a16z, essay, 2026-12-16. https://a16zfrontier.com/posts/article/big-ideas-2027/
 - Big Ideas 2027: Part 1. a16z, essay, 2026-12-16. Agrees: Companies own their AI. https://a16z.com/newsletter/big-ideas-2027-part-1/
@@ -242,13 +240,13 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 - We are entering the software singularity. Boris Cherny, essay, 2026-12-21. Agrees: Teams of agents, Smaller teams. https://borischerny.com/ai/2026/12/21/software-singularity.html
 - On the risk of a few days without the internet, power or banks. Dylan Field, X post, 2026-12-23. https://x.com/zoink/status/2135655311566643666
 - The shift to forward deployed engineering. Nader Dabit, X post, 2026-12-21. Agrees: Services grow. https://x.com/dabit3/status/2135083051617321399
-- Stop Selling Software. Jacob Eiting, X article, 2026-12-21. Agrees: Brand matters more, More competition. Disagrees: Buying over building. https://x.com/jeiting/status/2135076783011815555
+- Stop Selling Software. Jacob Eiting, X article, 2026-12-21. Agrees: Brand matters more. https://x.com/jeiting/status/2135076783011815555
 - Crash course on AI powered agencies. Greg Isenberg, X post, 2026-12-14. Agrees: Services grow. https://x.com/gregisenberg/status/2132553556263887351
 - 2027 will be the year of the personal agent. Tom Blomfield, X post, 2026-10-12. Agrees: Agents become buyers. https://x.com/t_blom/status/2109582965567095134
-- Answer to Ashton Kutcher on buying or building software. Dharmesh Shah, X post, 2026-12-23. Agrees: More cyberattacks, Buying over building. https://x.com/dharmesh/status/2135808253212692874
-- Why Ashton Kutcher's SaaS argument falls apart. Nicolas Bustamante, X post, 2026-12-23. Agrees: Teams of agents. Disagrees: Buying over building. https://x.com/nicbstme/status/2135795368076202304
+- Answer to Ashton Kutcher on buying or building software. Dharmesh Shah, X post, 2026-12-23. Agrees: More cyberattacks. Disagrees: Building over buying. https://x.com/dharmesh/status/2135808253212692874
+- Why Ashton Kutcher's SaaS argument falls apart. Nicolas Bustamante, X post, 2026-12-23. Agrees: Building over buying, Teams of agents. https://x.com/nicbstme/status/2135795368076202304
 - The gap between AI-native teams and everyone else. Aaron Levie, X post, 2026-12-20. https://x.com/levie/status/2134492217263935788
-- 19 AI predictions for 2027, from custom software to private equity. Dustin Pulver, X post, 2026-12-27. Agrees: Fewer seats and logins. Disagrees: Buying over building. https://x.com/PulverDustin/status/2137224081921417607
+- 19 AI predictions for 2027, from custom software to private equity. Dustin Pulver, X post, 2026-12-27. Agrees: Building over buying, Fewer seats and logins. https://x.com/PulverDustin/status/2137224081921417607
 - A public bet on marketing spend. Vlad Svitanko, X post, 2026-12-20. Agrees: Brand matters more. https://x.com/vladsvitanko/status/2134722114192044062
 - GTM Engineering 1.0 is coming to an end. Alex Lindahl, LinkedIn post, 2026-11-09. Agrees: Agents become buyers, Brand matters more, Fewer seats and logins, Teams of agents. https://www.linkedin.com/posts/alexlindahl_gtm-engineering-10-is-coming-to-an-end-activity-7525689738410905600-y2gV
 - 2027 Predictions. Tomasz Tunguz, essay, 2026-12-01. Agrees: Agents become buyers, More cyberattacks, Companies own their AI, Vendor shakeout. https://tomtunguz.com/2027-predictions/
@@ -259,25 +257,25 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 - Your biggest 2027 competitor may be your customer's own agent. Jason Lemkin, essay, 2026-12-20. https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/
 - Reid Hoffman predicts an AI 'cyber hurricane' next year. Reid Hoffman, interview, 2026-12-07. Agrees: More cyberattacks. https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/
 - 5 predictions for how AI will reshape the future of work. Chris Walker, LinkedIn post, 2026-12-19. Agrees: Smaller teams. https://www.linkedin.com/posts/chriswalker171_5-predictions-for-how-ai-will-reshape-the-activity-7540124180852436992-xBbq
-- Marketing becomes the most important function. Kipp Bodnar, X post, 2026-12-20. Agrees: Brand matters more, More competition. https://x.com/kippbodnar/status/2134728395137368325
+- Marketing becomes the most important function. Kipp Bodnar, X post, 2026-12-20. Agrees: Brand matters more. https://x.com/kippbodnar/status/2134728395137368325
 - AI's next frontier: The $40 trillion knowledge-work economy. Battery Ventures, X article, 2026-12-22. https://x.com/i/article/2135460418554646528
 - The next frontier in AI monetization. Kyle Poyar, LinkedIn post, 2026-12-04. https://www.linkedin.com/posts/kyle-poyar_its-early-for-2027-predictions-but-ill-activity-7534617651034234883-Q3gZ
 - Our 2027 Outlook: 10 AI Predictions for the Enterprise. Sapphire Ventures, essay, 2026-12-17. Agrees: Agents become buyers, More cyberattacks, Vendor shakeout. https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/
 - Lots of companies are getting disrupted by AI. One is mine. Peep Laja, LinkedIn post, 2026-12-17. Agrees: Brand matters more, Fewer seats and logins, Services grow. https://www.linkedin.com/posts/peeplaja_lots-of-companies-are-getting-disrupted-by-activity-7539298369366802432-qR4f
-- My 2027 GTM predictions (enterprise, not startups). Mike Yerke, X post, 2026-12-17. Agrees: More cyberattacks, Vendor shakeout, Companies own their AI. Disagrees: Buying over building. https://x.com/mikeyerke/status/2133588538515947792
-- 2027 predictions. Kevin Indig, essay, 2026-12-14. Agrees: More cyberattacks, Buying over building. Disagrees: Agents become buyers, Smaller teams. https://www.growth-memo.com/p/2027-predictions
-- Bets on what we'll see more of in 2027. Maja Voje, LinkedIn post, 2026-12-14. Agrees: Agents become buyers, Brand matters more, Fewer seats and logins, Teams of agents, Smaller teams. https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
+- My 2027 GTM predictions (enterprise, not startups). Mike Yerke, X post, 2026-12-17. Agrees: More cyberattacks, Vendor shakeout, Companies own their AI, Building over buying. https://x.com/mikeyerke/status/2133588538515947792
+- 2027 predictions. Kevin Indig, essay, 2026-12-14. Agrees: More cyberattacks. Disagrees: Agents become buyers, Smaller teams, Building over buying. https://www.growth-memo.com/p/2027-predictions
+- Bets on what we'll see more of in 2027. Maja Voje, LinkedIn post, 2026-12-14. Agrees: Agents become buyers, Fewer seats and logins, Teams of agents, Smaller teams. https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
 - Predictions for 2027. Sam Jacobs, LinkedIn post, 2026-12-23. https://www.linkedin.com/posts/samfjacobs_predictions-for-2027-chaos-uncertainty-activity-7541514218223616000-MyoL
-- What will happen in 2027? We asked Felicis founders and investors. Felicis, essay, 2026-12-08. Agrees: Brand matters more, More cyberattacks, Vendor shakeout, Fewer seats and logins, Teams of agents. https://felicisnewsletter.substack.com/p/2027-predictions
+- What will happen in 2027? We asked Felicis founders and investors. Felicis, essay, 2026-12-08. Agrees: Brand matters more, More cyberattacks, Fewer seats and logins, Teams of agents. https://felicisnewsletter.substack.com/p/2027-predictions
 - Gartner Unveils Top Strategic Predictions for 2027 and Beyond. Gartner, report, 2026-09-15. Agrees: Vendor shakeout. https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond
 - My predictions for B2B in 2027. Elena Verna, essay, 2026-12-17. Agrees: Agents become buyers, Vendor shakeout, Fewer seats and logins, Companies own their AI, Services grow, More competition. https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
 - What does the State of AI Report predict for 2027?. State of AI Report, report, 2026-10-08. Agrees: Agents become buyers, More cyberattacks. https://www.stateof.ai/2026-explore/answers/ai-predictions-2027
-- What's Next for GTM? 2027 Predictions (33 GTM leaders). Clay, report, 2026-12-15. Agrees: Agents become buyers, Brand matters more, Vendor shakeout, Teams of agents, Smaller teams. Disagrees: Buying over building. https://www.clay.com/gtm-engineering/gtm-predictions-2027
-- From Intelligence to Impact: Our 2027 Applied AI Predictions. Redpoint, essay, 2026-12-03. Agrees: Agents become buyers, Vendor shakeout, Teams of agents. https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
-- Eight trends we're seeing for 2027: Insight's Investor predictions. Insight Partners, essay, 2026-12-14. Agrees: Agents become buyers, Brand matters more, More cyberattacks, Vendor shakeout, Fewer seats and logins, Services grow, Smaller teams, Buying over building. Disagrees: Teams of agents. https://www.insightpartners.com/ideas/predictions-2027/
+- What's Next for GTM? 2027 Predictions (33 GTM leaders). Clay, report, 2026-12-15. Agrees: Agents become buyers, Brand matters more, Teams of agents, Smaller teams, Building over buying. https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- From Intelligence to Impact: Our 2027 Applied AI Predictions. Redpoint, essay, 2026-12-03. Agrees: Agents become buyers, Vendor shakeout. https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
+- Eight trends we're seeing for 2027: Insight's Investor predictions. Insight Partners, essay, 2026-12-14. Agrees: Agents become buyers, Brand matters more, More cyberattacks, Vendor shakeout, Fewer seats and logins, Services grow, Smaller teams. Disagrees: Teams of agents, Building over buying. https://www.insightpartners.com/ideas/predictions-2027/
 - 2027 AI business predictions: Five trends to watch. PwC, report, 2026-12-03. Agrees: Agents become buyers, Fewer seats and logins, Companies own their AI. Disagrees: Smaller teams. https://www.pwc.com/us/en/services/ai/ai-predictions.html
-- Predictions 2027: AI Takes Over Business Buying, But Humans Retain Control. Forrester, essay, 2026-10-28. Agrees: Agents become buyers, Brand matters more, More cyberattacks. https://www.forrester.com/blogs/predictions-2027-ai-takes-over-business-buying-but-humans-retain-control/
-- Every AI company is heading for a massive churn in 2027. Sangram Vajre, essay, 2026-11-09. Agrees: Vendor shakeout, Services grow. Disagrees: Buying over building. https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
+- Predictions 2027: AI Takes Over Business Buying, But Humans Retain Control. Forrester, essay, 2026-10-28. Agrees: Agents become buyers, Brand matters more. https://www.forrester.com/blogs/predictions-2027-ai-takes-over-business-buying-but-humans-retain-control/
+- Every AI company is heading for a massive churn in 2027. Sangram Vajre, essay, 2026-11-09. Agrees: Vendor shakeout, Services grow, Building over buying. https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
 - Chief Revenue Officers Entering 2027 with a "Do More with More" AI Agenda. BCG, report, 2026-10-19. Disagrees: Smaller teams. https://www.bcg.com/press/19october2026-chief-revenue-officers-do-more-with-more-ai-agenda
 - Your 2027 GTM budget is wrong. OnlyCFO, essay, 2026-12-23. Agrees: Smaller teams, Brand matters more, Vendor shakeout. https://www.onlycfo.io/p/your-2027-gtm-budget-is-wrong
 - Be Curious: Top Payments Predictions for 2027. Oliver Jenkyn, essay, 2026-12-17. Agrees: Agents become buyers, Brand matters more. https://corporate.visa.com/en/sites/visa-perspectives/trends-insights/oliver-jenkyn-2027-predictions.html
@@ -290,9 +288,9 @@ A quote from each group that agrees, and everyone who disagrees. All of them, wi
 - Marketing is about to get SUPER weird. Elaine Zelby, LinkedIn post, 2026-12-16. Agrees: Agents become buyers. https://www.linkedin.com/posts/elainezelby_marketing-is-about-to-get-super-weird-activity-7538975017003368448-gC1-
 - 21 SEO predictions for 2027. Jake Ward, LinkedIn post, 2026-12-09. Agrees: Fewer seats and logins. https://www.linkedin.com/posts/jakezward_21-seo-predictions-for-2027-1-ai-mode-activity-7536413595790888960-X31s
 - 2027 non-predictions for SEO, content marketing, and AI search. Ryan Law, LinkedIn post, 2026-12-21. Agrees: Smaller teams, Vendor shakeout. https://www.linkedin.com/posts/thinkingslow_my-2027-non-predictions-for-seo-content-activity-7540732811188539392-9c7K
-- My sales predictions for 2027. Shimmy Savitsky, X post, 2026-12-09. Agrees: Vendor shakeout, Brand matters more, Fewer seats and logins. https://x.com/shimster96/status/2130499401181188310
+- My sales predictions for 2027. Shimmy Savitsky, X post, 2026-12-09. Agrees: Vendor shakeout, Brand matters more, Fewer seats and logins, Building over buying. https://x.com/shimster96/status/2130499401181188310
 - Bold predictions for AI in GTM and sales in 2027. Kavish Lodha, X post, 2026-12-06. Agrees: Agents become buyers, Smaller teams, Brand matters more. https://x.com/Kavish_AI/status/2129490874451284121
-- 12 GTM Predictions for 2027. Alex Vacca, X article, 2026-12-21. https://x.com/itsalexvacca/status/2134991132258120033
+- 12 GTM Predictions for 2027. Alex Vacca, X article, 2026-12-21. Agrees: Building over buying. https://x.com/itsalexvacca/status/2134991132258120033
 - 24 predictions for how enterprises will buy and run AI in 2027. Mark Ajzenstadt, X post, 2026-12-13. Agrees: Vendor shakeout, Smaller teams, More cyberattacks. https://x.com/mardehaym/status/2132037610868785331
 - Predictions from an SF founder and angel investor. Robin Choy, X post, 2026-12-17. Agrees: Smaller teams, More cyberattacks. https://x.com/ChoyRb/status/2133696270040461392
 - A few observations as we head into 2027. Christoph Janz, LinkedIn post, 2026-12-22. Agrees: More cyberattacks. https://www.linkedin.com/posts/christophjanz_a-few-observations-as-we-head-into-2027-activity-7541147040433754112--vqi

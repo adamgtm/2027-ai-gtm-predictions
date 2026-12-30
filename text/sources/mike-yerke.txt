@@ -13,7 +13,7 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 - More cyberattacks: agrees. "InfoSec and BT become the biggest blocker." https://x.com/mikeyerke/status/2133588538515947792
 - Vendor shakeout: agrees. "Platforms are going to consolidate again." https://x.com/mikeyerke/status/2133588538515947792
 - Companies own their AI: agrees. "Fine, but they shouldn't own our intelligence" https://x.com/mikeyerke/status/2133588538515947792
-- Buying over building: disagrees. "The companies that win with AI will fund an internal GTM Systems & AI team and actually let them build." https://x.com/mikeyerke/status/2133588538515947792
+- Building over buying: agrees. "Biggest differentiator in 2027 will be how companies organize to build with AI rather than which AI tools they buy" https://x.com/mikeyerke/status/2133588538515947792
 
 ## Every prediction I collected (7)
 

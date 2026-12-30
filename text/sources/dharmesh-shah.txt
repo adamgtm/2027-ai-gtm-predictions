@@ -11,7 +11,7 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 ## Where they stand on the shared predictions
 
 - More cyberattacks: agrees. "What AI giveth with vibe coding, it taketh away by increased risk of security attacks." https://x.com/dharmesh/status/2135808253212692874
-- Buying over building: agrees. "I'm in agreement with @aplusk here, but I'd take it further. When you buy a software/SaaS product (vs. build your own), there are a number of network/community advantages you get" https://x.com/dharmesh/status/2135808253212692874
+- Building over buying: disagrees. "I'm in agreement with @aplusk here, but I'd take it further. When you buy a software/SaaS product (vs. build your own), there are a number of network/community advantages you get" https://x.com/dharmesh/status/2135808253212692874
 
 ## Every prediction I collected (1)
 

@@ -14,7 +14,6 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 - More cyberattacks: agrees. "everything that can be hacked will be hacked and done so for very little money in a short period of time." Joel de la Garza. https://www.a16z.news/p/big-ideas-2027-part-2
 - Teams of agents: partly agrees. "A swarm will be useful only at the frontier" Andrew Tretyakov. https://a16zfrontier.com/posts/article/big-ideas-2027/ "Cyber defense will finally enter its next S-curve, and running these swarms will become a cost of doing business." Stephenie Zhang. https://www.a16z.news/p/big-ideas-2027-part-2
 - Companies own their AI: agrees. "In 2027, enterprises will take back ownership of their intelligence" Angela Strange and James da Costa. https://a16z.com/newsletter/big-ideas-2027-part-1/
-- Buying over building: agrees. "As these forces continue to make software easier to build and even cheaper to attack, enterprise value will accrue to vendors that customers can trust" Joel de la Garza. https://www.a16z.news/p/big-ideas-2027-part-2
 
 ## Every prediction I collected (67)
 

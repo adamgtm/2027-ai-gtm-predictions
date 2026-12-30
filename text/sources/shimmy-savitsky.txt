@@ -13,6 +13,7 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 - Vendor shakeout: agrees. "Half of the AI SDR startups are gone or have pivoted by December." https://x.com/shimster96/status/2130499401181188310
 - Brand matters more: agrees. "Cold calling becomes the best channel again. Everyone's inbox is overrun with AI slop emails, so having true skills and a real voice will be a great help." https://x.com/shimster96/status/2130499401181188310
 - Fewer seats and logins: agrees. "Per seat pricing starts breaking down because, frankly, you can do the work of several seats with one agent, so the math does itself." https://x.com/shimster96/status/2130499401181188310
+- Building over buying: agrees. ""We'll just build it ourselves" becomes the most common objection to any type of point solution. I saw a post about one buyer who threw this at Salesforce at renewal time and was able to cut their bill in half." https://x.com/shimster96/status/2130499401181188310
 
 ## Every prediction I collected (8)
 

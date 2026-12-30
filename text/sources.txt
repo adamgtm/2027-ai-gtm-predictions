@@ -2,7 +2,7 @@
 
 By shared prediction. Exact quotes, with links. Part of https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/llms.txt. Next: https://raw.githubusercontent.com/adamgtm/2027-ai-gtm-predictions/main/text/sources-2.txt
 
-## Brand matters more: agree (44)
+## Brand matters more: agree (43)
 
 - Jacob Eiting (RevenueCat, 631K X views): "So, stop selling software. Sell your content, or your aggregated network, or your unique expertise on a subject. Sell your brand." https://x.com/jeiting/status/2135076783011815555
 - Vlad Svitanko (Startup growth adviser, 386K X views): "In 2027, we're going to see companies spending >80% revenues/raised money on marketing." https://x.com/vladsvitanko/status/2134722114192044062
@@ -12,7 +12,6 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 - Kipp Bodnar (HubSpot, 29K X views): "Marketing becomes the most important function as distribution becomes the only way to differentiate in a sea of competition." https://x.com/kippbodnar/status/2134728395137368325
 - Kyle Poyar (Growth Unhinged, 283 LinkedIn likes): "AI slop (content, design) > craft and uniqueness stand out" https://www.linkedin.com/posts/kyle-poyar_some-unsolicited-gtm-predictions-as-we-head-activity-7537882132128583680-1iEg
 - Peep Laja (Wynter, 227 LinkedIn likes): "So two things get more valuable. Original research and data. And brand." https://www.linkedin.com/posts/peeplaja_lots-of-companies-are-getting-disrupted-by-activity-7539298369366802432-qR4f
-- Maja Voje (GTM Strategist, 179 LinkedIn likes): "❌ Running brand ads ✅ Running your own creator army" https://www.linkedin.com/posts/majavoje_here-are-my-bets-on-what-well-see-more-of-activity-7538110110741655552-o_Bs
 - Viviana Faga, Felicis (Its founders and investors, 16K X views): "The labs can copy a feature. They can’t copy a customer relationship." https://felicisnewsletter.substack.com/p/2027-predictions
 - Neil Patel (NP Digital, 5K X views): "Brands going public with "no AI" pledges." https://x.com/neilpatel/status/2133638479347056679
 - Abbas Somji, Makingplays.ai, Clay’s 33 voices (33 GTM operators, one prediction each, 4K X views): "The fastest-growing revenue channel won’t be outbound or ads. It’ll be trust." https://www.clay.com/gtm-engineering/gtm-predictions-2027
@@ -100,45 +99,6 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 - Capgemini (Technology consulting firm): "Agentic commerce – Agents on both sides of the transaction" https://www.capgemini.com/insights/research-library/top-tech-trends-of-2027/
 - Patrick Salyer (Mayfield partner): "Successful startups will market to, sell to and onboard agents. If an agent can’t find, evaluate and start using your product, you won’t make the shortlist." https://x.com/patricksalyer/status/2133025937952514453
 
-## Vendor shakeout: disagree (1)
-
-- Charles Tenot (lemlist, 629 LinkedIn likes): "M&A gets harder" https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
-
-## Vendor shakeout: agree (32)
-
-- Elad Gil (Investor, 49.8M X views): "Lines will blur, companies will merge, many will go under." https://blog.eladgil.com/p/ai-10x-in-2027
-- Tomasz Tunguz (Theory Ventures, 64K X views): "Venture-backed tech M&A finishes 2027 above $400b." https://tomtunguz.com/2027-predictions/
-- Kyle Poyar (Growth Unhinged, 283 LinkedIn likes): "AI tokenmaxxing > AI token budgets, cost optimization, pressure to BYO (demand for more transparent pricing)" https://www.linkedin.com/posts/kyle-poyar_some-unsolicited-gtm-predictions-as-we-head-activity-7537882132128583680-1iEg
-- Sapphire Ventures (Jai Das and Kevin Burke, 26K X views): "Anthropic buys a major software incumbent" https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/
-- Mike Yerke (Ex-Confluent, 210 LinkedIn likes): "Platforms are going to consolidate again." https://x.com/mikeyerke/status/2133588538515947792
-- Sam Jacobs (Pavilion, 159 LinkedIn likes): "2027 will sort out who is real and who is fake across the AI ecosystem." https://www.linkedin.com/posts/samfjacobs_in-2027-were-going-to-see-a-move-back-to-activity-7536436525362819072-9c4u
-- Mark Elliot, Lumaril, Felicis (Its founders and investors, 16K X views): "The AI conversation will shift from abstract promises of utopia to pragmatic proof of value: what did it solve, and what was the measurable return?" https://felicisnewsletter.substack.com/p/2027-predictions
-- Gartner (5K X views): "By 2029, 60% of organizations deploying AI will establish a dedicated function responsible for mapping AI total cost to value or profit." https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond
-- Elena Verna (Lovable, 5K X views): "We all know that enterprises WILL start consolidating their AI spend, the window of opportunity to get in is narrowing." https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
-- Jonathan Kvarfordt, Salesforce, Clay’s 33 voices (33 GTM operators, one prediction each, 4K X views): "AI will go from "how much time are you saving" to "how much money or revenue are you making?"" https://www.clay.com/gtm-engineering/gtm-predictions-2027
-- Patrick Chase, Redpoint (Applied AI predictions, 2K X views): "CIOs will control an increasing share of AI budgets, consolidating point solutions into AI-native platforms that automate work across the enterprise." https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
-- Rachel Geller, Insight Partners (13 investors and operators, 893 X views): "I think we will continue to see large incumbents seeking AI-native acquisitions." https://www.insightpartners.com/ideas/predictions-2027/
-- Sangram Vajre (GTM Partners): "My bet: 70 to 80% of tools in the market will go away." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
-- Forrester: "AI investment will continue, but its blank check will disappear." https://www.forrester.com/blogs/predictions-2027-cmos-reckon-with-an-ai-reality-check/
-- Mark Ajzenstadt (Limestone founder): "Unused AI licenses will get cut at renewal." https://x.com/mardehaym/status/2132037610868785331
-- Shimmy Savitsky (Camber sales leader): "Half of the AI SDR startups are gone or have pivoted by December." https://x.com/shimster96/status/2130499401181188310
-- Jake Ward (Byword founder): "Standalone GEO/AEO tools consolidate into SEO platforms" https://x.com/jakezward/status/2130656713204273599
-- Ryan Law (Ahrefs content marketing director): "we'll see more consolidation in standalone AEO/AI visibility tools." https://www.linkedin.com/posts/thinkingslow_my-2027-non-predictions-for-seo-content-activity-7540732811188539392-9c7K
-- OnlyCFO (Newsletter for software CFOs): "AI is removing so much of the friction and creating a ton of alternatives. Mediocre products won’t survive." https://www.onlycfo.io/p/your-2027-gtm-budget-is-wrong
-- Matt Curl (Apollo.io CEO): "2027 is the year companies have to prove their AI investments worked." https://www.linkedin.com/posts/curlm_ive-spent-a-lot-of-time-this-year-talking-activity-7535818352770940928-vAJn
-- Deloitte (Professional services firm): "Deloitte predicts 900 to 1,000 enterprise SaaS M&A deals with a total value between US$400 billion and US$450 billion in 2027." https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-agents-in-enterprise-software.html
-- Sara McNamara (Vector revenue operations): "Paying full price for inflexible SaaS → consolidation...or moving the process into Claude and custom code" https://www.linkedin.com/posts/saramcnamara_something-im-not-sure-linkedin-is-ready-activity-7538708281200947201-rda7
-- Morgan J Ingram (Sales trainer): "tech stacks will be condensed to a lighter stack like.. Claude + GrokBot + CRM + Gong + sales nav" https://x.com/morganjingram/status/2129927406026703298
-- Jonathan Kvarfordt (Salesforce product marketing director): "Bending Spoons acquires 3 more companies that are classic SaaS incumbents...." https://www.linkedin.com/posts/jmkmba_i-was-inspired-by-kyle-poyar-so-i-made-my-activity-7538603876611117057-mpqi
-- Om Dubey (Lucidity founder’s office): "GTM tool stacks shrink by half. Most of it runs in one chat." https://www.linkedin.com/posts/om-dubey_my-predictions-for-gtm-in-2027-screenshot-activity-7537743130524180480-6PXH
-- Nick Velkovski (HeyReach cofounder and CEO): "the AI bill comes due. every tool has to prove it books meetings, or it’s cut" https://x.com/nickvelkovski/status/2127410529304248825
-- Dan Cahana (Notable Capital investor): "Cloudflare acquires a CI cloud for >$1B" https://x.com/dan_cahana/status/2133622747041247386
-- Larry Dignan, Constellation Research (Technology research firm): "The frontier labs may not kill SaaS. They may consolidate it." https://www.linkedin.com/posts/constellation-research_ai-enterpriseai-anthropic-activity-7538256604241014784-cb5j
-- Adrian Swinscoe (Customer service columnist): "In 2027, however, that honeymoon looks set to end abruptly, and CX AI investments will face a financial reckoning." https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/
-- Gerry Hill (TitanX regional manager): "AI’s time savings will need a defense and proof of value." https://www.linkedin.com/posts/beaccurate_10-gtm-predictions-for-2027-these-draw-activity-7538528832673452032-0kSA
-- Ray Rike (Benchmarkit founder): "AI software vendors and their internal buyers/champions who can prove measured outcomes and their economic value will win the 2027 AI software budget wars..." https://www.linkedin.com/posts/rayrike_four-years-ago-today-chatgpt-was-launched-activity-7533195813267636224-KS3-
-- Evan Dunn (TitanX marketing head): "I think about 95% of the tools in this space are going to disappear." https://x.com/evanpdunn/status/2130346898498163155
-
 ## Smaller teams: disagree (5)
 
 - Kevin Indig (Growth Memo, 210 LinkedIn likes): "SWE hiring continues to grow" https://www.growth-memo.com/p/2027-predictions
@@ -176,6 +136,43 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 - Nathan Gotch (Rankability cofounder and CEO): "AI will enable significantly smaller agency execution teams" https://x.com/nathangotch/status/2123161981813424201
 - Anshuman Singh (HGS regional CEO): "Frontline jobs will become fewer and harder at the same time, and most firms aren’t ready." https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/
 
+## Vendor shakeout: disagree (1)
+
+- Charles Tenot (lemlist, 629 LinkedIn likes): "M&A gets harder" https://www.linkedin.com/posts/charlestenot_i-run-a-software-company-with-200-people-activity-7534957333504806915-a_wG
+
+## Vendor shakeout: agree (30)
+
+- Elad Gil (Investor, 49.8M X views): "Lines will blur, companies will merge, many will go under." https://blog.eladgil.com/p/ai-10x-in-2027
+- Tomasz Tunguz (Theory Ventures, 64K X views): "Venture-backed tech M&A finishes 2027 above $400b." https://tomtunguz.com/2027-predictions/
+- Kyle Poyar (Growth Unhinged, 283 LinkedIn likes): "AI tokenmaxxing > AI token budgets, cost optimization, pressure to BYO (demand for more transparent pricing)" https://www.linkedin.com/posts/kyle-poyar_some-unsolicited-gtm-predictions-as-we-head-activity-7537882132128583680-1iEg
+- Sapphire Ventures (Jai Das and Kevin Burke, 26K X views): "Anthropic buys a major software incumbent" https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/
+- Mike Yerke (Ex-Confluent, 210 LinkedIn likes): "Platforms are going to consolidate again." https://x.com/mikeyerke/status/2133588538515947792
+- Sam Jacobs (Pavilion, 159 LinkedIn likes): "2027 will sort out who is real and who is fake across the AI ecosystem." https://www.linkedin.com/posts/samfjacobs_in-2027-were-going-to-see-a-move-back-to-activity-7536436525362819072-9c4u
+- Gartner (5K X views): "By 2029, 60% of organizations deploying AI will establish a dedicated function responsible for mapping AI total cost to value or profit." https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond
+- Elena Verna (Lovable, 5K X views): "We all know that enterprises WILL start consolidating their AI spend, the window of opportunity to get in is narrowing." https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027
+- Patrick Chase, Redpoint (Applied AI predictions, 2K X views): "CIOs will control an increasing share of AI budgets, consolidating point solutions into AI-native platforms that automate work across the enterprise." https://www.redpoint.com/content-hub/written/from-intelligence-to-impact-our-2027-applied-ai-predictions/
+- Rachel Geller, Insight Partners (13 investors and operators, 893 X views): "I think we will continue to see large incumbents seeking AI-native acquisitions." https://www.insightpartners.com/ideas/predictions-2027/
+- Sangram Vajre (GTM Partners): "My bet: 70 to 80% of tools in the market will go away." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
+- Forrester: "AI investment will continue, but its blank check will disappear." https://www.forrester.com/blogs/predictions-2027-cmos-reckon-with-an-ai-reality-check/
+- Mark Ajzenstadt (Limestone founder): "Unused AI licenses will get cut at renewal." https://x.com/mardehaym/status/2132037610868785331
+- Shimmy Savitsky (Camber sales leader): "Half of the AI SDR startups are gone or have pivoted by December." https://x.com/shimster96/status/2130499401181188310
+- Jake Ward (Byword founder): "Standalone GEO/AEO tools consolidate into SEO platforms" https://x.com/jakezward/status/2130656713204273599
+- Ryan Law (Ahrefs content marketing director): "we'll see more consolidation in standalone AEO/AI visibility tools." https://www.linkedin.com/posts/thinkingslow_my-2027-non-predictions-for-seo-content-activity-7540732811188539392-9c7K
+- OnlyCFO (Newsletter for software CFOs): "AI is removing so much of the friction and creating a ton of alternatives. Mediocre products won’t survive." https://www.onlycfo.io/p/your-2027-gtm-budget-is-wrong
+- Matt Curl (Apollo.io CEO): "2027 is the year companies have to prove their AI investments worked." https://www.linkedin.com/posts/curlm_ive-spent-a-lot-of-time-this-year-talking-activity-7535818352770940928-vAJn
+- Deloitte (Professional services firm): "Deloitte predicts 900 to 1,000 enterprise SaaS M&A deals with a total value between US$400 billion and US$450 billion in 2027." https://www.deloitte.com/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-agents-in-enterprise-software.html
+- Sara McNamara (Vector revenue operations): "Paying full price for inflexible SaaS → consolidation...or moving the process into Claude and custom code" https://www.linkedin.com/posts/saramcnamara_something-im-not-sure-linkedin-is-ready-activity-7538708281200947201-rda7
+- Morgan J Ingram (Sales trainer): "tech stacks will be condensed to a lighter stack like.. Claude + GrokBot + CRM + Gong + sales nav" https://x.com/morganjingram/status/2129927406026703298
+- Jonathan Kvarfordt (Salesforce product marketing director): "Bending Spoons acquires 3 more companies that are classic SaaS incumbents...." https://www.linkedin.com/posts/jmkmba_i-was-inspired-by-kyle-poyar-so-i-made-my-activity-7538603876611117057-mpqi
+- Om Dubey (Lucidity founder’s office): "GTM tool stacks shrink by half. Most of it runs in one chat." https://www.linkedin.com/posts/om-dubey_my-predictions-for-gtm-in-2027-screenshot-activity-7537743130524180480-6PXH
+- Nick Velkovski (HeyReach cofounder and CEO): "the AI bill comes due. every tool has to prove it books meetings, or it’s cut" https://x.com/nickvelkovski/status/2127410529304248825
+- Dan Cahana (Notable Capital investor): "Cloudflare acquires a CI cloud for >$1B" https://x.com/dan_cahana/status/2133622747041247386
+- Larry Dignan, Constellation Research (Technology research firm): "The frontier labs may not kill SaaS. They may consolidate it." https://www.linkedin.com/posts/constellation-research_ai-enterpriseai-anthropic-activity-7538256604241014784-cb5j
+- Adrian Swinscoe (Customer service columnist): "In 2027, however, that honeymoon looks set to end abruptly, and CX AI investments will face a financial reckoning." https://www.cmswire.com/customer-experience/2027-customer-experience-predictions-your-next-caller-may-be-an-ai-agent/
+- Gerry Hill (TitanX regional manager): "AI’s time savings will need a defense and proof of value." https://www.linkedin.com/posts/beaccurate_10-gtm-predictions-for-2027-these-draw-activity-7538528832673452032-0kSA
+- Ray Rike (Benchmarkit founder): "AI software vendors and their internal buyers/champions who can prove measured outcomes and their economic value will win the 2027 AI software budget wars..." https://www.linkedin.com/posts/rayrike_four-years-ago-today-chatgpt-was-launched-activity-7533195813267636224-KS3-
+- Evan Dunn (TitanX marketing head): "I think about 95% of the tools in this space are going to disappear." https://x.com/evanpdunn/status/2130346898498163155
+
 ## More cyberattacks: agree (27)
 
 - Elad Gil (Investor, 49.8M X views): "2027 will see an acceleration of cyber attacks, revenue for defense (Cognition, Method, SOTA Labs, Perplexity, etc) and media discourse." https://blog.eladgil.com/p/ai-10x-in-2027
@@ -184,7 +181,7 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 - Dharmesh Shah (HubSpot cofounder and CTO, 140K X views): "What AI giveth with vibe coding, it taketh away by increased risk of security attacks." https://x.com/dharmesh/status/2135808253212692874
 - Tomasz Tunguz (Theory Ventures, 64K X views): "Security becomes the largest line item in the AI budget, as every major company is hacked." https://tomtunguz.com/2027-predictions/
 - Peter Diamandis (Moonshots, 40K X views): "I expect the frequency of cyberattacks to at least triple in 2027, and that's no joke." https://x.com/PeterDiamandis/status/2134778512926027832
-- Jason Lemkin (SaaStr, 39K X views): "Cyber Could Eat a Year of AI Savings. I Think Headcount Pays for It." https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/
+- Jason Lemkin (SaaStr, 39K X views): "In 2027, your agents will be attacked, and the person running them may be in marketing." https://cloud.substack.com/p/nothing-in-b2b-is-inevitable-anymore
 - Reid Hoffman (Greylock, 38K X views): "Next year is going to be a cyber hurricane, right? It’s already started" https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/
 - Sapphire Ventures (Jai Das and Kevin Burke, 26K X views): "An AI-enabled cyberattack causes $10B+ in damages" https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/
 - Mike Yerke (Ex-Confluent, 210 LinkedIn likes): "InfoSec and BT become the biggest blocker." https://x.com/mikeyerke/status/2133588538515947792
@@ -193,7 +190,7 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 - Gartner (5K X views): "Gartner forecasts that by 2028, 25% of enterprise security breaches will be linked to AI agent abuse" https://www.gartner.com/en/articles/top-technology-trends-2027
 - State of AI Report (Air Street Capital, 5K X views): "An AI-led cyberattack steals the complete weights of a closed frontier model from a leading AI lab." https://www.stateof.ai/2026-explore/answers/ai-predictions-2027
 - Lonne Jaffe, Insight Partners (13 investors and operators, 893 X views): "Cybersecurity might be the concern that’s front and center, because you’re going to have these unhinged agent swarms attacking everything all the time." https://www.insightpartners.com/ideas/predictions-2027/
-- Forrester: "Risk reviews will delay or block one-third of enterprise AI software purchases." https://www.forrester.com/blogs/predictions-2027-ai-takes-over-business-buying-but-humans-retain-control/
+- Forrester: "At least one G7 country will air-gap a sensitive system after an autonomous AI attack." https://www.forrester.com/blogs/predictions-2027-ais-sovereignty-crisis-drives-governments-to-attempt-greater-control/
 - Robin Choy (Founder and angel investor): "A massive cybersecurity incident, like a major bank gets hacked or a government website." https://x.com/ChoyRb/status/2133696270040461392
 - Mark Ajzenstadt (Limestone founder): "The CISO will join the first meeting." https://x.com/mardehaym/status/2132037610868785331
 - Carl Windsor (Fortinet security chief): "We expect many critical incidents to be caused by well-meaning but runaway agents" https://www.fortinet.com/blog/ciso-collective/2027-ciso-predictions-and-threat-horizon
@@ -236,18 +233,33 @@ By shared prediction. Exact quotes, with links. Part of https://raw.githubuserco
 - EY (Professional services firm): "Agents will break the seat as the unit of software value" https://www.ey.com/en_gl/insights/tech-sector/top-10-predictions-for-technology-companies-in-2027
 - Patrick Salyer (Mayfield partner): "Customers will pay for work completed, not seats." https://x.com/patricksalyer/status/2133025937952514453
 
-## Buying over building: disagree (7)
+## Building over buying: disagree (7)
 
-- Jacob Eiting (RevenueCat, 631K X views): "Software is going to zero." https://x.com/jeiting/status/2135076783011815555
+- Ashton Kutcher (Actor and investor, 5M X views): "You will get annoyed because ITs going to break and you will revert to the best in class saas." https://x.com/aplusk/status/2135547173458911373
+- Dharmesh Shah (HubSpot cofounder and CTO, 140K X views): "I'm in agreement with @aplusk here, but I'd take it further. When you buy a software/SaaS product (vs. build your own), there are a number of network/community advantages you get" https://x.com/dharmesh/status/2135808253212692874
+- Tomasz Tunguz (Theory Ventures, 64K X views): "That is why applications may resurge in 2027. Packaged AI SaaS secures one codebase once & spreads the bill across 10,000 customers." https://x.com/ttunguz/status/2135037308881731806
+- Kevin Indig (Growth Memo, 210 LinkedIn likes): "I believe 2027 is the year we realize that replacing software subscriptions with vibe-coded solutions comes at a hefty security risk." https://www.growth-memo.com/p/2027-predictions
+- Insight Partners (13 investors and operators, 893 X views): "Chief Business Officer Byron Lichtenstein expects 2027 to be the year companies stop trying to build everything in-house." https://www.insightpartners.com/ideas/predictions-2027/
+- Jon Yongfook (Bannerbear founder): "In 2027 we will reinvent SaaS from first principles. 2025 to 2026: vibe code a bunch of spaghett 2027: token subsidies disappear, nobody has time to maintain internal vibe coded slop Cue: “there must be a better way”" https://x.com/yongfook/status/2133778049133084674
+- Patrick Salyer (Mayfield partner): "As code commoditizes and AI driven breaches ramp up, security, governance and compliance become core value propositions for buy vs build." https://www.linkedin.com/posts/patricksalyer_2027-predictions-ai-app-technology-trends-activity-7539411799675351043-glxN
+
+## Building over buying: partly agree (1)
+
+- Jason Lemkin (SaaStr, 39K X views): "I do think for 2027, this is going to be the death of many SaaS players and of vibe coding." https://www.tikr.com/blog/saastrs-jason-lemkin-predicts-2027-is-the-death-of-many-saas-players-salesforce-has-to-prove-him-wrong
+
+## Building over buying: agree (8)
+
 - Nicolas Bustamante (AI at Microsoft, founded Fintool, 104K X views): "These same fleets of agents will be able to build and maintain custom software not just per company but per employee, with only the features they actually care about." https://x.com/nicbstme/status/2135795368076202304
-- Mike Yerke (Ex-Confluent, 210 LinkedIn likes): "The companies that win with AI will fund an internal GTM Systems & AI team and actually let them build." https://x.com/mikeyerke/status/2133588538515947792
+- Mike Yerke (Ex-Confluent, 210 LinkedIn likes): "Biggest differentiator in 2027 will be how companies organize to build with AI rather than which AI tools they buy" https://x.com/mikeyerke/status/2133588538515947792
 - Isabelle Bensimon, Lovable, Clay’s 33 voices (33 GTM operators, one prediction each, 4K X views): "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process now costs less than renewing the generic one." https://www.clay.com/gtm-engineering/gtm-predictions-2027
 - Sangram Vajre (GTM Partners): "Companies will build their own go-to-market tech stack, with agents that run it." https://www.runongtmos.com/p/every-ai-company-is-heading-for-a-massive-churn-in-2027-here-s-how-to-fix-it
 - Dustin Pulver (Mixture of Experts cofounder): "The build vs. buy debate will invert. Buying generic software will require more justification than building bespoke software." https://x.com/PulverDustin/status/2137224081921417607
+- Shimmy Savitsky (Camber sales leader): ""We'll just build it ourselves" becomes the most common objection to any type of point solution. I saw a post about one buyer who threw this at Salesforce at renewal time and was able to cut their bill in half." https://x.com/shimster96/status/2130499401181188310
+- Alex Vacca (Frontal AI cofounder): "You'll lose deals to your customer's own Claude Code" https://x.com/itsalexvacca/status/2134991132258120033
 - James May (Risk Ledger AI operations lead): "'Build yourself' is the the most attractive and viable route." https://www.linkedin.com/posts/jamespaulmay_aiops-b2b-appliedai-activity-7539714649894744064-B0M2
 
-## Buying over building: partly agree (2)
+## Teams of agents: disagree (2)
 
-- Jason Lemkin (SaaStr, 39K X views): "I do think for 2027, this is going to be the death of many SaaS players and of vibe coding." https://www.tikr.com/blog/saastrs-jason-lemkin-predicts-2027-is-the-death-of-many-saas-players-salesforce-has-to-prove-him-wrong
-- Viviana Faga, Felicis (Its founders and investors, 16K X views): "The AI apps everyone wrote off when the big labs moved in will be the ones still standing." https://felicisnewsletter.substack.com/p/2027-predictions
+- Praveen Akkiraju, Insight Partners (13 investors and operators, 893 X views): "I don’t think we’re going to get autonomous agents working in 2027. I think we’re still going to be human in the loop." https://www.insightpartners.com/ideas/predictions-2027/
+- Forrester: "Fewer than 10% of enterprises will use autonomous agents across apps." https://www.forrester.com/blogs/predictions-2027-the-outcome-economy-hits-enterprise-software-and-reality-hits-back/
 

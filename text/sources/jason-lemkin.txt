@@ -12,9 +12,9 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 
 - Agents become buyers: agrees. "The vendors that win in 2027 will be the ones an agent can try, qualify, buy and cancel in minutes." https://www.saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents/
 - Fewer seats and logins: agrees. "If your app requires a human to log in, I’m out." https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/ "Seats will never grow like they used to." https://www.linkedin.com/posts/jasonmlemkin_i-think-as-we-look-to-2027-what-is-the-future-activity-7532850173899689984-Q5Kc
-- More cyberattacks: agrees. "Cyber Could Eat a Year of AI Savings. I Think Headcount Pays for It." https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/
+- More cyberattacks: agrees. "In 2027, your agents will be attacked, and the person running them may be in marketing." https://cloud.substack.com/p/nothing-in-b2b-is-inevitable-anymore
 - Smaller teams: agrees. "if a big company needs another $20M to $50M for security, it will cut 1,000 or 2,000 jobs to get it." https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/
-- Buying over building: partly agrees. "I do think for 2027, this is going to be the death of many SaaS players and of vibe coding." https://www.tikr.com/blog/saastrs-jason-lemkin-predicts-2027-is-the-death-of-many-saas-players-salesforce-has-to-prove-him-wrong
+- Building over buying: partly agrees. "I do think for 2027, this is going to be the death of many SaaS players and of vibe coding." https://www.tikr.com/blog/saastrs-jason-lemkin-predicts-2027-is-the-death-of-many-saas-players-salesforce-has-to-prove-him-wrong
 
 ## Every prediction I collected (26)
 

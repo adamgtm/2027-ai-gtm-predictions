@@ -14,7 +14,7 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 - More cyberattacks: agrees. "Security becomes the largest line item in the AI budget, as every major company is hacked." https://tomtunguz.com/2027-predictions/
 - Companies own their AI: agrees. "Corporate AI sovereignty becomes the hottest enterprise trend of 2027." https://tomtunguz.com/2027-predictions/
 - Vendor shakeout: agrees. "Venture-backed tech M&A finishes 2027 above $400b." https://tomtunguz.com/2027-predictions/
-- Buying over building: agrees. "That is why applications may resurge in 2027. Packaged AI SaaS secures one codebase once & spreads the bill across 10,000 customers." https://x.com/ttunguz/status/2135037308881731806
+- Building over buying: disagrees. "That is why applications may resurge in 2027. Packaged AI SaaS secures one codebase once & spreads the bill across 10,000 customers." https://x.com/ttunguz/status/2135037308881731806
 
 ## Every prediction I collected (34)
 

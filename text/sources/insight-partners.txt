@@ -18,7 +18,7 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 - Teams of agents: disagrees. "I don’t think we’re going to get autonomous agents working in 2027. I think we’re still going to be human in the loop." Praveen Akkiraju. https://www.insightpartners.com/ideas/predictions-2027/
 - Services grow: agrees. "AI’s next market is services, not software" https://www.insightpartners.com/ideas/predictions-2027/
 - Smaller teams: agrees. "Instead of having six or more roles as part of a sales process, I think it’ll whittle down to maybe two." Pablo Dominguez. https://www.insightpartners.com/ideas/predictions-2027/
-- Buying over building: agrees. "Chief Business Officer Byron Lichtenstein expects 2027 to be the year companies stop trying to build everything in-house." https://www.insightpartners.com/ideas/predictions-2027/
+- Building over buying: disagrees. "Chief Business Officer Byron Lichtenstein expects 2027 to be the year companies stop trying to build everything in-house." https://www.insightpartners.com/ideas/predictions-2027/
 
 ## Every prediction I collected (23)
 

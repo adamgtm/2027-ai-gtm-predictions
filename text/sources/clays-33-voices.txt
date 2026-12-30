@@ -12,10 +12,9 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 
 - Agents become buyers: agrees. "I think the next phase of intent is figuring out which agents are shortlisting you." Mintis Sow, FraxnGTM. https://www.clay.com/gtm-engineering/gtm-predictions-2027
 - Brand matters more: agrees. "The fastest-growing revenue channel won’t be outbound or ads. It’ll be trust." Abbas Somji, Makingplays.ai. https://www.clay.com/gtm-engineering/gtm-predictions-2027
-- Vendor shakeout: agrees. "AI will go from "how much time are you saving" to "how much money or revenue are you making?"" Jonathan Kvarfordt, Salesforce. https://www.clay.com/gtm-engineering/gtm-predictions-2027
 - Teams of agents: agrees. "Cutting-edge businesses will run essentially every technical GTM function with agents." Patrick Spychalski, The Kiln. https://www.clay.com/gtm-engineering/gtm-predictions-2027
 - Smaller teams: agrees. "The work will all be unified under one role (maybe it’s the GTM engineer or something close), and all other technical GTM roles will disappear." Patrick Spychalski, The Kiln. https://www.clay.com/gtm-engineering/gtm-predictions-2027
-- Buying over building: disagrees. "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process now costs less than renewing the generic one." Isabelle Bensimon, Lovable. https://www.clay.com/gtm-engineering/gtm-predictions-2027
+- Building over buying: agrees. "RevOps teams will build their own app layer for routing, forecasting, rep workflows, and command centers on top of the CRM and data warehouse, because building a version tailored to their GTM process now costs less than renewing the generic one." Isabelle Bensimon, Lovable. https://www.clay.com/gtm-engineering/gtm-predictions-2027
 
 ## Every prediction I collected (42)
 

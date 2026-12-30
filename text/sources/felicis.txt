@@ -12,10 +12,8 @@ Every quote is their exact words, unless it says someone else reported it. Most 
 
 - Brand matters more: agrees. "The labs can copy a feature. They can’t copy a customer relationship." Viviana Faga. https://felicisnewsletter.substack.com/p/2027-predictions
 - More cyberattacks: agrees. "In 2027, companies will be under constant attack from autonomous AI agents." Shachar Hirshberg, Artemis. https://felicisnewsletter.substack.com/p/2027-predictions
-- Vendor shakeout: agrees. "The AI conversation will shift from abstract promises of utopia to pragmatic proof of value: what did it solve, and what was the measurable return?" Mark Elliot, Lumaril. https://felicisnewsletter.substack.com/p/2027-predictions
 - Fewer seats and logins: agrees. "Agents don’t log in, so they don’t need seats. In 2027, a top-20 SaaS company will report its first year-over-year decline in paid seats, while customers do more work in the product than ever." Andy Berman, Runlayer. https://felicisnewsletter.substack.com/p/2027-predictions
 - Teams of agents: agrees. "Human-in-the-loop dies in 2027." Andy Berman, Runlayer. https://felicisnewsletter.substack.com/p/2027-predictions
-- Buying over building: partly agrees. "The AI apps everyone wrote off when the big labs moved in will be the ones still standing." Viviana Faga. https://felicisnewsletter.substack.com/p/2027-predictions "We’ll see a secular rotation out of software and into atoms." Sundeep Peechu. https://felicisnewsletter.substack.com/p/2027-predictions
 
 ## Every prediction I collected (37)
 
